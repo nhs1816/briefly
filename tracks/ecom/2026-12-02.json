@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-02",
+ "track": "ecom",
+ "theme": "판매 수수료와 이익 점검",
+ "en": "Fees and Profit",
+ "words": [
+  [
+   "referral fee",
+   "n",
+   "판매 수수료",
+   "Amazon charges a 15% referral fee in the beauty category.",
+   "아마존은 뷰티 카테고리에서 15% 판매 수수료를 받아요."
+  ],
+  [
+   "fulfillment fee",
+   "n",
+   "FBA 배송 대행 수수료",
+   "The fulfillment fee went up because the box size changed.",
+   "박스 크기가 바뀌어서 FBA 수수료가 올랐어요."
+  ],
+  [
+   "break-even",
+   "adj",
+   "손익분기의",
+   "Our break-even price for the toner is $14.20.",
+   "토너의 손익분기 가격은 14.20달러예요."
+  ]
+ ],
+ "exprs": [
+  [
+   "보고",
+   "eat into our margin",
+   "이익을 갉아먹다",
+   "Higher shipping costs are eating into our margin.",
+   [
+    "Ad costs are ___ into our margin this month.",
+    "eating",
+    [
+     "eating",
+     "making",
+     "putting"
+    ]
+   ]
+  ],
+  [
+   "회의",
+   "Let's take a closer look at ...",
+   "…를 좀 더 자세히 봅시다",
+   "Let's take a closer look at the fees for each size.",
+   [
+    "Let's take a ___ look at the fee report.",
+    "closer",
+    [
+     "closer",
+     "nearer",
+     "tighter"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "November Fee Review – Cica Toner 200ml",
+  "text": "In November, the Cica Toner 200ml sold 2,140 units at $19.90. However, our profit per unit fell from $4.10 to $2.60. Two changes are eating into our margin. First, the fulfillment fee rose by $0.70 after the new bottle moved the item into a larger size tier. Second, the referral fee grew with the higher average price during holiday deals.\n\nOur break-even price is now $17.30. We suggest testing a smaller outer box to return to the previous size tier.",
+  "gloss": {
+   "profit per unit": "개당 이익",
+   "size tier": "(FBA) 크기 등급",
+   "average price": "평균 판매가",
+   "outer box": "겉박스"
+  },
+  "qs": [
+   [
+    "FBA 수수료가 오른 이유는?",
+    "새 용기 때문에 크기 등급이 올라서",
+    [
+     "새 용기 때문에 크기 등급이 올라서",
+     "판매량이 줄어서",
+     "광고비가 늘어서"
+    ]
+   ],
+   [
+    "보고서가 제안하는 것은?",
+    "더 작은 겉박스를 테스트한다",
+    [
+     "더 작은 겉박스를 테스트한다",
+     "판매가를 낮춘다",
+     "할인 행사를 늘린다"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "팀장님이 한 제품의 이익이 왜 줄었는지 물었어요. 수수료 변화를 짧게 설명하고 다음 회의에서 자세히 보자고 답해 보세요.",
+  "en": "Explain briefly to your manager why a product's profit dropped, and suggest reviewing it in detail at the next meeting.",
+  "hints": [
+   "eat into our margin",
+   "fulfillment fee",
+   "Let's take a closer look at"
+  ],
+  "model": "Hi Ms. Kim,\n\nThe profit on our sun cream dropped mainly because the fulfillment fee went up by $0.50 per unit, and higher ad costs are also eating into our margin. Let's take a closer look at the numbers in Thursday's meeting.\n\nBest,\nMinsu"
+ }
+}

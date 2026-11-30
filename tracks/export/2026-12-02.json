@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-02",
+ "track": "export",
+ "theme": "선적 전 검사 안내",
+ "en": "Pre-shipment Inspection",
+ "words": [
+  [
+   "inspection",
+   "n",
+   "검사, 검수",
+   "The buyer's agent will carry out the inspection on Monday.",
+   "바이어 측 대리인이 월요일에 검사를 진행할 거예요."
+  ],
+  [
+   "batch",
+   "n",
+   "(생산) 배치, 로트",
+   "Each batch is tested before it leaves the factory.",
+   "모든 배치는 공장에서 나가기 전에 검사를 받아요."
+  ],
+  [
+   "defect rate",
+   "n",
+   "불량률",
+   "Our defect rate stayed below 0.5% this year.",
+   "올해 저희 불량률은 0.5% 미만이었어요."
+  ]
+ ],
+ "exprs": [
+  [
+   "이메일",
+   "prior to shipment",
+   "선적 전에",
+   "All goods will be inspected prior to shipment.",
+   [
+    "All goods will be inspected ___ to shipment.",
+    "prior",
+    [
+     "prior",
+     "before",
+     "early"
+    ]
+   ]
+  ],
+  [
+   "요청",
+   "Could you let us know ...?",
+   "…를 알려 주시겠어요?",
+   "Could you let us know which date suits your inspector?",
+   [
+    "Could you ___ us know the inspection date?",
+    "let",
+    [
+     "let",
+     "make",
+     "tell"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Pre-shipment Inspection for PO #4418",
+  "text": "Dear Mr. Haddad,\n\nWe are pleased to inform you that production of your order (PO #4418) will be completed on December 9. The goods can be inspected prior to shipment at our factory in Osan.\n\nYour inspector may check any batch at random. Our internal tests show a defect rate of 0.3% for this order, and the test reports are attached. Could you let us know which day between December 10 and 12 suits your inspector?\n\nOnce the inspection is passed, we will book the container right away.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "at random": "무작위로",
+   "internal tests": "자체 검사",
+   "book": "예약하다",
+   "pleased to inform": "알려 드리게 되어 기쁘다"
+  },
+  "qs": [
+   [
+    "생산은 언제 끝나나요?",
+    "12월 9일",
+    [
+     "12월 9일",
+     "12월 12일",
+     "12월 10일"
+    ]
+   ],
+   [
+    "검사를 통과하면 판매자가 바로 할 일은?",
+    "컨테이너를 예약한다",
+    [
+     "컨테이너를 예약한다",
+     "잔금을 청구한다",
+     "샘플을 다시 보낸다"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "바이어의 주문이 다음 주에 생산 완료돼요. 선적 전 검사가 가능하다고 알리고, 검사 희망 날짜를 알려 달라고 요청하는 이메일을 써 보세요.",
+  "en": "Tell the buyer that a pre-shipment inspection is possible and ask for their preferred inspection date.",
+  "hints": [
+   "prior to shipment",
+   "Could you let us know",
+   "batch"
+  ],
+  "model": "Dear Ms. Rossi,\n\nYour order of 8,000 sheet masks will be ready next Wednesday. Your team is welcome to inspect the goods prior to shipment at our factory, and you may choose any batch to check. Could you let us know your preferred inspection date by this Friday?\n\nBest regards,\nMinsu Lee"
+ }
+}

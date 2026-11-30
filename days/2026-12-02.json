@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-02",
+ "theme": "재택근무",
+ "en": "Remote Work",
+ "words": [
+  [
+   "remote",
+   "adj",
+   "원격의, 재택의",
+   "I'll be working remote on Friday.",
+   "금요일에는 재택근무를 할 거예요."
+  ],
+  [
+   "availability",
+   "n",
+   "(연락·참석) 가능 여부",
+   "Please update your availability on the shared calendar.",
+   "공유 캘린더에 가능한 시간을 업데이트해 주세요."
+  ],
+  [
+   "distraction",
+   "n",
+   "방해 요소, 집중을 흐리는 것",
+   "Working in a quiet room helps me avoid distractions.",
+   "조용한 방에서 일하면 방해 요소를 피할 수 있어요."
+  ],
+  [
+   "workspace",
+   "n",
+   "작업 공간",
+   "I set up a small workspace in my living room.",
+   "거실에 작은 작업 공간을 마련했어요."
+  ],
+  [
+   "reachable",
+   "adj",
+   "연락이 닿는",
+   "I'll be reachable on the messenger all day.",
+   "하루 종일 메신저로 연락 가능해요."
+  ]
+ ],
+ "exprs": [
+  [
+   "메신저",
+   "I'm working from home today.",
+   "오늘 재택근무 중이에요.",
+   "I'm working from home today, so please call my mobile.",
+   [
+    "I'm working ___ home today.",
+    "from",
+    [
+     "from",
+     "at",
+     "in"
+    ]
+   ]
+  ],
+  [
+   "회의",
+   "You're on mute.",
+   "음소거 상태예요.",
+   "Sorry to interrupt, Ben, but you're on mute.",
+   [
+    "I think you're ___ mute, Ben.",
+    "on",
+    [
+     "on",
+     "in",
+     "at"
+    ]
+   ]
+  ],
+  [
+   "이메일",
+   "I'll be offline for an hour.",
+   "한 시간 동안 자리를 비워요.",
+   "I have a doctor's appointment, so I'll be offline for an hour.",
+   [
+    "I'll be ___ for an hour this afternoon.",
+    "offline",
+    [
+     "offline",
+     "offside",
+     "offhand"
+    ]
+   ]
+  ]
+ ],
+ "listen": {
+  "title": "재택근무 날 연락 정하기",
+  "lines": [
+   [
+    "A",
+    "Hi Sora, are you coming to the office tomorrow?"
+   ],
+   [
+    "B",
+    "No, I'm working from home tomorrow. The plumber is coming in the morning."
+   ],
+   [
+    "A",
+    "Okay. We still have the design review at two, though."
+   ],
+   [
+    "B",
+    "I'll join by video. Could you send me the meeting link?"
+   ],
+   [
+    "A",
+    "Sure. And if anything urgent comes up, how can I reach you?"
+   ],
+   [
+    "B",
+    "I'll be reachable on the messenger all day. Just send me a message."
+   ]
+  ],
+  "qs": [
+   [
+    "Sora가 내일 재택근무를 하는 이유는?",
+    "아침에 배관공이 와서",
+    [
+     "아침에 배관공이 와서",
+     "몸이 안 좋아서",
+     "출장 준비를 해야 해서"
+    ]
+   ],
+   [
+    "급한 일이 생기면 어떻게 연락하나요?",
+    "메신저로 메시지를 보낸다",
+    [
+     "메신저로 메시지를 보낸다",
+     "집으로 전화한다",
+     "이메일만 보낸다"
+    ]
+   ]
+  ],
+  "dict": "Could you send me the meeting link?"
+ },
+ "read": {
+  "kind": "Memo",
+  "title": "Updated Remote Work Guidelines",
+  "text": "To all staff,\n\nStarting January 5, employees may work from home up to two days a week. Please agree on your remote days with your manager in advance and mark them on the shared calendar.\n\nOn remote days, you are expected to stay reachable during core hours, from 10 a.m. to 4 p.m. If you need to step away for more than an hour, let your team know on the messenger. Please make sure you have a stable internet connection, and keep your camera on for team meetings when possible.\n\nCompany laptops must be used for all work, and confidential files should not be saved on personal devices. If you have technical issues, contact the IT help desk.\n\nThank you,\nHR Team",
+  "gloss": {
+   "in advance": "미리, 사전에",
+   "core hours": "필수 근무 시간",
+   "step away": "자리를 비우다",
+   "confidential": "기밀의",
+   "help desk": "(사내) 지원 창구"
+  },
+  "qs": [
+   [
+    "재택근무는 일주일에 최대 며칠까지 할 수 있나요?",
+    "이틀",
+    [
+     "이틀",
+     "사흘",
+     "하루"
+    ]
+   ],
+   [
+    "한 시간 넘게 자리를 비울 때 해야 할 일은?",
+    "메신저로 팀에 알린다",
+    [
+     "메신저로 팀에 알린다",
+     "IT 지원팀에 연락한다",
+     "매니저에게 이메일로 승인을 받는다"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "내일 집에 수리 기사가 와서 재택근무를 하려고 해요. 팀장님께 재택근무를 알리고, 연락 방법과 회의 참석 방법을 적은 짧은 이메일을 써 보세요.",
+  "en": "Write a short email to your manager saying you will work from home tomorrow, and explain how you can be reached and how you will join meetings.",
+  "hints": [
+   "I'm working from home",
+   "reachable",
+   "I'll be offline for an hour"
+  ],
+  "model": "Hi Ms. Park,\n\nA repair technician is coming to my apartment tomorrow morning, so I'd like to work from home for the day. I'll be reachable on the messenger and by phone during normal hours, and I'll join the 3 p.m. team meeting by video. I may be offline for about an hour around 10 a.m. while the technician is here.\n\nThank you for understanding.\n\nBest regards,\nMinsu"
+ }
+}

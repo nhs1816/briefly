@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-02",
+ "track": "mkt",
+ "theme": "숏폼 영상 대본 기획",
+ "en": "Short-form Scripts",
+ "words": [
+  [
+   "script",
+   "n",
+   "대본",
+   "Please share the script before you start filming.",
+   "촬영 전에 대본을 공유해 주세요."
+  ],
+  [
+   "storyboard",
+   "n",
+   "스토리보드, 장면 구성안",
+   "The storyboard shows six scenes in 30 seconds.",
+   "스토리보드에는 30초 동안 여섯 장면이 들어 있어요."
+  ],
+  [
+   "trending sound",
+   "n",
+   "유행하는 음원",
+   "Using a trending sound can help the video reach more people.",
+   "유행하는 음원을 쓰면 영상이 더 많은 사람에게 닿을 수 있어요."
+  ]
+ ],
+ "exprs": [
+  [
+   "회의",
+   "grab attention",
+   "시선을 사로잡다",
+   "We need to grab attention in the first two seconds.",
+   [
+    "The first scene has to ___ attention right away.",
+    "grab",
+    [
+     "grab",
+     "pull",
+     "bring"
+    ]
+   ]
+  ],
+  [
+   "피드백",
+   "keep it short and simple",
+   "짧고 간단하게 하다",
+   "Viewers scroll fast, so keep it short and simple.",
+   [
+    "Please keep it short and ___ for TikTok.",
+    "simple",
+    [
+     "simple",
+     "simply",
+     "simplify"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Guide",
+  "title": "Script Tips for Our Winter Cream Reels",
+  "text": "Every Reel should grab attention in the first two seconds. Start with the problem, such as dry, flaky skin on a cold morning, and show the product within five seconds.\n\nKeep it short and simple: 15 to 25 seconds, one key message, and no more than three lines of on-screen text. Attach a simple storyboard to each script so the creator knows the order of scenes.\n\nYou may use a trending sound, but check that it is available for business accounts. End with a clear call to action, like \"Tap the link to try it.\"",
+  "gloss": {
+   "flaky": "각질이 일어나는",
+   "on-screen text": "화면 자막",
+   "business accounts": "비즈니스 계정",
+   "call to action": "행동 유도 문구"
+  },
+  "qs": [
+   [
+    "제품은 몇 초 안에 보여 줘야 하나요?",
+    "5초",
+    [
+     "5초",
+     "2초",
+     "15초"
+    ]
+   ],
+   [
+    "유행 음원을 쓸 때 확인할 것은?",
+    "비즈니스 계정에서 쓸 수 있는지",
+    [
+     "비즈니스 계정에서 쓸 수 있는지",
+     "영상 길이가 25초를 넘는지",
+     "자막이 세 줄인지"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "인플루언서가 보낸 숏폼 대본 초안이 너무 길어요. 처음 2초에 시선을 끌고 더 짧게 줄여 달라고 정중하게 피드백해 보세요.",
+  "en": "Politely ask a creator to shorten their draft script and make the first two seconds more eye-catching.",
+  "hints": [
+   "grab attention",
+   "keep it short and simple",
+   "storyboard"
+  ],
+  "model": "Hi Jenna,\n\nThanks for the script. It looks great overall, but it runs about 45 seconds. Could you keep it short and simple, around 20 seconds? Also, it would be great to grab attention in the first two seconds by showing the dry-skin problem first. A quick storyboard would help us too.\n\nBest,\nMinsu"
+ }
+}

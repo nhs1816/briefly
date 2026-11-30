@@ -21,5 +21,6 @@
  {"date": "2026-11-28", "theme": "계약서 검토", "en": "Contract Review", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-11-29", "theme": "사과 메일 쓰기", "en": "Apologies", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-11-30", "theme": "성과 리뷰 면담", "en": "Performance Reviews", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
- {"date": "2026-12-01", "theme": "채용 면접", "en": "Job Interviews", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
+ {"date": "2026-12-01", "theme": "채용 면접", "en": "Job Interviews", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
+ {"date": "2026-12-02", "theme": "재택근무", "en": "Remote Work", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
 ]
