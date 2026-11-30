@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-01",
+ "theme": "채용 면접",
+ "en": "Job Interviews",
+ "words": [
+  ["candidate", "n", "지원자, 후보자", "We interviewed five candidates for the role.", "그 자리에 지원자 다섯 명을 면접 봤어요."],
+  ["qualification", "n", "자격 요건, 자격", "Her qualifications match the job very well.", "그녀의 자격 요건은 이 일과 아주 잘 맞아요."],
+  ["shortlist", "v", "(최종) 후보 명단에 올리다", "Three applicants were shortlisted for the final round.", "지원자 세 명이 최종 면접 후보 명단에 올랐어요."],
+  ["hands-on", "adj", "직접 해 본, 실무의", "We need someone with hands-on experience in Amazon ads.", "아마존 광고를 직접 해 본 경험이 있는 사람이 필요해요."],
+  ["notice period", "n", "(이직 전) 퇴사 예고 기간", "My notice period at my current company is one month.", "지금 회사의 퇴사 예고 기간은 한 달이에요."]
+ ],
+ "exprs": [
+  ["면접", "Could you tell us a bit about ...?", "…에 대해 조금 말씀해 주시겠어요?", "Could you tell us a bit about your last project?", ["Could you tell us a ___ about your last role?", "bit", ["bit", "few", "many"]]],
+  ["면접", "What drew you to ...?", "…에 어떤 점이 끌리셨나요?", "What drew you to the beauty industry?", ["What ___ you to this position?", "drew", ["drew", "drawn", "draw"]]],
+  ["면접", "We'll be in touch by ...", "…까지 연락드릴게요", "Thank you for your time. We'll be in touch by Friday.", ["We'll be in ___ by next week.", "touch", ["touch", "hand", "line"]]]
+ ],
+ "listen": {
+  "title": "온라인 영업 담당자 면접",
+  "lines": [
+   ["A", "Thank you for coming in today, Mr. Lim."],
+   ["A", "Could you tell us a bit about your current role?"],
+   ["B", "I manage online sales for a skincare brand, mainly on Amazon."],
+   ["A", "Interesting. What drew you to this position?"],
+   ["B", "I'd like to work on global markets with a larger team."],
+   ["A", "Great. And what is your notice period?"],
+   ["B", "It's one month."],
+   ["A", "Thank you. We'll be in touch by next Friday."]
+  ],
+  "qs": [
+   ["Mr. Lim의 현재 업무는?", "스킨케어 브랜드 온라인 판매 관리", ["스킨케어 브랜드 온라인 판매 관리", "오프라인 매장 관리", "제품 디자인"]],
+   ["면접관은 언제까지 연락하겠다고 했나요?", "다음 주 금요일", ["다음 주 금요일", "내일", "이번 주 월요일"]]
+  ],
+  "dict": "I'd like to work on global markets with a larger team."
+ },
+ "read": {
+  "kind": "Email",
+  "title": "Invitation to a Second Interview",
+  "text": "Dear Ms. Yoon,\n\nThank you for applying for the Global Marketing Specialist position at Luma Beauty. We were impressed by your qualifications, and we are pleased to let you know that you have been shortlisted for a second interview.\n\nThe interview will be held on Tuesday, December 8, at 2 p.m. at our Seoul office. It will last about one hour. You will meet the marketing director and two team members. Please be ready to give a ten-minute presentation on a recent campaign you worked on.\n\nKindly confirm your attendance by replying to this email by Thursday. If the time does not suit you, we will do our best to find another slot.\n\nWe look forward to meeting you.\n\nBest regards,\nMinsu Park\nHR Team",
+  "gloss": {
+   "applying for": "…에 지원하다",
+   "impressed": "좋은 인상을 받은",
+   "last": "(시간이) 걸리다, 계속되다",
+   "attendance": "참석",
+   "slot": "(일정상의) 시간, 자리"
+  },
+  "qs": [
+   ["2차 면접에서 준비해야 할 것은?", "10분 발표", ["10분 발표", "포트폴리오 인쇄본", "추천서"]],
+   ["참석 여부를 언제까지 알려야 하나요?", "목요일", ["목요일", "화요일", "금요일"]]
+  ]
+ },
+ "write": {
+  "task": "어제 면접을 본 회사의 면접관에게 감사 이메일을 써 보세요. 시간을 내 준 것에 감사하고, 이 자리에 끌린 이유를 한 번 더 짧게 말해요.",
+  "en": "Write a short thank-you email to an interviewer after yesterday's interview.",
+  "hints": ["candidate", "What drew me to ...", "hands-on", "I look forward to ..."],
+  "model": "Dear Ms. Han,\n\nThank you for taking the time to meet with me yesterday. I enjoyed learning more about your team and your plans for the US market. What drew me to this role is the chance to use my hands-on Amazon experience on a global scale. I look forward to hearing from you.\n\nBest regards,\nMinsu"
+ }
+}

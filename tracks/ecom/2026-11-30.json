@@ -1,0 +1,36 @@
+{
+ "date": "2026-11-30",
+ "track": "ecom",
+ "theme": "정책 위반 경고 이의 제기",
+ "en": "Policy Appeals",
+ "words": [
+  ["violation", "n", "(규정) 위반", "We received a policy violation for a product claim.", "제품 문구 때문에 정책 위반 경고를 받았어요."],
+  ["appeal", "n", "이의 제기, 재심 요청", "We submitted an appeal through Account Health.", "계정 상태 페이지에서 이의 제기를 제출했어요."],
+  ["reinstate", "v", "(판매 상태를) 복구하다", "Amazon reinstated the listing after two days.", "아마존이 이틀 뒤에 리스팅을 복구했어요."]
+ ],
+ "exprs": [
+  ["셀러센트럴", "We have taken the following steps:", "다음과 같은 조치를 했습니다", "To fix the issue, we have taken the following steps:", ["We have ___ the following steps to fix the issue.", "taken", ["taken", "made", "done"]]],
+  ["셀러센트럴", "We kindly request that ...", "…해 주시기를 정중히 요청드립니다", "We kindly request that you review our updated listing.", ["We kindly ___ that you reinstate our listing.", "request", ["request", "requesting", "requested"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Appeal for ASIN B0XX12345",
+  "text": "Hello Seller Support,\n\nOur listing for the Green Tea Calming Cream was deactivated due to a policy violation. The title included the word \"heals,\" which is considered a drug claim.\n\nWe have taken the following steps:\n1. Removed \"heals\" from the title and bullet points.\n2. Reviewed all our other listings for similar words.\n3. Shared the cosmetic claim guidelines with our content team.\n\nWe understand the importance of accurate claims. We kindly request that you review our appeal and reinstate the listing.\n\nThank you,\nMinsu Kim\nBrand Manager",
+  "gloss": {
+   "deactivated": "비활성화된",
+   "drug claim": "의약품 효능 표현",
+   "Removed": "삭제했다",
+   "accurate": "정확한"
+  },
+  "qs": [
+   ["리스팅이 막힌 이유는?", "제목에 'heals'라는 표현을 썼다", ["제목에 'heals'라는 표현을 썼다", "이미지 해상도가 낮았다", "가격이 너무 높았다"]],
+   ["조치 내용에 포함되지 않은 것은?", "가격 인하", ["가격 인하", "다른 리스팅 점검", "가이드라인 공유"]]
+  ]
+ },
+ "write": {
+  "task": "리스팅 이미지에 '피부과 처방(prescription)'이라는 표현이 있어 경고를 받았어요. 문제를 고친 조치와 복구 요청을 담아 셀러 서포트에 짧은 이의 제기 글을 써 보세요.",
+  "en": "Write a short appeal explaining what you fixed and asking to reinstate the listing.",
+  "hints": ["violation", "We have taken the following steps:", "We kindly request that ..."],
+  "model": "Hello,\n\nWe received a violation because our main image used the word \"prescription.\" We have taken the following steps: we replaced the image and checked all other images for similar words. We kindly request that you reinstate our listing.\n\nThank you,\nMinsu"
+ }
+}

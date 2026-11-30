@@ -1,0 +1,36 @@
+{
+ "date": "2026-11-29",
+ "track": "export",
+ "theme": "무역 조건(인코텀즈) 정하기",
+ "en": "Incoterms",
+ "words": [
+  ["Incoterms", "n", "인코텀즈(국제 무역 거래 조건)", "Which Incoterms would you like to use for this order?", "이번 주문에는 어떤 인코텀즈 조건을 쓰고 싶으세요?"],
+  ["freight", "n", "운임, 화물 운송비", "Freight costs have gone up since last month.", "지난달부터 운임이 올랐어요."],
+  ["insurance", "n", "(화물) 보험", "Under CIF, the seller pays for cargo insurance.", "CIF 조건에서는 판매자가 화물 보험료를 내요."]
+ ],
+ "exprs": [
+  ["협상", "Would you prefer ... or ...?", "…와 … 중 어느 쪽이 좋으세요?", "Would you prefer FOB Busan or CIF Los Angeles?", ["Would you ___ FOB or CIF terms?", "prefer", ["prefer", "rather", "better"]]],
+  ["이메일", "Under these terms, ...", "이 조건에서는 …", "Under these terms, the buyer arranges the shipping.", ["___ CIF terms, we pay the freight and insurance.", "Under", ["Under", "Below", "Beneath"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "FOB or CIF for Your Order",
+  "text": "Dear Ms. Jansen,\n\nThank you for your order inquiry. Would you prefer FOB or CIF terms for this shipment?\n\nUnder FOB Busan, we deliver the goods onto the vessel at Busan port. From that point, your company pays the freight and insurance and takes the risk.\n\nUnder CIF Rotterdam, we arrange and pay for the freight and insurance to Rotterdam. In this case, the price would be USD 0.35 higher per unit.\n\nPlease let us know which option works better for you, and we will send a revised quotation.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "vessel": "선박",
+   "takes the risk": "위험을 부담하다",
+   "arrange": "준비하다, 마련하다",
+   "revised quotation": "수정 견적서"
+  },
+  "qs": [
+   ["CIF 조건이면 단가는 어떻게 되나요?", "0.35달러 더 비싸다", ["0.35달러 더 비싸다", "0.35달러 더 싸다", "변동 없다"]],
+   ["FOB 부산 조건에서 운임을 내는 쪽은?", "바이어", ["바이어", "판매자", "운송사"]]
+  ]
+ },
+ "write": {
+  "task": "새 바이어에게 FOB 조건과 CIF 조건 중 어느 쪽을 원하는지 묻고, 정해 주면 견적서를 보내겠다는 짧은 이메일을 써 보세요.",
+  "en": "Ask a new buyer whether they prefer FOB or CIF terms.",
+  "hints": ["Would you prefer ... or ...?", "Under these terms, ...", "freight"],
+  "model": "Dear Mr. Silva,\n\nThank you for your interest in our products. Would you prefer FOB Incheon or CIF Santos? Under CIF terms, we would cover the freight and insurance to your port. Once you decide, we will send you a quotation right away.\n\nBest regards,\nMinsu Lee"
+ }
+}

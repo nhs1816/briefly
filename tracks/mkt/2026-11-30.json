@@ -1,0 +1,36 @@
+{
+ "date": "2026-11-30",
+ "track": "mkt",
+ "theme": "인플루언서 후보 고르기",
+ "en": "Picking Creators",
+ "words": [
+  ["niche", "n", "특정 분야, 틈새", "She posts in the sensitive skin niche.", "그녀는 민감성 피부 분야 콘텐츠를 올려요."],
+  ["authenticity", "n", "진정성", "Followers trust her because of her authenticity.", "팔로워들은 그녀의 진정성 때문에 그녀를 믿어요."],
+  ["vet", "v", "(꼼꼼히) 검증하다", "We need to vet each creator before signing.", "계약 전에 크리에이터마다 검증해야 해요."]
+ ],
+ "exprs": [
+  ["회의", "... is a good fit for ...", "…는 …에 잘 맞아요", "This creator is a good fit for our new toner.", ["She's a good ___ for our brand.", "fit", ["fit", "suit", "sort"]]],
+  ["이메일", "I've narrowed it down to ...", "…로 후보를 좁혔어요", "I've narrowed it down to three creators.", ["I've ___ it down to five creators.", "narrowed", ["narrowed", "narrow", "narrowing"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Creator Shortlist for January",
+  "text": "Hi Sarah,\n\nFor the January cica cream campaign, I reviewed 40 creators and I've narrowed it down to four.\n\nAll four are in the skincare niche and have 50,000 to 200,000 followers. I vetted them by checking their past sponsored posts, comment quality, and audience location. Two of them had many fake-looking comments, so I removed them earlier.\n\nMy top pick is @dewy.daily. Her reviews feel honest, and her authenticity is clear from the comments. She's a good fit for our calm and simple brand image.\n\nThe full list is attached. Let me know your thoughts.\n\nBest,\nMinsu",
+  "gloss": {
+   "reviewed": "검토했다",
+   "sponsored posts": "광고(협찬) 게시물",
+   "audience location": "팔로워 거주 지역",
+   "top pick": "최우선 후보"
+  },
+  "qs": [
+   ["처음에 검토한 크리에이터 수는?", "40명", ["40명", "4명", "2명"]],
+   ["두 명을 제외한 이유는?", "가짜 같은 댓글이 많았다", ["가짜 같은 댓글이 많았다", "팔로워가 너무 적었다", "다른 브랜드와 계약 중이었다"]]
+  ]
+ },
+ "write": {
+  "task": "팀장에게 다음 캠페인 인플루언서 후보를 3명으로 좁혔다고 알리고, 가장 추천하는 한 명과 그 이유를 짧게 써 보세요.",
+  "en": "Tell your manager you narrowed the list to three creators and recommend one.",
+  "hints": ["I've narrowed it down to ...", "is a good fit for", "niche"],
+  "model": "Hi Kevin,\n\nI've narrowed it down to three creators for the spring campaign. My top choice is @glow.with.mia. She works in the acne care niche, and her honest reviews make her a good fit for our new spot patch. The list is attached.\n\nBest,\nMinsu"
+ }
+}

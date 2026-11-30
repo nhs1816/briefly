@@ -1,0 +1,37 @@
+{
+ "date": "2026-11-29",
+ "track": "ecom",
+ "theme": "블랙프라이데이 매출 결과 보고",
+ "en": "Holiday Sales Recap",
+ "words": [
+  ["year-over-year", "adj", "전년 대비", "Our year-over-year growth was 42 percent.", "전년 대비 성장률은 42%였어요."],
+  ["units sold", "n", "판매 수량", "Units sold doubled during Black Friday week.", "블랙프라이데이 주간에 판매 수량이 두 배가 됐어요."],
+  ["spike", "n", "(갑작스러운) 급증", "We saw a big spike in traffic on Friday morning.", "금요일 아침에 방문자가 크게 급증했어요."]
+ ],
+ "exprs": [
+  ["보고", "Sales were up ... compared to ...", "…와 비교해 매출이 … 늘었어요", "Sales were up 35% compared to last November.", ["Sales were up 40% ___ to last year.", "compared", ["compared", "compare", "comparing"]]],
+  ["보고", "This was mainly driven by ...", "이는 주로 … 덕분이었어요", "This was mainly driven by our toner bundle.", ["The growth was mainly ___ by our coupon.", "driven", ["driven", "drove", "drive"]]]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "Black Friday Week Results",
+  "text": "Black Friday week (Nov 20 to Nov 27) was our best week of the year on Amazon US.\n\nTotal sales reached USD 186,000, up 48% compared to the same week last year. Units sold rose to 9,300. This was mainly driven by the 25% coupon on our snail mucin essence, which became the No. 3 seller in its category.\n\nWe saw a sharp spike in traffic on Friday, but our ad budget ran out by 3 p.m. As a result, we likely missed some evening sales.\n\nFor Cyber Monday and future events, we recommend raising the daily budget and checking spend every two hours.",
+  "gloss": {
+   "reached": "…에 달했다",
+   "rose": "올랐다",
+   "ran out": "다 떨어졌다",
+   "As a result": "그 결과",
+   "spend": "(광고) 지출액"
+  },
+  "qs": [
+   ["전년 같은 주 대비 매출은 얼마나 늘었나요?", "48%", ["48%", "25%", "3%"]],
+   ["금요일에 생긴 문제는?", "오후 3시에 광고 예산이 소진됐다", ["오후 3시에 광고 예산이 소진됐다", "재고가 떨어졌다", "쿠폰이 작동하지 않았다"]]
+  ]
+ },
+ "write": {
+  "task": "팀장에게 이번 블랙프라이데이 매출 결과를 짧게 보고해 보세요. 전년 대비 증가율과 가장 큰 원인 하나를 넣어요.",
+  "en": "Write a short sales recap for your manager with the growth rate and the main driver.",
+  "hints": ["Sales were up ... compared to ...", "This was mainly driven by ...", "units sold"],
+  "model": "Hi Jenny,\n\nHere is a quick Black Friday update. Sales were up 30% compared to last year, and units sold reached 6,500. This was mainly driven by the Lightning Deal on our sunscreen. I will share the full report on Monday.\n\nThanks,\nMinsu"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "date": "2026-11-30",
+ "track": "export",
+ "theme": "미수금 결제 요청",
+ "en": "Payment Reminders",
+ "words": [
+  ["overdue", "adj", "(기한이) 지난, 연체된", "Invoice #2291 is now two weeks overdue.", "2291번 청구서는 이제 2주 연체됐어요."],
+  ["outstanding", "adj", "미지급된, 아직 처리되지 않은", "The outstanding amount is USD 18,400.", "미지급 금액은 18,400달러예요."],
+  ["settle", "v", "(대금을) 지불하다, 정산하다", "Could you settle the balance by the end of this month?", "이번 달 말까지 잔액을 지불해 주실 수 있을까요?"]
+ ],
+ "exprs": [
+  ["이메일", "This is a friendly reminder that ...", "…라는 점을 다시 한번 알려 드려요", "This is a friendly reminder that payment is due on Friday.", ["This is a friendly ___ that the invoice is due.", "reminder", ["reminder", "remind", "reminding"]]],
+  ["이메일", "We would appreciate it if you could ...", "…해 주시면 감사하겠습니다", "We would appreciate it if you could confirm the payment date.", ["We would appreciate ___ if you could pay by Friday.", "it", ["it", "them", "its"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Reminder: Invoice #2291",
+  "text": "Dear Mr. Haddad,\n\nThis is a friendly reminder that Invoice #2291 for USD 18,400 was due on November 16 and is now two weeks overdue. According to our records, we have not yet received the payment.\n\nIf you have already made the transfer, please send us a copy of the bank receipt so we can check it with our bank.\n\nIf not, we would appreciate it if you could settle the outstanding amount by December 7. Please note that we need to receive this payment before we can ship your next order.\n\nThank you for your understanding.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "according to": "…에 따르면",
+   "made the transfer": "송금했다",
+   "bank receipt": "은행 송금 영수증",
+   "understanding": "양해, 이해"
+  },
+  "qs": [
+   ["원래 결제 기한은 언제였나요?", "11월 16일", ["11월 16일", "12월 7일", "11월 30일"]],
+   ["대금을 받지 못하면 어떻게 되나요?", "다음 주문을 선적할 수 없다", ["다음 주문을 선적할 수 없다", "가격이 오른다", "계약이 해지된다"]]
+  ]
+ },
+ "write": {
+  "task": "바이어의 청구서 대금(5,200달러)이 10일 연체됐어요. 정중하게 알리고, 다음 주 수요일까지 결제해 달라는 짧은 이메일을 써 보세요.",
+  "en": "Politely remind a buyer about an overdue invoice and ask for payment by next Wednesday.",
+  "hints": ["This is a friendly reminder that ...", "overdue", "We would appreciate it if you could ..."],
+  "model": "Dear Ms. Kowalski,\n\nThis is a friendly reminder that Invoice #1187 for USD 5,200 is now ten days overdue. We would appreciate it if you could settle the payment by next Wednesday. If you have already paid, please share the bank receipt.\n\nBest regards,\nMinsu Lee"
+ }
+}

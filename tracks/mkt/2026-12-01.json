@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-01",
+ "track": "mkt",
+ "theme": "새해 캠페인 기획",
+ "en": "New Year Campaign",
+ "words": [
+  ["resolution", "n", "(새해) 결심", "Many people make skincare resolutions in January.", "1월에는 많은 사람이 피부 관리 결심을 해요."],
+  ["kickoff", "n", "시작, 착수", "The campaign kickoff is set for January 2.", "캠페인 시작일은 1월 2일로 정해졌어요."],
+  ["tie-in", "n", "연계, 연결(되는 기획)", "We could do a tie-in with a fitness app.", "피트니스 앱과 연계 기획을 할 수 있어요."]
+ ],
+ "exprs": [
+  ["기획", "How about we ...?", "…하는 게 어때요?", "How about we post a daily tip in January?", ["How ___ we launch a 30-day skincare challenge?", "about", ["about", "if", "for"]]],
+  ["일정", "We need to lock in ... by ...", "…까지 …를 확정해야 해요", "We need to lock in the budget by Friday.", ["We need to ___ in the creators by December 10.", "lock", ["lock", "close", "shut"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "New Year Campaign Idea",
+  "text": "Team,\n\nFor January, I'd like to propose a \"30-Day Glow Resolution\" campaign. Many people set new routines in the new year, so this is a natural tie-in with our barrier cream.\n\nHow about we invite followers to post their skin progress every week with a campaign hashtag? Five creators would lead the challenge, and we would share the best posts on our account.\n\nThe kickoff would be January 2. To make this work, we need to lock in the creators by December 10 and finish the visuals by December 20.\n\nPlease share your feedback by Friday.\n\nMinsu",
+  "gloss": {
+   "propose": "제안하다",
+   "routines": "일상 습관, 루틴",
+   "progress": "변화, 진행 상황",
+   "visuals": "시각 자료, 이미지"
+  },
+  "qs": [
+   ["크리에이터 섭외는 언제까지 확정해야 하나요?", "12월 10일", ["12월 10일", "12월 20일", "1월 2일"]],
+   ["팔로워에게 요청하는 것은?", "매주 피부 변화 게시하기", ["매주 피부 변화 게시하기", "제품 리뷰 작성하기", "라이브 방송 보기"]]
+  ]
+ },
+ "write": {
+  "task": "팀에 새해 캠페인 아이디어 하나를 제안하는 짧은 메시지를 써 보세요. 아이디어, 시작일, 확정이 필요한 일정을 넣어요.",
+  "en": "Propose a New Year campaign idea to your team with the start date and a key deadline.",
+  "hints": ["How about we ...?", "kickoff", "We need to lock in ... by ..."],
+  "model": "Hi team,\n\nHow about we run a \"New Year, New Skin\" giveaway on Instagram? The kickoff could be January 3. Followers would share their skincare resolution to enter. We need to lock in the prizes by December 15.\n\nThanks,\nMinsu"
+ }
+}

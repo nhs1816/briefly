@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-01",
+ "track": "export",
+ "theme": "신제품 카탈로그 안내",
+ "en": "New Product Intro",
+ "words": [
+  ["catalog", "n", "카탈로그, 제품 목록", "Our new catalog includes 12 sun care products.", "새 카탈로그에는 선케어 제품 12개가 들어 있어요."],
+  ["lineup", "n", "제품군, 라인업", "We added two serums to our winter lineup.", "겨울 라인업에 세럼 두 개를 추가했어요."],
+  ["shelf life", "n", "유통기한, 보관 가능 기간", "The cream has a shelf life of 30 months.", "이 크림의 유통기한은 30개월이에요."]
+ ],
+ "exprs": [
+  ["이메일", "I'm pleased to introduce ...", "…를 소개하게 되어 기쁩니다", "I'm pleased to introduce our new vegan skincare line.", ["I'm pleased to ___ our new sun care line.", "introduce", ["introduce", "introducing", "introduction"]]],
+  ["이메일", "Please find attached ...", "…를 첨부해 드립니다", "Please find attached the price list for the new items.", ["Please find ___ our 2027 catalog.", "attached", ["attached", "attach", "attaching"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Introducing Our 2027 Sun Care Line",
+  "text": "Dear Ms. Tanaka,\n\nI'm pleased to introduce our new sun care lineup for 2027. The line includes a light sun serum, a tone-up sun cream, and a sun stick for on-the-go use.\n\nAll three products are SPF 50+, reef-safe, and have a shelf life of 36 months. They will be available for shipment from February.\n\nPlease find attached our updated catalog and price list. Since your customers liked our sheet masks, we believe this line could be a good addition to your stores.\n\nWe would be happy to send samples. Just let me know.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "on-the-go": "이동 중에, 들고 다니며",
+   "reef-safe": "산호초에 해롭지 않은",
+   "available for shipment": "선적 가능한",
+   "addition": "추가 상품"
+  },
+  "qs": [
+   ["새 제품들의 유통기한은?", "36개월", ["36개월", "24개월", "50개월"]],
+   ["신제품은 언제부터 선적할 수 있나요?", "2월", ["2월", "1월", "3월"]]
+  ]
+ },
+ "write": {
+  "task": "기존 바이어에게 새로 나온 앰플 2종을 소개하고, 카탈로그를 첨부했으며 샘플을 보내 줄 수 있다는 짧은 이메일을 써 보세요.",
+  "en": "Introduce two new ampoules to an existing buyer and attach the catalog.",
+  "hints": ["I'm pleased to introduce ...", "Please find attached ...", "lineup"],
+  "model": "Dear Mr. Brooks,\n\nI'm pleased to introduce two new ampoules in our lineup: a vitamin C ampoule and a calming cica ampoule. Please find attached our latest catalog with prices. We would be glad to send samples if you are interested.\n\nBest regards,\nMinsu Lee"
+ }
+}

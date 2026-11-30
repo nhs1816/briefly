@@ -1,0 +1,56 @@
+{
+ "date": "2026-11-30",
+ "theme": "성과 리뷰 면담",
+ "en": "Performance Reviews",
+ "words": [
+  ["self-assessment", "n", "자기 평가", "Please submit your self-assessment before the review.", "리뷰 전에 자기 평가서를 제출해 주세요."],
+  ["exceed", "v", "(목표를) 넘어서다", "Our team exceeded the sales target this year.", "우리 팀은 올해 매출 목표를 넘어섰어요."],
+  ["strength", "n", "강점", "Clear communication is one of her main strengths.", "명확한 소통은 그녀의 주요 강점 중 하나예요."],
+  ["objective", "n", "(업무) 목표", "Let's agree on three objectives for next year.", "내년 목표 세 가지를 정해 봐요."],
+  ["promotion", "n", "승진", "He was considered for a promotion after the review.", "그는 리뷰 후에 승진 대상으로 검토됐어요."]
+ ],
+ "exprs": [
+  ["면담", "One area I'd like to work on is ...", "제가 개선하고 싶은 부분은 …예요", "One area I'd like to work on is time management.", ["One area I'd like to ___ on is public speaking.", "work", ["work", "make", "do"]]],
+  ["면담", "Going forward, I plan to ...", "앞으로는 …할 계획이에요", "Going forward, I plan to share updates every week.", ["Going ___, I plan to lead more projects.", "forward", ["forward", "front", "upward"]]],
+  ["면담", "Could you give me some specific examples?", "구체적인 예를 들어 주실 수 있을까요?", "Thanks for the feedback. Could you give me some specific examples?", ["Could you give me some ___ examples?", "specific", ["specific", "specify", "specially"]]]
+ ],
+ "listen": {
+  "title": "팀장과 연말 성과 면담",
+  "lines": [
+   ["A", "Thanks for completing your self-assessment, Jisoo."],
+   ["B", "Of course. It helped me reflect on the year."],
+   ["A", "You exceeded your sales target by ten percent. Great work."],
+   ["B", "Thank you. One area I'd like to work on is presenting to clients."],
+   ["A", "That's a good goal. Your strength is clearly building relationships."],
+   ["B", "Going forward, I plan to lead more client meetings."],
+   ["A", "Sounds great. Let's set clear objectives for next quarter."]
+  ],
+  "qs": [
+   ["Jisoo는 매출 목표를 얼마나 넘었나요?", "10%", ["10%", "5%", "20%"]],
+   ["Jisoo가 개선하고 싶은 부분은?", "고객 앞 발표", ["고객 앞 발표", "보고서 작성", "시간 관리"]]
+  ],
+  "dict": "It helped me reflect on the year."
+ },
+ "read": {
+  "kind": "Memo",
+  "title": "Annual Performance Reviews",
+  "text": "To all team members,\n\nOur annual performance reviews will take place from December 7 to December 18. Before your meeting, please complete the self-assessment form on the HR portal by December 4.\n\nIn the form, list your main achievements this year, any goals you exceeded, and one or two areas for improvement. Be as specific as possible and include numbers where you can.\n\nDuring the meeting, your manager will discuss your strengths, give feedback, and agree on objectives for next year. This is also a good time to talk about training needs and career development.\n\nPlease note that reviews are one of the factors we consider for promotion and salary decisions.\n\nIf you have any questions, please contact the HR team.\n\nHuman Resources",
+  "gloss": {
+   "take place": "열리다, 진행되다",
+   "achievements": "성과, 업적",
+   "areas for improvement": "개선할 점",
+   "training needs": "필요한 교육",
+   "factors": "요소"
+  },
+  "qs": [
+   ["자기 평가서 제출 마감일은?", "12월 4일", ["12월 4일", "12월 7일", "12월 18일"]],
+   ["리뷰 결과가 고려되는 것은?", "승진과 연봉 결정", ["승진과 연봉 결정", "부서 이동", "휴가 일수"]]
+  ]
+ },
+ "write": {
+  "task": "자기 평가서에 들어갈 짧은 글을 써 보세요. 올해 가장 큰 성과 하나와 내년에 개선하고 싶은 점 하나, 앞으로의 계획을 담아요.",
+  "en": "Write a short self-assessment with one key achievement, one area to improve, and your plan for next year.",
+  "hints": ["exceed", "One area I'd like to work on is ...", "Going forward, I plan to ..."],
+  "model": "This year, I exceeded my sales target by 15 percent by opening three new accounts in Southeast Asia. One area I'd like to work on is writing clearer reports for management. Going forward, I plan to take a business writing course and ask my manager for feedback every month."
+ }
+}

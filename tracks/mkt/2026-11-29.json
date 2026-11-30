@@ -1,0 +1,36 @@
+{
+ "date": "2026-11-29",
+ "track": "mkt",
+ "theme": "캠페인 결과 회고",
+ "en": "Campaign Wrap-up",
+ "words": [
+  ["wrap-up", "n", "마무리 정리, 회고", "Let's have a quick wrap-up meeting on Monday.", "월요일에 짧게 마무리 회의를 해요."],
+  ["takeaway", "n", "핵심 교훈, 시사점", "The main takeaway is that short videos work best.", "핵심 교훈은 짧은 영상이 가장 효과적이라는 거예요."],
+  ["benchmark", "n", "기준치, 비교 기준", "Our engagement rate was above the industry benchmark.", "우리 참여율은 업계 기준치보다 높았어요."]
+ ],
+ "exprs": [
+  ["회의", "What worked well was ...", "잘된 점은 …였어요", "What worked well was the before-and-after content.", ["What ___ well was the short video content.", "worked", ["worked", "made", "gave"]]],
+  ["회의", "Next time, we should ...", "다음에는 …해야 해요", "Next time, we should book creators two weeks earlier.", ["___ time, we should start the teasers earlier.", "Next", ["Next", "After", "Later"]]]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "Black Friday Campaign Wrap-up",
+  "text": "Here is a short wrap-up of our Black Friday campaign on Instagram and TikTok.\n\nOverall, the campaign reached 2.1 million people. Our engagement rate was 5.8%, well above our benchmark of 4%. What worked well was the \"7-day glow\" video series by three skincare creators.\n\nHowever, our teaser posts started only two days before the sale, so early awareness was low.\n\nKey takeaways: creator videos drive the most sales, and teasers need more time. Next time, we should start teasers at least a week before launch.",
+  "gloss": {
+   "Overall": "전체적으로",
+   "engagement rate": "참여율",
+   "awareness": "인지도",
+   "drive": "이끌다, 만들어 내다"
+  },
+  "qs": [
+   ["이번 캠페인의 참여율은?", "5.8%", ["5.8%", "4%", "2.1%"]],
+   ["아쉬웠던 점은?", "티저를 너무 늦게 시작했다", ["티저를 너무 늦게 시작했다", "크리에이터가 부족했다", "예산이 초과됐다"]]
+  ]
+ },
+ "write": {
+  "task": "팀에 이번 캠페인 회고를 짧게 공유해 보세요. 잘된 점 하나와 다음에 바꿀 점 하나를 넣어요.",
+  "en": "Share a short campaign wrap-up with one thing that worked and one thing to change.",
+  "hints": ["wrap-up", "What worked well was ...", "Next time, we should ..."],
+  "model": "Hi team,\n\nHere is a quick wrap-up of the holiday campaign. What worked well was the gift set reel, which beat our benchmark by 30%. Next time, we should plan the posting schedule earlier and test more hooks.\n\nThanks,\nMinsu"
+ }
+}

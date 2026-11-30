@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-01",
+ "track": "ecom",
+ "theme": "연말 FBA 입고 마감 맞추기",
+ "en": "Shipping Cutoffs",
+ "words": [
+  ["cutoff", "n", "마감 시한", "The cutoff for holiday inbound shipments is December 5.", "연말 입고 화물 마감은 12월 5일이에요."],
+  ["inbound shipment", "n", "(창고로 보내는) 입고 화물", "Please create the inbound shipment in Seller Central today.", "오늘 셀러센트럴에서 입고 화물을 만들어 주세요."],
+  ["carrier", "n", "운송사, 택배사", "Our carrier needs three days to reach the warehouse.", "우리 운송사는 창고까지 3일이 걸려요."]
+ ],
+ "exprs": [
+  ["회의", "To be on the safe side, ...", "만약을 위해, 안전하게 …", "To be on the safe side, let's send extra stock this week.", ["To be on the ___ side, let's ship by Friday.", "safe", ["safe", "sure", "secure"]]],
+  ["회의", "We can't afford to ...", "…할 여유가 없어요, …하면 안 돼요", "We can't afford to run out of stock in December.", ["We can't ___ to miss the cutoff.", "afford", ["afford", "allow", "accept"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Holiday FBA Shipping Plan",
+  "text": "Team,\n\nTo get our products to customers before Christmas, our inbound shipment must arrive at the FBA warehouse by December 5. Warehouses get very busy at this time, so check-in may take up to a week.\n\nTo be on the safe side, we will ship 2,400 units of our best-selling toner and cream this Wednesday. Our carrier has confirmed pickup at 10 a.m.\n\nWe can't afford to miss the cutoff, because December sales are about 30% of our yearly total.\n\nPlease double-check the box labels by Tuesday afternoon.\n\nThanks,\nMinsu",
+  "gloss": {
+   "check-in": "(창고) 입고 처리",
+   "best-selling": "가장 잘 팔리는",
+   "pickup": "(화물) 픽업, 수거",
+   "double-check": "다시 한번 확인하다"
+  },
+  "qs": [
+   ["입고 화물이 창고에 도착해야 하는 날은?", "12월 5일", ["12월 5일", "12월 25일", "12월 2일"]],
+   ["12월 매출은 연간 매출의 몇 %인가요?", "약 30%", ["약 30%", "약 10%", "약 50%"]]
+  ]
+ },
+ "write": {
+  "task": "물류 담당 동료에게 연말 FBA 입고 마감에 맞추려면 이번 주 안에 출고해야 한다고 알리는 짧은 메시지를 써 보세요.",
+  "en": "Tell a logistics colleague the shipment must leave this week to meet the FBA cutoff.",
+  "hints": ["cutoff", "To be on the safe side, ...", "We can't afford to ..."],
+  "model": "Hi Daniel,\n\nThe FBA cutoff for holiday stock is December 5. To be on the safe side, could we send the inbound shipment by Thursday? We can't afford to miss it, since this is our busiest month.\n\nThanks,\nMinsu"
+ }
+}
