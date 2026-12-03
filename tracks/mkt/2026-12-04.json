@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-04",
+ "track": "mkt",
+ "theme": "이메일 뉴스레터 기획",
+ "en": "Newsletters",
+ "words": [
+  ["newsletter", "n", "뉴스레터", "Our monthly newsletter goes out on the first Tuesday.", "월간 뉴스레터는 첫째 주 화요일에 나가요."],
+  ["open rate", "n", "(이메일) 오픈율", "The open rate rose to 34% after we changed the subject line.", "제목을 바꾼 뒤 오픈율이 34%로 올랐어요."],
+  ["subscriber", "n", "구독자", "New subscribers get a 10% welcome coupon.", "새 구독자는 10% 웰컴 쿠폰을 받아요."]
+ ],
+ "exprs": [
+  ["회의", "Let's keep it short and sweet.", "짧고 간결하게 가요.", "Most people read on their phones, so let's keep it short and sweet.", ["Let's keep the newsletter short and ___.", "sweet", ["sweet", "sour", "salty"]]],
+  ["보고", "stand out in the inbox", "받은편지함에서 눈에 띄다", "A clear subject line helps our email stand out in the inbox.", ["A clear subject line helps us stand ___ in the inbox.", "out", ["out", "up", "by"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "January Newsletter Plan",
+  "text": "Hi team,\n\nOur December newsletter had an open rate of 21%, below our goal of 28%. For January, let's try a few changes.\n\nFirst, we'll test two subject lines with 10% of subscribers and send the winner to everyone. Second, the email will focus on one story only: a winter skincare routine with three products. Third, we'll add a short video of our founder explaining the routine.\n\nPlease send me your subject line ideas by Monday. Remember, it needs to stand out in the inbox and be under 45 characters.\n\nThanks,\nMinsu",
+  "gloss": {
+   "subject lines": "이메일 제목",
+   "winner": "더 성과가 좋은 쪽",
+   "founder": "창업자",
+   "characters": "글자(수)"
+  },
+  "qs": [
+   ["12월 뉴스레터의 오픈율은?", "21%", ["21%", "28%", "45%"]],
+   ["1월 뉴스레터가 다룰 내용은?", "겨울 스킨케어 루틴 하나", ["겨울 스킨케어 루틴 하나", "연말 할인 행사", "신제품 세 가지 소개"]]
+  ]
+ },
+ "write": {
+  "task": "다음 달 뉴스레터 방향을 팀에 공유하는 메시지를 써 보세요. 주제와 함께 제목 아이디어를 요청해 주세요.",
+  "en": "Share the plan for next month's newsletter with your team and ask for subject line ideas.",
+  "hints": ["Let's keep it short and sweet", "stand out in the inbox", "open rate"],
+  "model": "Hi all,\n\nFor February, our newsletter will focus on our new lip balm launch. Let's keep it short and sweet: one image, three lines of text, and one button. Our open rate dropped last month, so please share subject line ideas that will stand out in the inbox by Thursday.\n\nThanks,\nMinsu"
+ }
+}

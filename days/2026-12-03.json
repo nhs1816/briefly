@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-03",
+ "theme": "제품 설명하기",
+ "en": "Product Explanations",
+ "words": [
+  ["feature", "n", "기능, 특징", "The main feature of this cream is its light texture.", "이 크림의 주요 특징은 가벼운 제형이에요."],
+  ["durable", "adj", "튼튼한, 오래가는", "The case is made of durable plastic.", "케이스는 튼튼한 플라스틱으로 만들어졌어요."],
+  ["compatible", "adj", "호환되는", "The charger is compatible with most phones.", "이 충전기는 대부분의 휴대폰과 호환돼요."],
+  ["specification", "n", "사양, 세부 규격", "Please check the specifications before you place an order.", "주문하시기 전에 사양을 확인해 주세요."],
+  ["demonstrate", "v", "시연하다, 보여 주다", "Let me demonstrate how the device works.", "기기가 어떻게 작동하는지 시연해 드릴게요."]
+ ],
+ "exprs": [
+  ["회의", "Let me walk you through ...", "…을 차근차근 설명해 드릴게요", "Let me walk you through the main features of our new model.", ["Let me ___ you through the main features.", "walk", ["walk", "put", "hand"]]],
+  ["고객", "What sets it apart is ...", "다른 제품과 차별되는 점은 …예요", "What sets it apart is the long battery life.", ["What sets it ___ is the long battery life.", "apart", ["apart", "across", "about"]]],
+  ["질문", "Does it come with ...?", "…이 함께 제공되나요?", "Does it come with a carrying case?", ["Does it come ___ a two-year warranty?", "with", ["with", "by", "for"]]]
+ ],
+ "listen": {
+  "title": "새 휴대용 미용 기기 설명",
+  "lines": [
+   ["A", "Thanks for coming in. Let me walk you through our new facial device."],
+   ["B", "Great. How is it different from the older model?"],
+   ["A", "What sets it apart is the weight. It's much lighter and easier to carry."],
+   ["B", "That's nice. How long does the battery last?"],
+   ["A", "About two weeks on a single charge, if you use it once a day."],
+   ["B", "Does it come with a charger?"],
+   ["A", "Yes, it comes with a USB cable that works with most phone chargers."]
+  ],
+  "qs": [
+   ["새 모델이 이전 모델과 다른 점은?", "더 가볍다", ["더 가볍다", "가격이 싸다", "색상이 다양하다"]],
+   ["하루 한 번 쓰면 배터리는 얼마나 가나요?", "약 2주", ["약 2주", "약 2일", "약 한 달"]]
+  ],
+  "dict": "How is it different from the older model?"
+ },
+ "read": {
+  "kind": "Email",
+  "title": "Introducing the Glowa Mini Cleansing Device",
+  "text": "Dear Ms. Carter,\n\nThank you for your interest in our new product. I'm happy to share some details about the Glowa Mini cleansing device, which will be available from January.\n\nThe device is small enough to fit in a travel pouch, and its silicone brush is soft but durable. What sets it apart is the waterproof design, so customers can use it safely in the shower. It runs for about 90 days on a single charge and is compatible with standard USB-C cables.\n\nI've attached the full specifications and a short video. If it would be helpful, I can also demonstrate the device during a video call next week.\n\nPlease let me know if you have any questions.\n\nBest regards,\nMinsu Kim\nSales Team, Lumiere Lab",
+  "gloss": {
+   "travel pouch": "여행용 파우치",
+   "waterproof": "방수의",
+   "single charge": "한 번 충전",
+   "attached": "첨부된",
+   "available": "구매할 수 있는, 출시되는"
+  },
+  "qs": [
+   ["이 기기의 가장 큰 차별점은?", "방수 디자인", ["방수 디자인", "저렴한 가격", "큰 브러시"]],
+   ["Minsu가 다음 주에 제안한 것은?", "화상 통화로 기기를 시연하기", ["화상 통화로 기기를 시연하기", "샘플을 직접 배송하기", "사무실을 방문하기"]]
+  ]
+ },
+ "write": {
+  "task": "해외 거래처가 회사의 새 핸드크림에 대해 물어봤어요. 제품의 주요 특징과 다른 제품과의 차별점을 짧게 설명하는 이메일을 써 보세요.",
+  "en": "Write a short email to a client explaining the main features of your new hand cream and what makes it different.",
+  "hints": ["Let me walk you through", "What sets it apart is", "feature"],
+  "model": "Dear Mr. Lopez,\n\nThank you for asking about our new hand cream. Let me walk you through its main features. It has a light, non-sticky texture and a mild citrus scent, and it comes in a 50 ml tube that fits easily in a bag. What sets it apart is that it absorbs in about ten seconds, so customers can type or use their phones right away.\n\nI'd be happy to send samples if you are interested.\n\nBest regards,\nMinsu"
+ }
+}

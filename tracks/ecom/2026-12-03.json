@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-03",
+ "track": "ecom",
+ "theme": "브랜드 스토어 꾸미기",
+ "en": "Brand Store",
+ "words": [
+  ["storefront", "n", "(온라인) 매장 첫 화면", "Our Amazon storefront needs a new holiday banner.", "아마존 브랜드 스토어 첫 화면에 새 연말 배너가 필요해요."],
+  ["navigation", "n", "메뉴 구성, 이동 경로", "Simple navigation helps shoppers find products quickly.", "메뉴 구성이 간단하면 쇼핑객이 상품을 빨리 찾아요."],
+  ["tile", "n", "(페이지 안의) 칸, 타일", "Add a video tile under the best-seller section.", "베스트셀러 섹션 아래에 영상 칸을 추가해 주세요."]
+ ],
+ "exprs": [
+  ["회의", "drive traffic to ...", "…로 방문자를 끌어오다", "Our ads should drive traffic to the brand store, not just one product.", ["Sponsored Brands ads can ___ traffic to our store.", "drive", ["drive", "ride", "walk"]]],
+  ["요청", "Could you mock up ...?", "…의 시안을 만들어 주시겠어요?", "Could you mock up a new layout for the skincare page?", ["Could you ___ up a new layout for the store?", "mock", ["mock", "back", "pick"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Brand Store Refresh Plan",
+  "text": "Team,\n\nOur storefront has not changed since summer, and the bounce rate is now 62%. Before the January sale, we will refresh the store.\n\nFirst, we will simplify the navigation to four pages: Best Sellers, Skincare, Sun Care, and Gift Sets. Second, each page will start with a lifestyle tile and a short product video. Third, we will add a quiz tile that recommends a routine by skin type.\n\nThe design team will share a mock-up by December 10. After approval, we will publish the store and use Sponsored Brands ads to drive traffic to it.\n\nThanks,\nMinsu",
+  "gloss": {
+   "bounce rate": "이탈률",
+   "refresh": "새롭게 바꾸다",
+   "simplify": "단순하게 하다",
+   "publish": "게시하다"
+  },
+  "qs": [
+   ["스토어를 바꾸려는 이유는?", "여름 이후 그대로이고 이탈률이 높아서", ["여름 이후 그대로이고 이탈률이 높아서", "리뷰가 줄어서", "아마존 정책이 바뀌어서"]],
+   ["새로 추가하는 퀴즈 칸의 역할은?", "피부 타입별 루틴 추천", ["피부 타입별 루틴 추천", "할인 쿠폰 지급", "리뷰 작성 유도"]]
+  ]
+ },
+ "write": {
+  "task": "디자인팀에 아마존 브랜드 스토어의 선케어 페이지 시안을 요청하는 메시지를 써 보세요. 원하는 구성과 마감일을 넣어 주세요.",
+  "en": "Ask the design team to mock up a new Sun Care page for the brand store, with the layout you want and a deadline.",
+  "hints": ["Could you mock up", "tile", "navigation"],
+  "model": "Hi Jiyun,\n\nCould you mock up a new Sun Care page for our Amazon brand store? I'd like a lifestyle tile at the top, then our three best-selling sunscreens, and a short video tile at the bottom. Please keep the navigation simple. Could you share a draft by next Tuesday?\n\nThanks,\nMinsu"
+ }
+}

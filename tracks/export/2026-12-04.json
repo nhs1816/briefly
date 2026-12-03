@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-04",
+ "track": "export",
+ "theme": "현지 제품 등록 서류 요청 대응",
+ "en": "Product Registration",
+ "words": [
+  ["registration", "n", "(제품) 등록, 신고", "Product registration in this market takes about a month.", "이 시장에서 제품 등록은 한 달 정도 걸려요."],
+  ["ingredient list", "n", "전성분표", "Please send the full ingredient list in English.", "영문 전성분표 전체를 보내 주세요."],
+  ["safety assessment", "n", "안전성 평가", "The safety assessment must be signed by a qualified expert.", "안전성 평가서는 자격 있는 전문가의 서명이 필요해요."]
+ ],
+ "exprs": [
+  ["이메일", "Please find attached ...", "…을 첨부해 드려요", "Please find attached the ingredient list and test reports.", ["Please find ___ the ingredient list.", "attached", ["attached", "attach", "attaching"]]],
+  ["요청", "on our end", "저희 쪽에서는", "Everything is ready on our end, so we're waiting for your approval.", ["Everything is ready on our ___.", "end", ["end", "edge", "tip"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Documents for Product Registration",
+  "text": "Dear Mr. Weber,\n\nThank you for starting the registration of our three cleansers. Please find attached the following documents:\n\n1. Full ingredient list with percentages\n2. Certificate of free sale\n3. Stability and microbiology test reports\n\nThe safety assessment is still being reviewed on our end by an outside consultant. We expect to send it by December 15. If the authorities need product labels in the local language, our design team can prepare them within a week.\n\nPlease let me know if any other documents are required.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "certificate of free sale": "자유판매증명서",
+   "outside consultant": "외부 전문 업체",
+   "authorities": "(정부) 당국",
+   "percentages": "함량(%)"
+  },
+  "qs": [
+   ["아직 보내지 못한 서류는?", "안전성 평가서", ["안전성 평가서", "전성분표", "자유판매증명서"]],
+   ["현지어 라벨이 필요하면 얼마 안에 준비할 수 있나요?", "1주일", ["1주일", "한 달", "3일"]]
+  ]
+ },
+ "write": {
+  "task": "바이어가 현지 제품 등록용 서류를 요청했어요. 준비된 서류를 첨부했다고 알리고, 남은 서류 1개의 발송 예정일을 안내하는 이메일을 써 보세요.",
+  "en": "Send the buyer the registration documents that are ready and tell them when the remaining one will follow.",
+  "hints": ["Please find attached", "on our end", "registration"],
+  "model": "Dear Ms. Laurent,\n\nPlease find attached the ingredient list and the certificate of free sale for the product registration. The safety assessment is still being finalized on our end, and we will send it by next Friday. Please let me know if anything else is needed.\n\nBest regards,\nMinsu Lee"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-03",
+ "track": "mkt",
+ "theme": "브랜드 앰배서더 제안",
+ "en": "Brand Ambassadors",
+ "words": [
+  ["ambassador", "n", "(브랜드) 앰배서더, 홍보대사", "We'd like you to be our brand ambassador for 2027.", "2027년 저희 브랜드 앰배서더가 되어 주셨으면 해요."],
+  ["long-term", "adj", "장기적인", "We are looking for a long-term partner, not a single post.", "게시물 한 번이 아니라 장기 파트너를 찾고 있어요."],
+  ["commission", "n", "판매 수수료", "You will earn a 10% commission on every sale through your link.", "링크를 통한 판매마다 10% 수수료를 받게 돼요."]
+ ],
+ "exprs": [
+  ["DM", "We'd love to have you on board.", "함께해 주시면 정말 좋겠어요.", "Your content fits our brand perfectly, and we'd love to have you on board.", ["We'd love to have you ___ board.", "on", ["on", "in", "at"]]],
+  ["이메일", "in return", "그 대가로, 보답으로", "In return, we'll send you every new product before launch.", ["In ___, we'll send you new products before launch.", "return", ["return", "reward", "repay"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Ambassador Program Invitation",
+  "text": "Hi Mia,\n\nWe've loved your skincare videos this year, and our customers often mention you in their reviews. We'd love to have you on board as a Dewlin brand ambassador for six months.\n\nAs an ambassador, you would post two Reels and four Stories each month featuring our products. In return, you would receive a monthly fee, early access to new launches, and a 10% commission on sales through your personal code.\n\nIf you're interested, I can send the full terms and set up a short call next week.\n\nBest,\nMinsu\nDewlin Marketing Team",
+  "gloss": {
+   "early access": "먼저 써 볼 기회",
+   "personal code": "개인 할인 코드",
+   "terms": "조건",
+   "featuring": "…을 담은, 소개하는"
+  },
+  "qs": [
+   ["앰배서더 활동 기간은?", "6개월", ["6개월", "1년", "3개월"]],
+   ["매달 올려야 하는 콘텐츠는?", "릴스 2개와 스토리 4개", ["릴스 2개와 스토리 4개", "릴스 4개와 스토리 2개", "피드 게시물 6개"]]
+  ]
+ },
+ "write": {
+  "task": "꾸준히 우리 제품을 소개해 온 인플루언서에게 1년 앰배서더를 제안하는 DM을 써 보세요. 혜택을 한두 가지 넣어 주세요.",
+  "en": "Write a DM inviting a creator to become your brand ambassador for one year, mentioning one or two benefits.",
+  "hints": ["We'd love to have you on board", "in return", "long-term"],
+  "model": "Hi Leo! We've noticed you've featured our sunscreen many times this year, and your followers really trust you. We're looking for a long-term partner, and we'd love to have you on board as our ambassador for 2027. In return, you'd get a monthly fee and early access to every new launch. Can we send you the details?"
+ }
+}

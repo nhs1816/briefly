@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-03",
+ "track": "export",
+ "theme": "OEM 문의 응대",
+ "en": "OEM Inquiries",
+ "words": [
+  ["OEM", "n", "주문자 상표 부착 생산", "We produce OEM products for several overseas brands.", "저희는 여러 해외 브랜드의 OEM 제품을 생산해요."],
+  ["formulation", "n", "(화장품) 처방, 배합", "We can adjust the formulation to meet your market's rules.", "귀사 시장 규정에 맞게 처방을 조정할 수 있어요."],
+  ["private label", "n", "자체 상표(PB)", "Many retailers want private label sun creams.", "많은 유통사가 자체 상표 선크림을 원해요."]
+ ],
+ "exprs": [
+  ["이메일", "We'd be glad to ...", "기꺼이 …해 드릴게요", "We'd be glad to develop a custom formula for you.", ["We'd be ___ to develop a custom formula for you.", "glad", ["glad", "pleasant", "fond"]]],
+  ["질문", "What quantity do you have in mind?", "생각하시는 수량이 어느 정도인가요?", "Before we quote, what quantity do you have in mind?", ["What quantity do you have ___ mind?", "in", ["in", "on", "at"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Re: OEM Toner Inquiry",
+  "text": "Dear Ms. Novak,\n\nThank you for your OEM inquiry. We'd be glad to produce a private label toner for your stores.\n\nWe can start from one of our existing formulations or create a new one. Developing a new formula usually takes eight to ten weeks, including stability testing. For packaging, you may supply your own bottles or choose from our standard options.\n\nTo prepare a quote, could you tell us your target price and what quantity you have in mind for the first order? Our minimum is 3,000 units per item.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "stability testing": "안정성 테스트",
+   "existing": "기존의",
+   "target price": "목표 가격",
+   "supply": "공급하다, 제공하다"
+  },
+  "qs": [
+   ["새 처방 개발에는 보통 얼마나 걸리나요?", "8~10주", ["8~10주", "3~4주", "6개월"]],
+   ["견적을 위해 바이어에게 요청한 정보는?", "목표 가격과 첫 주문 수량", ["목표 가격과 첫 주문 수량", "회사 등록증", "선호하는 배송사"]]
+  ]
+ },
+ "write": {
+  "task": "해외 바이어가 자체 브랜드 세럼 OEM 생산을 문의했어요. 생산이 가능하다고 답하고, 원하는 수량과 출시 시기를 물어보는 이메일을 써 보세요.",
+  "en": "Reply to a buyer's OEM inquiry, confirming you can produce the serum and asking about quantity and launch timing.",
+  "hints": ["We'd be glad to", "What quantity do you have in mind?", "formulation"],
+  "model": "Dear Mr. Silva,\n\nThank you for your inquiry. We'd be glad to produce a private label serum for your brand. We can adjust one of our current formulations or develop a new one. What quantity do you have in mind for the first order, and when are you planning to launch?\n\nBest regards,\nMinsu Lee"
+ }
+}

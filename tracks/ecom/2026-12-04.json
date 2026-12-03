@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-04",
+ "track": "ecom",
+ "theme": "장기 재고 정리",
+ "en": "Aged Inventory",
+ "words": [
+  ["aged inventory", "n", "장기 보관 재고", "Our aged inventory will get a surcharge next month.", "장기 보관 재고에 다음 달 추가 요금이 붙어요."],
+  ["removal order", "n", "(FBA) 재고 회수 요청", "We created a removal order for the old gift sets.", "지난 선물 세트에 대해 재고 회수 요청을 만들었어요."],
+  ["liquidate", "v", "(재고를) 처분하다", "Amazon can liquidate the units for a small recovery value.", "아마존이 적은 회수 금액을 받고 그 재고를 처분해 줄 수 있어요."]
+ ],
+ "exprs": [
+  ["보고", "free up space", "공간을 비우다", "Clearing old stock will free up space for new arrivals.", ["Clearing old stock will ___ up space for new products.", "free", ["free", "fill", "pick"]]],
+  ["회의", "cut our losses", "손해를 더 키우지 않고 정리하다", "Let's cut our losses and remove the slow-moving units.", ["Let's ___ our losses and remove the old units.", "cut", ["cut", "break", "drop"]]]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "Aged Inventory Action Plan",
+  "text": "Summary:\nWe have 4,200 units of aged inventory in FBA, mostly last year's toner pads. These units will be charged an aged inventory surcharge from January 15.\n\nOptions:\n1. Run a 30% coupon for two weeks to sell as many units as possible.\n2. Create a removal order and sell the rest through our own website.\n3. Liquidate the remaining units through Amazon.\n\nRecommendation:\nStart with the coupon. Any units left after two weeks should be removed, not liquidated, because the recovery value is very low. This will free up space for the new spring line.",
+  "gloss": {
+   "surcharge": "추가 요금",
+   "recovery value": "회수 금액",
+   "recommendation": "권고안",
+   "remaining": "남은"
+  },
+  "qs": [
+   ["추가 요금은 언제부터 붙나요?", "1월 15일", ["1월 15일", "12월 15일", "2월 1일"]],
+   ["쿠폰 후 남은 재고는 어떻게 하자고 했나요?", "회수해서 자사몰에서 판다", ["회수해서 자사몰에서 판다", "아마존을 통해 처분한다", "가격을 더 내린다"]]
+  ]
+ },
+ "write": {
+  "task": "팀장님께 FBA 장기 재고를 정리하자고 제안하는 짧은 메시지를 써 보세요. 이유와 방법을 한 가지씩 넣어 주세요.",
+  "en": "Write a short message to your manager suggesting how to clear aged inventory in FBA, with one reason and one action.",
+  "hints": ["aged inventory", "free up space", "removal order"],
+  "model": "Hi Ms. Han,\n\nWe still have about 1,500 units of aged inventory, and storage fees will rise next month. I suggest running a two-week coupon and then creating a removal order for anything left. This will cut our storage costs and free up space for the new launch.\n\nThanks,\nMinsu"
+ }
+}
