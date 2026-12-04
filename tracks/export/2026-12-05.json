@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-05",
+ "track": "export",
+ "theme": "물량 부족 시 배분 안내",
+ "en": "Order Allocation",
+ "words": [
+  ["allocate", "v", "배분하다, 할당하다", "We can allocate 3,000 units to your market this month.", "이번 달에는 귀사 시장에 3천 개를 배분할 수 있어요."],
+  ["partial shipment", "n", "분할 선적", "Would you accept a partial shipment to avoid further delays?", "더 늦어지지 않도록 분할 선적을 받아 주실 수 있나요?"],
+  ["backorder", "n", "이월 주문, 미출고 주문", "The remaining 2,000 units will be on backorder until January.", "나머지 2천 개는 1월까지 이월 주문으로 남아요."]
+ ],
+ "exprs": [
+  ["이메일", "Due to higher-than-expected demand, ...", "예상보다 수요가 많아서…", "Due to higher-than-expected demand, our toner pads are in short supply.", ["Due to higher-than-___ demand, stock is limited.", "expected", ["expected", "expecting", "expect"]]],
+  ["협상", "We can offer ... as a priority.", "…를 우선으로 해 드릴 수 있어요.", "We can offer your next order as a priority once production resumes.", ["We can ship your next order as a ___.", "priority", ["priority", "prior", "prioritize"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Allocation Update – Rice Toner Pads",
+  "text": "Dear Mr. Wong,\n\nDue to higher-than-expected demand after our holiday promotion, our rice toner pads are currently in short supply. We are sorry to say that we cannot ship the full 5,000 units on December 15.\n\nWe can allocate 3,000 units to you now as a partial shipment. The remaining 2,000 units will be on backorder and shipped by January 10, when our next production run is finished.\n\nTo thank you for your patience, we can offer your next order as a priority with no price change.\n\nPlease let us know if this plan works for you.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "in short supply": "공급이 부족한",
+   "production run": "생산 회차, 한 번의 생산",
+   "patience": "인내, 기다려 주심",
+   "remaining": "나머지의"
+  },
+  "qs": [
+   ["지금 바로 보낼 수 있는 수량은?", "3,000개", ["3,000개", "5,000개", "2,000개"]],
+   ["나머지 물량은 언제까지 보내나요?", "1월 10일", ["1월 10일", "12월 15일", "다음 프로모션 후"]]
+  ]
+ },
+ "write": {
+  "task": "주문 물량을 다 맞추기 어려워졌어요. 바이어에게 일부만 먼저 보내고 나머지는 언제 보낼지 알리는 짧은 이메일을 써 보세요.",
+  "en": "Write a short email telling a buyer you can send only part of the order now and when the rest will ship.",
+  "hints": ["Due to higher-than-expected demand", "partial shipment", "backorder"],
+  "model": "Dear Ms. Silva,\n\nDue to higher-than-expected demand, we cannot ship your full order of 4,000 cushion compacts this month. We can send 2,500 units next week as a partial shipment, and the remaining 1,500 units will be on backorder until mid-January. We are sorry for the inconvenience and will give your next order priority.\n\nBest regards,\nMinsu Lee"
+ }
+}

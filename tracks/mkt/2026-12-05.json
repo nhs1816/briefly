@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-05",
+ "track": "mkt",
+ "theme": "타 브랜드와 공동 마케팅 제안",
+ "en": "Co-branding",
+ "words": [
+  ["co-branded", "adj", "공동 브랜드의", "We are planning a co-branded gift set for Valentine's Day.", "밸런타인데이용 공동 브랜드 선물 세트를 기획하고 있어요."],
+  ["partnership", "n", "제휴, 파트너십", "This partnership could introduce us to a new audience.", "이번 제휴로 새로운 고객층에게 우리를 알릴 수 있어요."],
+  ["cross-promotion", "n", "교차 홍보", "Both brands will post the campaign for cross-promotion.", "두 브랜드 모두 교차 홍보를 위해 캠페인을 올릴 거예요."]
+ ],
+ "exprs": [
+  ["제안", "We'd love to explore ...", "…를 함께 검토해 보고 싶어요", "We'd love to explore a partnership with your brand next spring.", ["We'd love to ___ a partnership with your team.", "explore", ["explore", "explain", "expect"]]],
+  ["회의", "It's a win-win.", "서로에게 이득이에요.", "Your fans get a new product and we reach new customers. It's a win-win.", ["This collaboration is a win-___ for both brands.", "win", ["win", "gain", "best"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Partnership Idea – Spring Co-branded Kit",
+  "text": "Hi Emma,\n\nI'm Minsu from the marketing team at Lumi Skin. We are big fans of your tea brand and the calm, natural mood of your Instagram.\n\nWe'd love to explore a co-branded spring kit that pairs our green tea mask with your herbal tea. Each brand would sell the kit on its own site, and we would run a cross-promotion with shared giveaway posts in March.\n\nOur followers love self-care routines, so we believe this partnership is a win-win.\n\nWould you be open to a short call next week?\n\nBest,\nMinsu",
+  "gloss": {
+   "pairs": "짝지어 묶다",
+   "herbal tea": "허브차",
+   "self-care": "자기 관리",
+   "be open to": "…할 의향이 있다"
+  },
+  "qs": [
+   ["제안한 공동 키트에 들어가는 것은?", "녹차 마스크와 허브차", ["녹차 마스크와 허브차", "허브차와 머그컵", "녹차 마스크와 수건"]],
+   ["교차 홍보는 어떻게 하나요?", "3월에 함께 경품 게시물을 올린다", ["3월에 함께 경품 게시물을 올린다", "오프라인 매장에서 행사한다", "TV 광고를 함께 한다"]]
+  ]
+ },
+ "write": {
+  "task": "잘 어울리는 다른 브랜드에 공동 마케팅을 처음 제안하는 짧은 이메일을 써 보세요. 아이디어와 서로의 이점을 넣어요.",
+  "en": "Write a short first email proposing a joint marketing project to another brand, with your idea and the benefits for both sides.",
+  "hints": ["We'd love to explore", "co-branded", "cross-promotion", "It's a win-win"],
+  "model": "Hi Ryan,\n\nI'm Minsu from Lumi Skin. We'd love to explore a co-branded summer kit with your sunglasses brand: our sun stick plus your travel case. We could also run a cross-promotion on both Instagram accounts. You'd reach skincare fans, and we'd reach your fashion followers. It's a win-win. Could we talk next week?\n\nBest,\nMinsu"
+ }
+}

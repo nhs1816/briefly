@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-05",
+ "theme": "업무 우선순위 정하기",
+ "en": "Prioritizing",
+ "words": [
+  [
+   "backlog",
+   "n",
+   "밀린 일",
+   "We have a backlog of customer emails to answer.",
+   "답해야 할 고객 이메일이 밀려 있어요."
+  ],
+  [
+   "time-sensitive",
+   "adj",
+   "시간이 촉박한, 기한이 정해진",
+   "This request is time-sensitive, so please handle it today.",
+   "이 요청은 기한이 촉박하니 오늘 처리해 주세요."
+  ],
+  [
+   "delegate",
+   "v",
+   "(업무를) 맡기다, 위임하다",
+   "I delegated the training to Daniel so I could finish the report.",
+   "보고서를 끝내려고 교육은 Daniel에게 맡겼어요."
+  ],
+  [
+   "bandwidth",
+   "n",
+   "(일을 더 맡을) 여유",
+   "I don't have the bandwidth to take on another project.",
+   "프로젝트를 하나 더 맡을 여유가 없어요."
+  ],
+  [
+   "put on hold",
+   "phr",
+   "보류하다",
+   "Let's put the website update on hold for now.",
+   "웹사이트 업데이트는 일단 보류해요."
+  ]
+ ],
+ "exprs": [
+  [
+   "회의",
+   "Let's focus on ... first.",
+   "…부터 먼저 집중하죠.",
+   "We have a lot on our plate, so let's focus on the launch first.",
+   [
+    "Let's ___ on the client report first.",
+    "focus",
+    [
+     "focus",
+     "take",
+     "give"
+    ]
+   ]
+  ],
+  [
+   "이메일",
+   "I'm tied up with ...",
+   "…때문에 지금 손을 뗄 수 없어요.",
+   "I'm tied up with the budget review today, but I can help tomorrow.",
+   [
+    "I'm ___ up with the budget report today.",
+    "tied",
+    [
+     "tied",
+     "put",
+     "made"
+    ]
+   ]
+  ],
+  [
+   "보고",
+   "put ... on the back burner",
+   "…를 뒤로 미루다",
+   "We decided to put the logo redesign on the back burner until January.",
+   [
+    "Let's put the website update on the back ___.",
+    "burner",
+    [
+     "burner",
+     "door",
+     "line"
+    ]
+   ]
+  ]
+ ],
+ "listen": {
+  "title": "이번 주 할 일 정리하기",
+  "lines": [
+   [
+    "A",
+    "Jenny, you look busy. How is your workload this week?"
+   ],
+   [
+    "B",
+    "Honestly, it's a lot. I have the sales report, the event plan, and the new hire training."
+   ],
+   [
+    "A",
+    "Which one is the most urgent?"
+   ],
+   [
+    "B",
+    "The sales report. The director needs it by Wednesday."
+   ],
+   [
+    "A",
+    "Then let's focus on the report first and put the event plan on hold."
+   ],
+   [
+    "B",
+    "That helps a lot. Could someone else run the training?"
+   ],
+   [
+    "A",
+    "I'll ask Daniel. He has more bandwidth right now."
+   ]
+  ],
+  "qs": [
+   [
+    "가장 급한 일은 무엇인가요?",
+    "매출 보고서",
+    [
+     "매출 보고서",
+     "행사 계획",
+     "신입 교육"
+    ]
+   ],
+   [
+    "행사 계획은 어떻게 하기로 했나요?",
+    "일단 보류한다",
+    [
+     "일단 보류한다",
+     "Daniel에게 넘긴다",
+     "오늘 끝낸다"
+    ]
+   ]
+  ],
+  "dict": "Which one is the most urgent?"
+ },
+ "read": {
+  "kind": "Memo",
+  "title": "Team Priorities for Next Week",
+  "text": "To: Marketing Team\nFrom: Hana Park\n\nAs many of you know, our workload has increased since the holiday campaign started. To make sure we meet our most important deadlines, I'd like everyone to prioritize the following tasks next week.\n\nFirst, the year-end sales report must be completed by Wednesday. Second, all holiday ads need final approval by Thursday so that they can go live on time.\n\nThe brand video and the website redesign will be put on hold until January. If you are currently working on either project, please save your files and pause your work.\n\nIf you feel you don't have the bandwidth to finish your tasks, please tell me as soon as possible. I would rather adjust the schedule early than miss a deadline.\n\nThank you for your hard work.",
+  "gloss": {
+   "increased": "늘어났다",
+   "make sure": "확실히 하다",
+   "approval": "승인",
+   "go live": "공개되다, 게시되다",
+   "adjust": "조정하다",
+   "would rather": "차라리 …하겠다"
+  },
+  "qs": [
+   [
+    "수요일까지 끝내야 하는 일은?",
+    "연말 매출 보고서",
+    [
+     "연말 매출 보고서",
+     "연말 광고 승인",
+     "브랜드 영상"
+    ]
+   ],
+   [
+    "1월까지 보류되는 일은?",
+    "브랜드 영상과 웹사이트 개편",
+    [
+     "브랜드 영상과 웹사이트 개편",
+     "매출 보고서와 광고",
+     "연말 캠페인 전체"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "팀장님이 새 업무를 맡겼는데 지금 하고 있는 일도 마감이 급해요. 어느 일을 먼저 해야 할지 묻는 짧은 이메일을 써 보세요.",
+  "en": "Write a short email to your manager asking which task to prioritize, because your current work also has an urgent deadline.",
+  "hints": [
+   "I'm tied up with",
+   "prioritize",
+   "urgent",
+   "bandwidth"
+  ],
+  "model": "Hi Ms. Park,\n\nThank you for the new project. I'm happy to help, but I'm tied up with the client report, which is due this Friday. I'm afraid I don't have the bandwidth to work on both at the same time. Could you let me know which one I should prioritize? If the new project is more urgent, I'll ask Daniel to help with the report.\n\nBest regards,\nMinsu"
+ }
+}

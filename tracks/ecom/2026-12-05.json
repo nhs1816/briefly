@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-05",
+ "track": "ecom",
+ "theme": "경쟁 상품 분석",
+ "en": "Competitor Analysis",
+ "words": [
+  ["competitor", "n", "경쟁사, 경쟁 상품", "Our main competitor lowered its price by 15%.", "주요 경쟁 상품이 가격을 15% 내렸어요."],
+  ["price point", "n", "가격대", "Most best-sellers in this category sit at the $20 price point.", "이 카테고리 베스트셀러 대부분이 20달러 가격대예요."],
+  ["differentiate", "v", "차별화하다", "We need to differentiate our serum with clinical test results.", "임상 시험 결과로 우리 세럼을 차별화해야 해요."]
+ ],
+ "exprs": [
+  ["보고", "stand out from ...", "…보다 눈에 띄다", "A clear main image will help us stand out from similar products.", ["Our new images help us stand ___ from other brands.", "out", ["out", "up", "off"]]],
+  ["회의", "keep an eye on ...", "…를 계속 지켜보다", "Let's keep an eye on their reviews after the price drop.", ["Please keep an ___ on their price this week.", "eye", ["eye", "look", "watch"]]]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "Weekly Competitor Check – Vitamin C Serums",
+  "text": "This week we compared our vitamin C serum with the top three competitors on Amazon.\n\nAll three sell at a lower price point, between $16 and $19, while ours is $24. However, their reviews often mention stickiness and a strong smell. Our serum has a 4.6-star rating and many reviews praise its light texture.\n\nTo differentiate our product, we suggest adding \"lightweight, non-sticky\" to the first bullet point and showing the texture in the main video. We do not recommend a price cut at this stage.\n\nWe will keep an eye on competitor prices during the holiday season.",
+  "gloss": {
+   "compared": "비교했다",
+   "stickiness": "끈적임",
+   "praise": "칭찬하다",
+   "price cut": "가격 인하"
+  },
+  "qs": [
+   ["경쟁 상품 리뷰에 자주 나오는 불만은?", "끈적임과 강한 향", ["끈적임과 강한 향", "비싼 가격", "느린 배송"]],
+   ["보고서가 제안하는 것은?", "제품 문구와 영상에 가벼운 질감 강조", ["제품 문구와 영상에 가벼운 질감 강조", "가격을 바로 인하", "광고 예산 축소"]]
+  ]
+ },
+ "write": {
+  "task": "경쟁 상품이 가격을 내렸어요. 팀장에게 가격 대신 차별화 포인트로 대응하자고 제안하는 짧은 메시지를 써 보세요.",
+  "en": "Write a short message suggesting your manager respond to a competitor's price drop by highlighting what makes your product different.",
+  "hints": ["competitor", "differentiate", "stand out from", "keep an eye on"],
+  "model": "Hi Jisoo,\n\nOur main competitor cut its price to $17 this week. Instead of lowering our price, I suggest we differentiate our cream with its 72-hour moisture test result. We could add it to the main image so that we stand out from similar products. I'll keep an eye on our sales and report back on Friday.\n\nThanks,\nMinsu"
+ }
+}
