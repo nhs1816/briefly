@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-06",
+ "track": "mkt",
+ "theme": "SNS 논란 대응",
+ "en": "Handling Backlash",
+ "words": [
+  ["backlash", "n", "(대중의) 거센 반발", "The ad caused a backlash because it seemed to mock dry skin.", "그 광고는 건조한 피부를 놀리는 것처럼 보여 거센 반발을 샀어요."],
+  ["statement", "n", "공식 입장문", "We will post a statement on Instagram this afternoon.", "오늘 오후에 인스타그램에 공식 입장문을 올릴 거예요."],
+  ["take down", "phr", "(게시물을) 내리다", "We decided to take down the video within an hour of the first complaints.", "첫 항의가 나온 지 한 시간 안에 영상을 내리기로 했어요."]
+ ],
+ "exprs": [
+  ["공지", "We hear your concerns.", "여러분의 우려를 잘 듣고 있어요.", "We hear your concerns, and we are reviewing the campaign.", ["We ___ your concerns and are taking action.", "hear", ["hear", "listen", "sound"]]],
+  ["내부", "Let's get ahead of ...", "…에 먼저 대응하죠.", "Let's get ahead of the story before it spreads further.", ["Let's get ___ of the issue before it spreads.", "ahead", ["ahead", "front", "before"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Response Plan for the Mask Video",
+  "text": "To: Marketing Team\nFrom: Hana Park\n\nAs you know, our latest sheet mask video received a strong backlash yesterday. Many followers said the joke about skin problems was hurtful.\n\nWe have already taken down the video. Today, we will post a short statement on Instagram and TikTok. It will apologize clearly and explain what we will change. Please do not reply to angry comments individually until the statement is live.\n\nJenny will check comments and DMs every two hours and share a summary with me. Let's get ahead of the issue and show that we hear our customers.",
+  "gloss": {
+   "hurtful": "상처를 주는",
+   "individually": "하나하나 개별적으로",
+   "is live": "게시되다",
+   "summary": "요약"
+  },
+  "qs": [
+   ["팀이 이미 한 일은?", "영상을 내렸다", ["영상을 내렸다", "입장문을 올렸다", "댓글에 하나하나 답했다"]],
+   ["Jenny가 맡은 일은?", "2시간마다 댓글과 DM 확인", ["2시간마다 댓글과 DM 확인", "입장문 작성", "새 영상 촬영"]]
+  ]
+ },
+ "write": {
+  "task": "광고 문구가 오해를 사서 댓글에 항의가 이어지고 있어요. 팔로워들에게 올릴 짧은 사과 공지를 써 보세요.",
+  "en": "Write a short apology post for followers after an ad caption was misunderstood.",
+  "hints": ["We hear your concerns", "take down", "statement"],
+  "model": "We hear your concerns about the caption in our recent ad. It was never our intention to make anyone feel bad about their skin, and we are truly sorry. We have taken down the post and will review all of our future content more carefully. Thank you for telling us honestly. We will do better."
+ }
+}

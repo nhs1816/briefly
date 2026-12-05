@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-06",
+ "track": "ecom",
+ "theme": "상품 카테고리 바로잡기",
+ "en": "Category Placement",
+ "words": [
+  ["browse node", "n", "(아마존) 상품 카테고리 경로", "Our toner was listed under the wrong browse node.", "우리 토너가 잘못된 카테고리 경로에 등록돼 있었어요."],
+  ["Best Sellers Rank", "n", "베스트셀러 순위(BSR)", "Our Best Sellers Rank improved after we changed the category.", "카테고리를 바꾼 뒤 베스트셀러 순위가 올랐어요."],
+  ["misclassified", "adj", "분류가 잘못된", "The sunscreen was misclassified as a hair product.", "선크림이 헤어 제품으로 잘못 분류돼 있었어요."]
+ ],
+ "exprs": [
+  ["문의", "Could you move ... to the correct category?", "…를 올바른 카테고리로 옮겨 주시겠어요?", "Could you move our vitamin C serum to the correct category?", ["Could you move our serum to the ___ category?", "correct", ["correct", "correctly", "correction"]]],
+  ["보고", "As a result of ..., ...", "…한 결과…", "As a result of the category change, our page views went up by 20%.", ["As a ___ of the change, our sales went up.", "result", ["result", "reason", "cause"]]]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "Category Fix Results – Snail Essence",
+  "text": "After we noticed that our snail essence was misclassified under Hair Care, we opened a case with Seller Support and asked them to move it to the correct browse node, Skin Care > Face Serums.\n\nThe change was made on November 28. As a result of the category change, the product now appears in more relevant searches. Its Best Sellers Rank improved from #4,200 to #1,350 in one week, and daily sessions increased by 35%.\n\nWe recommend checking the category of all 12 of our listings every quarter, since categories can change without notice.",
+  "gloss": {
+   "opened a case": "문의를 접수했다",
+   "relevant": "관련 있는",
+   "sessions": "(상품 페이지) 방문 수",
+   "without notice": "예고 없이"
+  },
+  "qs": [
+   ["원래 잘못 등록돼 있던 카테고리는?", "헤어 케어", ["헤어 케어", "페이스 세럼", "바디 케어"]],
+   ["보고서가 권하는 것은?", "분기마다 모든 리스팅의 카테고리 확인", ["분기마다 모든 리스팅의 카테고리 확인", "광고 예산 늘리기", "새 리스팅 만들기"]]
+  ]
+ },
+ "write": {
+  "task": "우리 립밤이 엉뚱한 카테고리에 올라가 있어요. 셀러 지원팀에 올바른 카테고리로 옮겨 달라고 요청하는 짧은 문의를 써 보세요.",
+  "en": "Write a short message asking Seller Support to move your lip balm to the correct category.",
+  "hints": ["misclassified", "browse node", "Could you move ... to the correct category?"],
+  "model": "Hello,\n\nOur lip balm (SKU LB-101) is misclassified under Kitchen & Dining. Could you move it to the correct browse node, Beauty > Lip Care? Customers cannot find it in lip care searches, and our sales have dropped this month. Thank you for your help.\n\nBest regards,\nMinsu"
+ }
+}

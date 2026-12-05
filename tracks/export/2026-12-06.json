@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-06",
+ "track": "export",
+ "theme": "샘플 피드백 반영",
+ "en": "Sample Feedback",
+ "words": [
+  ["texture", "n", "제형, 사용감", "The buyer liked the scent but wanted a lighter texture.", "바이어는 향은 좋아했지만 더 가벼운 제형을 원했어요."],
+  ["reformulate", "v", "(제품 처방을) 다시 만들다", "Our lab can reformulate the cream within three weeks.", "연구소에서 3주 안에 크림 처방을 다시 만들 수 있어요."],
+  ["sign off on", "phr", "최종 승인하다", "Once you sign off on the new sample, we will start mass production.", "새 샘플을 최종 승인해 주시면 대량 생산을 시작할게요."]
+ ],
+ "exprs": [
+  ["이메일", "Based on your feedback, ...", "보내 주신 의견을 바탕으로…", "Based on your feedback, we have made the cream less sticky.", ["___ on your feedback, we adjusted the scent.", "Based", ["Based", "Basing", "Base"]]],
+  ["확인", "Please let us know if ... meets your expectations.", "…가 기대에 맞는지 알려 주세요.", "Please let us know if the revised sample meets your expectations.", ["Please let us know if the new sample ___ your expectations.", "meets", ["meets", "reaches", "fits"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Revised Sample – Hydrating Cream",
+  "text": "Dear Ms. Tanaka,\n\nThank you for testing our hydrating cream sample with your team. Based on your feedback, our lab has reformulated the cream to give it a lighter texture and a softer scent. The moisturizing ingredients and the price remain the same.\n\nWe sent the revised sample by express courier this morning, and it should arrive on Wednesday. Please let us know if the new sample meets your expectations.\n\nOnce you sign off on it, we can start mass production and ship the first order in about five weeks.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "hydrating": "보습의",
+   "revised": "수정된",
+   "remain the same": "그대로이다",
+   "mass production": "대량 생산"
+  },
+  "qs": [
+   ["새 샘플에서 바뀐 점은?", "더 가벼운 제형과 부드러운 향", ["더 가벼운 제형과 부드러운 향", "더 낮은 가격", "새로운 보습 성분"]],
+   ["승인 후 첫 주문은 언제쯤 선적되나요?", "약 5주 후", ["약 5주 후", "수요일", "약 3주 후"]]
+  ]
+ },
+ "write": {
+  "task": "바이어가 샘플의 향이 너무 강하다고 했어요. 의견을 반영해 새 샘플을 보내겠다고 알리는 짧은 이메일을 써 보세요.",
+  "en": "Write a short email telling a buyer you will send a new sample based on their feedback about the strong scent.",
+  "hints": ["Based on your feedback", "reformulate", "sign off on"],
+  "model": "Dear Mr. Garcia,\n\nThank you for your comments on our sun serum sample. Based on your feedback, our lab will reformulate it with a milder scent. We will send the new sample next Monday. Please let us know if it meets your expectations. Once you sign off on it, we will confirm the production schedule.\n\nBest regards,\nMinsu Lee"
+ }
+}

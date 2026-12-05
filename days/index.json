@@ -25,5 +25,6 @@
  {"date": "2026-12-02", "theme": "재택근무", "en": "Remote Work", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-03", "theme": "제품 설명하기", "en": "Product Explanations", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-04", "theme": "송년회 준비", "en": "Year-End Parties", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
- {"date": "2026-12-05", "theme": "업무 우선순위 정하기", "en": "Prioritizing", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
+ {"date": "2026-12-05", "theme": "업무 우선순위 정하기", "en": "Prioritizing", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
+ {"date": "2026-12-06", "theme": "전화 응대", "en": "Phone Calls", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
 ]

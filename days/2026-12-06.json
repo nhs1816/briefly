@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-06",
+ "theme": "전화 응대",
+ "en": "Phone Calls",
+ "words": [
+  ["extension", "n", "내선 번호", "You can reach me at extension 204.", "내선 204번으로 연락하시면 돼요."],
+  ["hold", "v", "(전화를 끊지 않고) 기다리다", "Could you hold for a moment while I check the order?", "주문을 확인하는 동안 잠시만 기다려 주시겠어요?"],
+  ["transfer", "v", "(전화를) 돌려 주다", "I'll transfer you to the shipping department.", "배송 부서로 전화를 돌려 드릴게요."],
+  ["voicemail", "n", "음성 메시지", "I left a voicemail, but he hasn't called back yet.", "음성 메시지를 남겼는데 아직 회신이 없어요."],
+  ["return a call", "phr", "회신 전화를 하다", "I'm returning your call from this morning.", "오늘 아침에 주신 전화에 회신드려요."]
+ ],
+ "exprs": [
+  ["인사", "May I ask who's calling?", "누구신지 여쭤봐도 될까요?", "Good morning, Bloom Labs. May I ask who's calling?", ["May I ask who's ___?", "calling", ["calling", "called", "call"]]],
+  ["메모", "Can I take a message?", "메시지를 전해 드릴까요?", "She's in a meeting right now. Can I take a message?", ["He's out of the office. Can I ___ a message?", "take", ["take", "make", "do"]]],
+  ["연결", "I'll put you through.", "연결해 드릴게요.", "One moment, please. I'll put you through to Mr. Kim.", ["One moment, please. I'll put you ___ to the sales team.", "through", ["through", "over", "across"]]]
+ ],
+ "listen": {
+  "title": "거래처 전화 받기",
+  "lines": [
+   ["A", "Good afternoon, Bloom Labs. This is Minsu speaking."],
+   ["B", "Hi, this is Rachel from Silverline Trading. Could I speak to Mr. Kim?"],
+   ["A", "I'm sorry, he's in a meeting right now. Can I take a message?"],
+   ["B", "Yes, please. I'm calling about the delivery date for our order."],
+   ["A", "Sure. Could I have your phone number?"],
+   ["B", "He already has it. Please ask him to call me back this afternoon."],
+   ["A", "No problem. I'll let him know as soon as he's free."]
+  ],
+  "qs": [
+   ["Rachel은 왜 전화했나요?", "주문 배송일 때문에", ["주문 배송일 때문에", "가격을 물어보려고", "회의 일정 때문에"]],
+   ["Rachel이 부탁한 것은 무엇인가요?", "오늘 오후에 다시 전화해 달라", ["오늘 오후에 다시 전화해 달라", "이메일을 보내 달라", "내일 사무실로 와 달라"]]
+  ],
+  "dict": "I'm calling about the delivery date for our order."
+ },
+ "read": {
+  "kind": "Guide",
+  "title": "How to Answer Customer Calls",
+  "text": "To provide better service, everyone who answers customer calls should follow these simple guidelines.\n\nFirst, answer within three rings and greet the caller with the company name and your own name. If the caller asks for someone who is not available, offer to take a message instead of asking them to call again later.\n\nWhen you take a message, write down the caller's name, phone number, and the reason for the call. Then send it to your colleague by chat right away.\n\nIf you need to put a caller on hold, ask for permission first and check back every minute. Never leave a customer waiting in silence.\n\nFinally, before you transfer a call, briefly explain the situation to your colleague so the customer doesn't have to repeat everything.",
+  "gloss": {
+   "greet": "인사하다",
+   "available": "(통화가) 가능한",
+   "permission": "허락",
+   "in silence": "아무 말 없이",
+   "briefly": "간단히",
+   "repeat": "다시 말하다"
+  },
+  "qs": [
+   ["전화는 몇 번 울리기 전에 받아야 하나요?", "세 번", ["세 번", "한 번", "다섯 번"]],
+   ["전화를 돌리기 전에 해야 할 일은?", "동료에게 상황을 간단히 설명한다", ["동료에게 상황을 간단히 설명한다", "고객에게 다시 걸라고 한다", "메시지를 이메일로 보낸다"]]
+  ]
+ },
+ "write": {
+  "task": "팀장님이 회의 중일 때 거래처 담당자가 전화했어요. 팀장님께 전화 메모를 남기는 짧은 메시지를 써 보세요.",
+  "en": "Write a short message to your manager about a call from a client while they were in a meeting.",
+  "hints": ["take a message", "call back", "return a call", "extension"],
+  "model": "Hi Mr. Kim,\n\nRachel Brown from Silverline Trading called at 2:30 p.m. while you were in a meeting. She was calling about the delivery date for their December order. She asked you to return her call this afternoon. Her number is 555-0142, extension 12.\n\nThanks,\nMinsu"
+ }
+}
