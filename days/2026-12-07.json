@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-07",
+ "theme": "후속 확인 메일 보내기",
+ "en": "Following Up",
+ "words": [
+  [
+   "reminder",
+   "n",
+   "다시 알려 주는 것, 리마인더",
+   "I sent a quick reminder about tomorrow's deadline.",
+   "내일 마감에 대해 짧게 다시 알려 드렸어요."
+  ],
+  [
+   "unanswered",
+   "adj",
+   "답을 받지 못한",
+   "My email to the supplier is still unanswered.",
+   "협력사에 보낸 메일에 아직 답이 없어요."
+  ],
+  [
+   "nudge",
+   "v",
+   "(살짝) 재촉하다",
+   "Could you nudge the design team about the new banner?",
+   "새 배너 건으로 디자인팀에 한 번 더 말해 주시겠어요?"
+  ],
+  [
+   "status",
+   "n",
+   "진행 상황",
+   "What's the status of the price list?",
+   "가격표는 어떻게 진행되고 있나요?"
+  ],
+  [
+   "promptly",
+   "adv",
+   "신속하게, 바로",
+   "Thank you for replying so promptly.",
+   "이렇게 빨리 답해 주셔서 감사해요."
+  ]
+ ],
+ "exprs": [
+  [
+   "이메일",
+   "I'm following up on ...",
+   "…와 관련해 다시 연락드려요",
+   "I'm following up on my email from last Tuesday.",
+   [
+    "I'm following ___ on my request from last week.",
+    "up",
+    [
+     "up",
+     "out",
+     "off"
+    ]
+   ]
+  ],
+  [
+   "이메일",
+   "Just a friendly reminder that ...",
+   "…라는 점 다시 한번 알려 드려요",
+   "Just a friendly reminder that the report is due on Friday.",
+   [
+    "Just a friendly ___ that the survey closes today.",
+    "reminder",
+    [
+     "reminder",
+     "remember",
+     "remind"
+    ]
+   ]
+  ],
+  [
+   "업무",
+   "Any update on ...?",
+   "…는 어떻게 되어 가나요?",
+   "Hi Jenny, any update on the shipping schedule?",
+   [
+    "Hi Tom, any ___ on the new contract?",
+    "update",
+    [
+     "update",
+     "updating",
+     "updated"
+    ]
+   ]
+  ]
+ ],
+ "listen": {
+  "title": "답장 없는 요청 다시 확인하기",
+  "lines": [
+   [
+    "A",
+    "Hi Daniel, do you have a minute?"
+   ],
+   [
+    "B",
+    "Sure, Minsu. What's up?"
+   ],
+   [
+    "A",
+    "I'm following up on the budget numbers I asked for last week."
+   ],
+   [
+    "B",
+    "Oh, I'm sorry. They're still pending my manager's approval."
+   ],
+   [
+    "A",
+    "I see. Do you know when they'll be ready?"
+   ],
+   [
+    "B",
+    "I'll nudge her today, so you should get them by Thursday."
+   ],
+   [
+    "A",
+    "That works. Thanks for checking on it."
+   ]
+  ],
+  "qs": [
+   [
+    "민수가 받지 못한 것은 무엇인가요?",
+    "예산 수치",
+    [
+     "예산 수치",
+     "회의 자료",
+     "거래처 연락처"
+    ]
+   ],
+   [
+    "Daniel은 언제까지 보내 준다고 했나요?",
+    "목요일",
+    [
+     "목요일",
+     "오늘 오후",
+     "다음 주 월요일"
+    ]
+   ]
+  ],
+  "dict": "They're still pending my manager's approval."
+ },
+ "read": {
+  "kind": "Email",
+  "title": "Following Up: Holiday Gift Set Photos",
+  "text": "Hi Laura,\n\nI hope your week is going well. I'm following up on my email from last Monday about the product photos for our holiday gift set.\n\nOur online store team needs the final images by this Friday to update the product page before the sale starts. At the moment, the photos for the hand cream and the lip balm are still pending.\n\nCould you let me know the status? If anything is holding you back, such as missing samples or unclear instructions, please tell me and I will sort it out promptly.\n\nJust a friendly reminder that we can also accept draft images first and replace them later if that helps.\n\nThank you for your help.\n\nBest regards,\nMinsu",
+  "gloss": {
+   "holiday gift set": "연말 선물 세트",
+   "product page": "상품 상세 페이지",
+   "draft": "초안의, 임시의",
+   "replace": "교체하다",
+   "holding you back": "지연시키는",
+   "sort it out": "해결하다"
+  },
+  "qs": [
+   [
+    "아직 받지 못한 사진은 어떤 제품인가요?",
+    "핸드크림과 립밤",
+    [
+     "핸드크림과 립밤",
+     "선크림과 토너",
+     "향수와 바디로션"
+    ]
+   ],
+   [
+    "민수가 도움이 되도록 제안한 것은?",
+    "임시 이미지를 먼저 받고 나중에 교체하기",
+    [
+     "임시 이미지를 먼저 받고 나중에 교체하기",
+     "세일 시작일을 미루기",
+     "다른 사진작가를 구하기"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "협력사에 견적서를 요청한 지 일주일이 지났는데 답이 없어요. 정중하게 진행 상황을 묻는 후속 메일을 써 보세요.",
+  "en": "Write a polite follow-up email asking a supplier about a quotation you requested a week ago.",
+  "hints": [
+   "I'm following up on",
+   "Any update on",
+   "pending",
+   "promptly"
+  ],
+  "model": "Hi Mr. Park,\n\nI'm following up on my request last Monday for a quotation on 5,000 glass bottles. Any update on the price and lead time? We need to finalize our order by next Wednesday, so a reply by Friday would be very helpful. If any information is still pending from our side, please let me know and I will send it promptly.\n\nThank you,\nMinsu"
+ }
+}

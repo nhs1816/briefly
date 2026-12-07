@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-08",
+ "track": "export",
+ "theme": "환율 변동과 견적 통화",
+ "en": "Exchange Rates",
+ "words": [
+  [
+   "exchange rate",
+   "n",
+   "환율",
+   "The exchange rate has moved a lot this month.",
+   "이번 달에 환율이 많이 움직였어요."
+  ],
+  [
+   "fluctuation",
+   "n",
+   "변동",
+   "Currency fluctuation can quickly reduce our profit.",
+   "환율 변동은 우리 이익을 빠르게 줄일 수 있어요."
+  ],
+  [
+   "lock in",
+   "phr",
+   "(가격·조건을) 확정해 두다",
+   "If you order this week, you can lock in the current price.",
+   "이번 주에 주문하시면 현재 가격으로 확정하실 수 있어요."
+  ]
+ ],
+ "exprs": [
+  [
+   "협상",
+   "Due to recent changes in ...",
+   "최근 …의 변화로 인해",
+   "Due to recent changes in the exchange rate, we need to review our prices.",
+   [
+    "___ to recent changes in the exchange rate, we updated the quote.",
+    "Due",
+    [
+     "Due",
+     "Because",
+     "Owing of"
+    ]
+   ]
+  ],
+  [
+   "제안",
+   "We are happy to quote in ...",
+   "…(통화)로 견적을 드릴 수 있어요",
+   "We are happy to quote in euros if that is easier for you.",
+   [
+    "We are happy to quote ___ US dollars or euros.",
+    "in",
+    [
+     "in",
+     "by",
+     "with"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Price Validity and Currency",
+  "text": "Dear Ms. Novak,\n\nThank you for your interest in our cleansing foam. Due to recent changes in the exchange rate, our quotation is valid for 14 days instead of the usual 30 days.\n\nWe are happy to quote in euros if that makes your budgeting easier. If you confirm your order by December 22, you can lock in the current price for the whole first shipment.\n\nWe will review prices again in January, so please let us know if you have any questions.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "cleansing foam": "클렌징 폼",
+   "instead of": "…대신에",
+   "budgeting": "예산 짜기",
+   "whole": "전체의"
+  },
+  "qs": [
+   [
+    "이번 견적의 유효 기간은?",
+    "14일",
+    [
+     "14일",
+     "30일",
+     "22일"
+    ]
+   ],
+   [
+    "12월 22일까지 주문을 확정하면?",
+    "첫 선적 전체를 현재 가격으로 확정할 수 있다",
+    [
+     "첫 선적 전체를 현재 가격으로 확정할 수 있다",
+     "10% 할인을 받는다",
+     "무료 샘플을 받는다"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "바이어가 달러 대신 유로로 견적을 원해요. 유로 견적을 보내며 환율 때문에 유효 기간이 짧다는 점을 알리는 이메일을 써 보세요.",
+  "en": "Write an email sending a quote in euros and explaining the short validity due to exchange rates.",
+  "hints": [
+   "We are happy to quote in",
+   "Due to recent changes in",
+   "lock in"
+  ],
+  "model": "Dear Mr. Schmidt,\n\nAs requested, we are happy to quote in euros. Please find the attached price list. Due to recent changes in the exchange rate, these prices are valid until December 31. If you confirm your order before then, you can lock in these prices for the first shipment.\n\nBest regards,\nMinsu Lee"
+ }
+}

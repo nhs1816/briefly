@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-07",
+ "track": "export",
+ "theme": "연말 휴무·선적 마감 안내",
+ "en": "Holiday Closure",
+ "words": [
+  [
+   "closure",
+   "n",
+   "(일시적) 휴무, 휴업",
+   "Our factory closure runs from December 26 to January 2.",
+   "저희 공장 휴무는 12월 26일부터 1월 2일까지예요."
+  ],
+  [
+   "booking",
+   "n",
+   "(선박) 선적 예약",
+   "Please confirm your order this week so we can make the booking.",
+   "선적 예약을 할 수 있도록 이번 주에 주문을 확정해 주세요."
+  ],
+  [
+   "resume",
+   "v",
+   "재개하다",
+   "Production will resume on January 3.",
+   "생산은 1월 3일에 재개돼요."
+  ]
+ ],
+ "exprs": [
+  [
+   "공지",
+   "Please note that ...",
+   "…라는 점 참고해 주세요",
+   "Please note that our office will be closed during the holidays.",
+   [
+    "Please ___ that the last shipment leaves on December 20.",
+    "note",
+    [
+     "note",
+     "notes",
+     "noting"
+    ]
+   ]
+  ],
+  [
+   "요청",
+   "To avoid any delays, ...",
+   "지연을 막기 위해…",
+   "To avoid any delays, please send your order by Friday.",
+   [
+    "To ___ any delays, please confirm the labels this week.",
+    "avoid",
+    [
+     "avoid",
+     "prevent from",
+     "escape"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Notice",
+  "title": "Year-End Holiday Schedule",
+  "text": "Dear Valued Partners,\n\nPlease note that our office and factory will be closed from December 26 to January 2 for the year-end holidays. Production and shipping will resume on January 3.\n\nThe last export shipment of the year will leave Busan on December 20. To avoid any delays, please send your purchase orders by December 10 so that we have enough time for production and the vessel booking.\n\nOrders received after this date will be shipped in the second week of January.\n\nThank you for your support this year.\n\nBest regards,\nBloom Labs Export Team",
+  "gloss": {
+   "valued partners": "소중한 거래처",
+   "vessel": "선박",
+   "received": "접수된",
+   "support": "성원"
+  },
+  "qs": [
+   [
+    "올해 마지막 수출 선적은 언제 출발하나요?",
+    "12월 20일",
+    [
+     "12월 20일",
+     "12월 26일",
+     "1월 3일"
+    ]
+   ],
+   [
+    "12월 10일 이후 받은 주문은 언제 선적되나요?",
+    "1월 둘째 주",
+    [
+     "1월 둘째 주",
+     "12월 마지막 주",
+     "1월 3일"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "해외 바이어에게 설 연휴(2월 중순) 휴무 일정과 그 전 주문 마감일을 알리는 짧은 이메일을 써 보세요.",
+  "en": "Write a short email telling a buyer about your Lunar New Year closure and the order deadline before it.",
+  "hints": [
+   "Please note that",
+   "To avoid any delays",
+   "closure",
+   "resume"
+  ],
+  "model": "Dear Mr. Wong,\n\nPlease note that our office will be closed from February 16 to February 18 for the Lunar New Year holidays. Shipping will resume on February 19. To avoid any delays, please send your next order by January 30.\n\nBest regards,\nMinsu Lee"
+ }
+}

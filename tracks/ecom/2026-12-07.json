@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-07",
+ "track": "ecom",
+ "theme": "선물 포장 옵션 설정",
+ "en": "Gift Options",
+ "words": [
+  [
+   "gift wrap",
+   "n",
+   "선물 포장",
+   "We turned on gift wrap for all our holiday sets.",
+   "연말 세트 전체에 선물 포장 옵션을 켰어요."
+  ],
+  [
+   "gift receipt",
+   "n",
+   "선물용 영수증(가격 미표시)",
+   "Customers can add a gift receipt without the price.",
+   "고객은 가격이 없는 선물용 영수증을 넣을 수 있어요."
+  ],
+  [
+   "eligible",
+   "adj",
+   "자격이 있는, 대상인",
+   "Only FBA items are eligible for gift messages.",
+   "FBA 상품만 선물 메시지 대상이에요."
+  ]
+ ],
+ "exprs": [
+  [
+   "설정",
+   "Make sure ... is enabled.",
+   "…가 켜져 있는지 확인하세요",
+   "Make sure the gift option is enabled for each SKU.",
+   [
+    "Make sure gift messages are ___ for the new bundle.",
+    "enabled",
+    [
+     "enabled",
+     "enabling",
+     "enable"
+    ]
+   ]
+  ],
+  [
+   "리스팅",
+   "perfect for gifting",
+   "선물용으로 딱 좋은",
+   "This travel kit is perfect for gifting this season.",
+   [
+    "Our mini lip set is perfect ___ gifting.",
+    "for",
+    [
+     "for",
+     "to",
+     "with"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Gift Options Before the Holidays",
+  "text": "Team,\n\nHoliday orders are rising, and many shoppers are buying our products as presents. Please make sure the gift option is enabled for all eligible SKUs in Seller Central by Wednesday.\n\nWhen gift wrap is selected, customers can also add a short message and a gift receipt. Let's also add the phrase \"perfect for gifting\" to the second bullet point of our three holiday sets.\n\nI will check the settings on Thursday and share the gift order numbers next Monday.\n\nThanks,\nMinsu",
+  "gloss": {
+   "shoppers": "쇼핑객",
+   "presents": "선물",
+   "selected": "선택된",
+   "bullet point": "상품 특징 항목"
+  },
+  "qs": [
+   [
+    "수요일까지 해야 할 일은?",
+    "대상 SKU의 선물 옵션 켜기",
+    [
+     "대상 SKU의 선물 옵션 켜기",
+     "선물 세트 가격 내리기",
+     "새 이미지 올리기"
+    ]
+   ],
+   [
+    "'perfect for gifting' 문구는 어디에 넣나요?",
+    "연말 세트 세 개의 두 번째 특징 항목",
+    [
+     "연말 세트 세 개의 두 번째 특징 항목",
+     "상품 제목 맨 앞",
+     "A+ 콘텐츠 첫 모듈"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "팀 메신저에 연말 선물 세트의 선물 포장 옵션을 켜 달라고 담당자에게 요청하는 짧은 메시지를 써 보세요.",
+  "en": "Write a short message asking a teammate to turn on the gift wrap option for the holiday sets.",
+  "hints": [
+   "Make sure ... is enabled",
+   "eligible",
+   "gift wrap"
+  ],
+  "model": "Hi Jisoo, could you turn on gift wrap for our two holiday sets today? Please also make sure gift messages are enabled. Both sets are FBA, so they should be eligible. Thanks!"
+ }
+}

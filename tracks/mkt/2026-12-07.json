@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-07",
+ "track": "mkt",
+ "theme": "연간 SNS 결산 보고",
+ "en": "Year in Review",
+ "words": [
+  [
+   "milestone",
+   "n",
+   "주요 성과, 이정표",
+   "Reaching 100,000 followers was our biggest milestone this year.",
+   "팔로워 10만 명 달성이 올해 가장 큰 성과였어요."
+  ],
+  [
+   "recap",
+   "n",
+   "요약, 정리",
+   "I'll share a quick recap of this year's campaigns.",
+   "올해 캠페인을 짧게 정리해서 공유할게요."
+  ],
+  [
+   "year-over-year growth",
+   "n",
+   "전년 대비 성장",
+   "Our engagement showed 40% year-over-year growth.",
+   "참여율이 전년 대비 40% 성장했어요."
+  ]
+ ],
+ "exprs": [
+  [
+   "보고",
+   "Looking back on this year, ...",
+   "올해를 돌아보면…",
+   "Looking back on this year, short videos drove most of our growth.",
+   [
+    "Looking ___ on this year, our reels performed best.",
+    "back",
+    [
+     "back",
+     "after",
+     "over"
+    ]
+   ]
+  ],
+  [
+   "계획",
+   "Building on this, ...",
+   "이를 바탕으로…",
+   "Building on this, we will run more creator collaborations next year.",
+   [
+    "___ on this success, we plan to expand to TikTok.",
+    "Building",
+    [
+     "Building",
+     "Built",
+     "Build"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "2026 Instagram Recap",
+  "text": "Looking back on this year, our Instagram account reached two major milestones. We passed 100,000 followers in August, and our toner reel became our first video with over one million views.\n\nOverall, engagement rose 40% year-over-year, mainly thanks to short tutorials and creator content. Static product photos, however, performed below average.\n\nBuilding on this, we plan to post four reels a week in 2027 and work with ten long-term creators.",
+  "gloss": {
+   "passed": "넘어섰다",
+   "overall": "전체적으로",
+   "mainly thanks to": "주로 …덕분에",
+   "static": "정지된(움직이지 않는)",
+   "below average": "평균 이하로"
+  },
+  "qs": [
+   [
+    "팔로워 10만 명을 넘은 시기는?",
+    "8월",
+    [
+     "8월",
+     "12월",
+     "3월"
+    ]
+   ],
+   [
+    "성과가 평균 이하였던 콘텐츠는?",
+    "제품 사진(정지 이미지)",
+    [
+     "제품 사진(정지 이미지)",
+     "짧은 튜토리얼",
+     "크리에이터 콘텐츠"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "팀장님께 올해 SNS 성과 중 핵심 두 가지와 내년 계획 한 가지를 정리한 짧은 메시지를 써 보세요.",
+  "en": "Write a short message to your manager summarizing two key SNS results this year and one plan for next year.",
+  "hints": [
+   "Looking back on this year",
+   "milestone",
+   "Building on this"
+  ],
+  "model": "Hi Ms. Choi,\n\nLooking back on this year, we had two big milestones: 100,000 followers and our first reel with a million views. Engagement also grew 40% year-over-year. Building on this, I suggest we focus more on reels next year.\n\nBest,\nMinsu"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-08",
+ "track": "ecom",
+ "theme": "제외 키워드 정리",
+ "en": "Negative Keywords",
+ "words": [
+  [
+   "negative keyword",
+   "n",
+   "제외 키워드",
+   "Add \"kids\" as a negative keyword for the anti-aging serum.",
+   "안티에이징 세럼에는 'kids'를 제외 키워드로 넣어 주세요."
+  ],
+  [
+   "irrelevant",
+   "adj",
+   "관련 없는",
+   "Many clicks came from irrelevant search terms.",
+   "관련 없는 검색어에서 클릭이 많이 들어왔어요."
+  ],
+  [
+   "wasted spend",
+   "n",
+   "낭비된 광고비",
+   "We cut our wasted spend by 18% last month.",
+   "지난달 낭비된 광고비를 18% 줄였어요."
+  ]
+ ],
+ "exprs": [
+  [
+   "보고",
+   "... are eating up our budget.",
+   "…가 예산을 잡아먹고 있어요",
+   "Broad search terms are eating up our budget.",
+   [
+    "These generic keywords are eating ___ our ad budget.",
+    "up",
+    [
+     "up",
+     "out",
+     "off"
+    ]
+   ]
+  ],
+  [
+   "제안",
+   "I suggest we exclude ...",
+   "…를 제외할 것을 제안해요",
+   "I suggest we exclude terms with no sales in 30 days.",
+   [
+    "I suggest we ___ search terms that never convert.",
+    "exclude",
+    [
+     "exclude",
+     "excluding",
+     "to exclude"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "Search Term Cleanup Results",
+  "text": "Last week we reviewed the search term report for our Sponsored Products campaigns. We found 42 irrelevant terms, such as \"dog shampoo\" and \"hair dye,\" that were eating up our budget without any sales.\n\nWe added them as negative keywords on Monday. As a result, wasted spend dropped by about $310 this week, and ACoS improved from 34% to 27%.\n\nI suggest we exclude new irrelevant terms every two weeks and keep a shared list so the whole team can use it.",
+  "gloss": {
+   "search term report": "검색어 보고서",
+   "such as": "…와 같은",
+   "as a result": "그 결과",
+   "shared list": "공유 목록"
+  },
+  "qs": [
+   [
+    "관련 없는 검색어는 몇 개였나요?",
+    "42개",
+    [
+     "42개",
+     "31개",
+     "27개"
+    ]
+   ],
+   [
+    "앞으로 얼마나 자주 정리하자고 제안했나요?",
+    "2주마다",
+    [
+     "2주마다",
+     "매일",
+     "한 달에 한 번"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "광고 대행사에 판매가 없는 검색어 몇 개를 제외 키워드로 넣어 달라고 요청하는 짧은 이메일을 써 보세요.",
+  "en": "Write a short email asking your ad agency to add some non-converting search terms as negative keywords.",
+  "hints": [
+   "are eating up our budget",
+   "I suggest we exclude",
+   "negative keyword",
+   "irrelevant"
+  ],
+  "model": "Hi Kelly,\n\nI checked last month's search term report. A few irrelevant terms, like \"baby lotion\" and \"men's shaving,\" are eating up our budget with no sales. I suggest we exclude them by adding them as negative keywords this week. Could you send me the updated list afterward?\n\nThanks,\nMinsu"
+ }
+}

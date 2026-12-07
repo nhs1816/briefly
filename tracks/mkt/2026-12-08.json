@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-08",
+ "track": "mkt",
+ "theme": "크리에이터 콘텐츠 광고 활용",
+ "en": "Whitelisting",
+ "words": [
+  [
+   "whitelisting",
+   "n",
+   "(크리에이터 계정으로) 광고 집행 권한 받기",
+   "With whitelisting, we can run ads from the creator's account.",
+   "화이트리스팅을 하면 크리에이터 계정으로 광고를 돌릴 수 있어요."
+  ],
+  [
+   "ad spend",
+   "n",
+   "광고 집행비",
+   "We plan to put $2,000 of ad spend behind her video.",
+   "그녀의 영상에 광고비 2,000달러를 쓸 계획이에요."
+  ],
+  [
+   "grant access",
+   "phr",
+   "접근 권한을 주다",
+   "Could you grant access to our ad account by Friday?",
+   "금요일까지 저희 광고 계정에 접근 권한을 주실 수 있을까요?"
+  ]
+ ],
+ "exprs": [
+  [
+   "요청",
+   "We'd love to run your post as an ad.",
+   "게시물을 광고로 집행하고 싶어요",
+   "Your review did so well that we'd love to run your post as an ad.",
+   [
+    "We'd love to ___ your video as an ad next month.",
+    "run",
+    [
+     "run",
+     "make",
+     "drive"
+    ]
+   ]
+  ],
+  [
+   "안내",
+   "for a period of ...",
+   "…동안",
+   "We'd like to use the post for a period of 60 days.",
+   [
+    "The ad will run for a ___ of 30 days.",
+    "period",
+    [
+     "period",
+     "time",
+     "length"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Partnership Ads Request",
+  "text": "Hi Mia,\n\nYour reel about our vitamin serum has received amazing comments, so we'd love to run your post as an ad on Instagram.\n\nThrough whitelisting, the ad would appear under your account name for a period of 45 days. We would pay all the ad spend and an extra fee of $500 for the usage. You can see the results at any time.\n\nIf you agree, please grant access in your Instagram settings, and I'll send you a step-by-step guide.\n\nBest,\nMinsu",
+  "gloss": {
+   "received": "받았다",
+   "appear": "보이다, 나타나다",
+   "extra fee": "추가 비용",
+   "step-by-step guide": "단계별 안내서"
+  },
+  "qs": [
+   [
+    "광고는 얼마 동안 집행되나요?",
+    "45일",
+    [
+     "45일",
+     "30일",
+     "60일"
+    ]
+   ],
+   [
+    "크리에이터에게 추가로 주는 비용은?",
+    "500달러",
+    [
+     "500달러",
+     "광고비 전액의 절반",
+     "무료 제품"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "반응이 좋았던 인플루언서 영상을 30일 동안 광고로 쓰고 싶다고 요청하는 짧은 DM을 써 보세요.",
+  "en": "Write a short DM asking an influencer to let you run their video as an ad for 30 days.",
+  "hints": [
+   "We'd love to run your post as an ad",
+   "for a period of",
+   "grant access"
+  ],
+  "model": "Hi Leo! Your cleansing balm video got great reactions. We'd love to run your post as an ad for a period of 30 days. We'll cover all the ad spend and pay a usage fee. If you're interested, could you grant access to our ad account? I'll send the details."
+ }
+}

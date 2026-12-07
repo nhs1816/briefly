@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-08",
+ "theme": "동료에게 도움 요청하기",
+ "en": "Asking for Help",
+ "words": [
+  [
+   "assistance",
+   "n",
+   "도움, 지원",
+   "Thank you for your assistance with the year-end report.",
+   "연말 보고서를 도와주셔서 감사해요."
+  ],
+  [
+   "swamped",
+   "adj",
+   "(일이) 너무 많아 정신없는",
+   "I'm swamped with orders this week.",
+   "이번 주에 주문이 몰려서 정신이 없어요."
+  ],
+  [
+   "spare",
+   "v",
+   "(시간을) 내다",
+   "Can you spare 20 minutes this afternoon?",
+   "오늘 오후에 20분 정도 시간 내 주실 수 있어요?"
+  ],
+  [
+   "pitch in",
+   "phr",
+   "힘을 보태다, 거들다",
+   "Everyone pitched in to finish the catalog on time.",
+   "모두가 힘을 보태서 카탈로그를 제때 끝냈어요."
+  ],
+  [
+   "return the favor",
+   "phr",
+   "신세를 갚다",
+   "Thanks a lot. I'll return the favor next time.",
+   "정말 고마워요. 다음에 꼭 갚을게요."
+  ]
+ ],
+ "exprs": [
+  [
+   "부탁",
+   "Could you give me a hand with ...?",
+   "…좀 도와주실 수 있어요?",
+   "Could you give me a hand with these sales numbers?",
+   [
+    "Could you give me a ___ with this presentation?",
+    "hand",
+    [
+     "hand",
+     "help",
+     "favor"
+    ]
+   ]
+  ],
+  [
+   "부탁",
+   "I'd really appreciate it if ...",
+   "…해 주시면 정말 감사하겠어요",
+   "I'd really appreciate it if you could check my draft.",
+   [
+    "I'd really ___ it if you could join the call.",
+    "appreciate",
+    [
+     "appreciate",
+     "thank",
+     "grateful"
+    ]
+   ]
+  ],
+  [
+   "감사",
+   "I owe you one.",
+   "신세 졌어요, 고마워요",
+   "You saved me hours of work. I owe you one.",
+   [
+    "Thanks for covering for me. I ___ you one.",
+    "owe",
+    [
+     "owe",
+     "give",
+     "own"
+    ]
+   ]
+  ]
+ ],
+ "listen": {
+  "title": "엑셀 작업 도움 부탁하기",
+  "lines": [
+   [
+    "A",
+    "Sora, are you busy right now?"
+   ],
+   [
+    "B",
+    "Not really. What do you need?"
+   ],
+   [
+    "A",
+    "Could you give me a hand with this sales file? The totals don't match."
+   ],
+   [
+    "B",
+    "Sure. I think one of the formulas is pointing to the wrong column."
+   ],
+   [
+    "A",
+    "Oh, you're right. I've been swamped all week and missed it."
+   ],
+   [
+    "B",
+    "It happens. I can check the other sheets after lunch, too."
+   ],
+   [
+    "A",
+    "That would be great. I owe you one."
+   ]
+  ],
+  "qs": [
+   [
+    "엑셀 파일의 문제는 무엇이었나요?",
+    "수식이 잘못된 열을 가리키고 있었다",
+    [
+     "수식이 잘못된 열을 가리키고 있었다",
+     "파일이 열리지 않았다",
+     "데이터가 모두 지워졌다"
+    ]
+   ],
+   [
+    "소라는 점심 후에 무엇을 해 주겠다고 했나요?",
+    "다른 시트도 확인해 주기",
+    [
+     "다른 시트도 확인해 주기",
+     "보고서를 대신 써 주기",
+     "팀장님께 보고하기"
+    ]
+   ]
+  ],
+  "dict": "Could you give me a hand with this sales file?"
+ },
+ "read": {
+  "kind": "Memo",
+  "title": "Asking for Help During Busy Weeks",
+  "text": "Team,\n\nDecember is always our busiest month, and many of you are swamped with year-end orders and reports. Please remember that asking for help early is much better than missing a deadline.\n\nIf you need assistance, post a short message in the team channel. Explain what the task is, how long it may take, and when it is due. This makes it easy for colleagues to decide whether they can spare some time.\n\nIf you have expertise in a specific area, such as data analysis or translation, please add it to the shared skills list so others know who to ask.\n\nFinally, when someone helps you, a simple thank-you goes a long way, and try to return the favor when you can.\n\nThanks,\nHyejin",
+  "gloss": {
+   "year-end": "연말의",
+   "post": "(글을) 올리다",
+   "due": "마감인",
+   "specific": "특정한",
+   "shared": "공유된",
+   "goes a long way": "큰 도움이 되다"
+  },
+  "qs": [
+   [
+    "도움이 필요할 때 어디에 글을 올려야 하나요?",
+    "팀 채널",
+    [
+     "팀 채널",
+     "회사 게시판",
+     "팀장 이메일"
+    ]
+   ],
+   [
+    "공유 스킬 목록에 적으라고 한 것은?",
+    "자신의 전문 분야",
+    [
+     "자신의 전문 분야",
+     "휴가 일정",
+     "담당 거래처"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "다음 주 바이어 미팅 자료를 영어로 다듬어야 하는데 시간이 부족해요. 영어를 잘하는 다른 팀 동료에게 검토를 부탁하는 메시지를 써 보세요.",
+  "en": "Write a message asking a colleague from another team to review your English slides for a buyer meeting.",
+  "hints": [
+   "Could you give me a hand with",
+   "I'd really appreciate it if",
+   "spare",
+   "I owe you one"
+  ],
+  "model": "Hi Jiwon,\n\nI hope you're doing well. Could you give me a hand with my slides for next Tuesday's buyer meeting? I need someone to check the English on about ten pages. I'd really appreciate it if you could spare 30 minutes this week. I'll send the file whenever it suits you. I owe you one!\n\nThanks,\nMinsu"
+ }
+}
