@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-09",
+ "track": "ecom",
+ "theme": "상품 동영상 등록",
+ "en": "Product Videos",
+ "words": [
+  ["demo video", "n", "시연 영상", "A short demo video shows how the serum absorbs into the skin.", "짧은 시연 영상이 세럼이 피부에 흡수되는 모습을 보여 줘요."],
+  ["under review", "phr", "검토 중인", "Our new video is still under review.", "새 동영상은 아직 검토 중이에요."],
+  ["watch time", "n", "시청 시간", "We should check the average watch time for each video.", "영상마다 평균 시청 시간을 확인해야 해요."]
+ ],
+ "exprs": [
+  ["보고", "It's worth -ing", "…해 볼 만해요", "It's worth adding a video to our best-selling listing.", ["It's ___ adding a video to our best-selling listing.", "worth", ["worth", "value", "useful"]]],
+  ["문의", "Could you let us know why ...?", "왜 …인지 알려 주시겠어요?", "Could you let us know why our video was rejected?", ["Could you ___ us know why our video was rejected?", "let", ["let", "tell", "make"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Product Video Update",
+  "text": "Team,\n\nLast week we uploaded demo videos to our three best-selling listings. Two of them are now live, and the third is still under review. Amazon flagged it because the video shows a price, which is not allowed. We will remove the price and upload it again tomorrow.\n\nEarly data looks good. The listings with videos had a 12% higher conversion rate than last month, and the average watch time is about 25 seconds. It's worth adding videos to our other top ten products as well. Please send me your video ideas by Friday.\n\nThanks,\nJiwon",
+  "gloss": {
+   "uploaded": "올렸다",
+   "live": "게시된, 노출 중인",
+   "flagged": "문제로 표시했다",
+   "allowed": "허용된"
+  },
+  "qs": [
+   ["세 번째 영상이 아직 승인되지 않은 이유는?", "영상에 가격이 나와서", ["영상에 가격이 나와서", "영상이 너무 길어서", "화질이 낮아서"]],
+   ["영상을 올린 상세페이지의 전환율 변화는?", "지난달보다 12% 높아졌다", ["지난달보다 12% 높아졌다", "지난달보다 12% 낮아졌다", "변화가 없었다"]]
+  ]
+ },
+ "write": {
+  "task": "상품 동영상이 아마존 검토에서 거절됐는데 이유가 분명하지 않아요. 셀러센트럴에 거절 이유와 수정 방법을 묻는 짧은 문의를 써 보세요.",
+  "en": "Write a short Seller Central message asking why your product video was rejected and how to fix it.",
+  "hints": ["Could you let us know why", "demo video", "under review"],
+  "model": "Hello,\n\nWe uploaded a demo video for our Hydra Glow Serum on December 5, but it was rejected yesterday. The message did not explain the reason. Could you let us know why the video was rejected and what we should change? We would like to upload a corrected version as soon as possible.\n\nThank you,\nMinsu"
+ }
+}

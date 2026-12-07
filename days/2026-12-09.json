@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-09",
+ "theme": "업무 개선 제안하기",
+ "en": "Suggesting Improvements",
+ "words": [
+  ["streamline", "v", "간소화하다, 효율적으로 만들다", "We need to streamline the approval process.", "승인 절차를 간소화해야 해요."],
+  ["inefficient", "adj", "비효율적인", "Entering the same data twice is inefficient.", "같은 데이터를 두 번 입력하는 건 비효율적이에요."],
+  ["workflow", "n", "업무 흐름", "The new tool fits well into our workflow.", "새 도구가 우리 업무 흐름에 잘 맞아요."],
+  ["implement", "v", "시행하다, 도입하다", "We plan to implement the change next month.", "다음 달에 그 변경을 시행할 계획이에요."],
+  ["pilot", "n", "시범 운영", "Let's run a two-week pilot with the sales team.", "영업팀과 2주 동안 시범 운영을 해 봐요."]
+ ],
+ "exprs": [
+  ["회의", "What if we tried ...?", "…해 보면 어떨까요?", "What if we tried a shared spreadsheet instead of email?", ["What ___ we tried a shared spreadsheet instead of email?", "if", ["if", "about", "when"]]],
+  ["이메일", "I'd like to propose ...", "…을 제안드리고 싶어요", "I'd like to propose a simpler way to track orders.", ["I'd like to ___ a simpler way to track orders.", "propose", ["propose", "apologize", "complain"]]],
+  ["회의", "It would save us a lot of time.", "시간을 많이 아낄 수 있을 거예요.", "If we automate this report, it would save us a lot of time.", ["If we automate this report, it would ___ us a lot of time.", "save", ["save", "keep", "win"]]]
+ ],
+ "listen": {
+  "title": "주간 보고서 작성 방식 바꾸기",
+  "lines": [
+   ["A", "Ken, do you have a minute? I have an idea about the weekly sales report."],
+   ["B", "Sure. What's on your mind?"],
+   ["A", "Right now we copy numbers from three files by hand. It's really inefficient."],
+   ["B", "I agree. It takes me almost two hours every Monday."],
+   ["A", "What if we tried a shared dashboard that updates automatically?"],
+   ["B", "That would save us a lot of time. But we should test it first."],
+   ["A", "Good point. Let's run a pilot with our team for two weeks."],
+   ["B", "Sounds good. I'll mention it at the team meeting."]
+  ],
+  "qs": [
+   ["지금 보고서 방식의 문제는?", "세 파일에서 숫자를 손으로 옮겨야 해서", ["세 파일에서 숫자를 손으로 옮겨야 해서", "보고서 내용이 너무 짧아서", "대시보드가 자주 멈춰서"]],
+   ["시범 운영 기간은?", "2주", ["2주", "2달", "1주"]]
+  ],
+  "dict": "But we should test it first."
+ },
+ "read": {
+  "kind": "Memo",
+  "title": "Proposal: New Process for Purchase Requests",
+  "text": "To: All Department Managers\nFrom: Operations Team\n\nCurrently, purchase requests under $500 need three signatures before they can be processed. As a result, simple orders such as office supplies often take more than a week. Many of you have told us that this workflow is inefficient.\n\nWe would like to streamline the process. Starting in January, requests under $500 will only need approval from your direct manager. Larger requests will follow the current procedure.\n\nBefore we implement this change company-wide, we will run a one-month pilot with the Marketing and Finance teams. We will review the results in February and share them with you.\n\nIf you have any concerns or suggestions, please contact the Operations Team by December 20.",
+  "gloss": {
+   "purchase requests": "구매 요청",
+   "signatures": "서명",
+   "processed": "처리되다",
+   "direct manager": "직속 상사",
+   "procedure": "절차",
+   "company-wide": "전사적으로"
+  },
+  "qs": [
+   ["1월부터 500달러 미만 구매 요청에 필요한 것은?", "직속 상사의 승인", ["직속 상사의 승인", "서명 세 개", "재무팀 검토"]],
+   ["시범 운영에 참여하는 팀은?", "마케팅팀과 재무팀", ["마케팅팀과 재무팀", "운영팀과 영업팀", "모든 부서"]]
+  ]
+ },
+ "write": {
+  "task": "팀에서 매주 회의록을 각자 정리하고 합치느라 시간이 많이 걸려요. 팀장님께 공유 문서 템플릿을 시범 도입하자고 제안하는 짧은 이메일을 써 보세요.",
+  "en": "Write a short email to your manager suggesting a pilot of a shared template for weekly meeting notes.",
+  "hints": ["I'd like to propose", "It would save us a lot of time", "pilot"],
+  "model": "Hi Ms. Park,\n\nI'd like to propose a small change to how we write our weekly meeting notes. Right now, each of us takes notes separately and then combines them, which takes about an hour. If we used one shared template, it would save us a lot of time. Could we try it as a pilot for the next three weeks?\n\nBest regards,\nMinsu"
+ }
+}

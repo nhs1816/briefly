@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-09",
+ "track": "export",
+ "theme": "결제 기한 연장 요청 응대",
+ "en": "Payment Terms",
+ "words": [
+  ["payment terms", "n", "결제 조건", "Our standard payment terms are a 30% deposit and 70% before shipment.", "기본 결제 조건은 선금 30%, 선적 전 잔금 70%예요."],
+  ["grace period", "n", "유예 기간", "We can offer a 15-day grace period for this order.", "이번 주문에는 15일 유예 기간을 드릴 수 있어요."],
+  ["track record", "n", "거래 실적, 그간의 실적", "Given your strong track record, we can review new terms.", "그간의 탄탄한 거래 실적을 고려해 새 조건을 검토할 수 있어요."]
+ ],
+ "exprs": [
+  ["이메일", "We are open to ...", "…을 검토할 의향이 있습니다", "We are open to discussing longer payment terms.", ["We are ___ to discussing longer payment terms.", "open", ["open", "ready", "glad"]]],
+  ["협상", "on the condition that ...", "…라는 조건으로", "We can extend the terms to 60 days on the condition that the order exceeds 10,000 units.", ["We can extend the terms on the ___ that the order exceeds 10,000 units.", "condition", ["condition", "purpose", "account"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Re: Request for 60-Day Payment Terms",
+  "text": "Dear Mr. Haddad,\n\nThank you for your email and for your continued business. We understand that longer payment terms would help your cash flow during the busy season.\n\nGiven your strong track record with us, we are open to extending your terms from 30 to 45 days. However, we are not able to offer 60 days at this time. We can also provide a 10-day grace period for your next order on the condition that the order is confirmed by December 18.\n\nPlease let us know if this works for you.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "continued business": "지속적인 거래",
+   "cash flow": "현금 흐름",
+   "extending": "연장하는",
+   "confirmed": "확정된"
+  },
+  "qs": [
+   ["회사가 제안한 결제 기한은?", "45일", ["45일", "60일", "30일"]],
+   ["10일 유예 기간을 받는 조건은?", "12월 18일까지 주문을 확정하는 것", ["12월 18일까지 주문을 확정하는 것", "주문 수량을 두 배로 늘리는 것", "선금을 50% 내는 것"]]
+  ]
+ },
+ "write": {
+  "task": "오래 거래한 바이어가 결제 기한을 30일에서 60일로 늘려 달라고 했어요. 60일은 어렵지만 일정 수량 이상 주문하면 45일까지 가능하다고 답장해 보세요.",
+  "en": "Reply to a long-time buyer that you can't offer 60 days, but you can offer 45 days if the order is above a certain quantity.",
+  "hints": ["We are open to", "on the condition that", "payment terms"],
+  "model": "Dear Ms. Rossi,\n\nThank you for your request regarding payment terms. Unfortunately, we cannot offer 60 days at the moment. However, given our long partnership, we are open to extending the terms to 45 days on the condition that each order is at least 8,000 units. Please let me know if this works for you.\n\nBest regards,\nMinsu Lee"
+ }
+}
