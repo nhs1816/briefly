@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-10",
+ "track": "ecom",
+ "theme": "품절 대응",
+ "en": "Stockouts",
+ "words": [
+  [
+   "sell out",
+   "phr",
+   "다 팔리다, 매진되다",
+   "At this pace, the serum will sell out within a week.",
+   "이 속도라면 세럼은 일주일 안에 다 팔릴 거예요."
+  ],
+  [
+   "lost sales",
+   "n",
+   "놓친 매출, 판매 손실",
+   "Two weeks out of stock could mean about $8,000 in lost sales.",
+   "2주 품절이면 약 8천 달러의 판매 손실이 날 수 있어요."
+  ],
+  [
+   "backorder",
+   "n",
+   "입고 대기 주문",
+   "Customers can still place a backorder while the item is out of stock.",
+   "품절 중에도 고객은 입고 대기 주문을 할 수 있어요."
+  ]
+ ],
+ "exprs": [
+  [
+   "보고",
+   "We're running low on ...",
+   "…가 바닥나고 있어요",
+   "We're running low on the 50ml toner, with only 120 units left.",
+   [
+    "We're running ___ on the 50ml toner.",
+    "low",
+    [
+     "low",
+     "small",
+     "down"
+    ]
+   ]
+  ],
+  [
+   "회의",
+   "to pause ads until ...",
+   "…까지 광고를 멈추다",
+   "Let's pause ads until the new stock is checked in.",
+   [
+    "Let's ___ ads until the new stock arrives.",
+    "pause",
+    [
+     "pause",
+     "rest",
+     "break"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Stockout Plan for Vitamin Serum",
+  "text": "Team,\n\nWe're running low on the vitamin serum, with only 300 units left at FBA. At the current pace, we will face a stockout in about six days. The next shipment should be checked in around December 20.\n\nTo protect our ranking, we will pause ads until the new stock arrives and raise the price slightly to slow down sales. Please also update the bundle listing so it shows the toner set instead.\n\nI will share a new restock date as soon as the warehouse confirms it.\n\nJisoo",
+  "gloss": {
+   "pace": "속도",
+   "shipment": "입고 물량, 선적분",
+   "checked in": "입고 처리된",
+   "slightly": "약간",
+   "warehouse": "창고"
+  },
+  "qs": [
+   [
+    "지금 속도라면 언제 품절이 될까요?",
+    "약 6일 뒤",
+    [
+     "약 6일 뒤",
+     "12월 20일",
+     "내일"
+    ]
+   ],
+   [
+    "품절을 늦추려고 하는 일이 아닌 것은?",
+    "할인 쿠폰 발행하기",
+    [
+     "할인 쿠폰 발행하기",
+     "광고 멈추기",
+     "가격 조금 올리기"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "인기 상품의 FBA 재고가 곧 바닥날 것 같아요. 팀에 남은 재고와 재입고 예정일을 알리고, 그때까지 광고를 멈추자고 제안하는 짧은 메시지를 써 보세요.",
+  "en": "Write a short message telling your team about low FBA stock and the restock date, and suggest pausing ads until then.",
+  "hints": [
+   "We're running low on",
+   "restock",
+   "pause ads until"
+  ],
+  "model": "Hi team,\n\nWe're running low on the cica pads, with about 200 units left at FBA. The new stock should restock on December 18. To avoid wasting budget, I suggest we pause ads until the new units are checked in. Let me know if you have any concerns.\n\nThanks,\nMinsu"
+ }
+}

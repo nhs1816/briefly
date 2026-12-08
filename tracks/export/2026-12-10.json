@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-10",
+ "track": "export",
+ "theme": "최소 주문 수량(MOQ) 협의",
+ "en": "MOQ Talks",
+ "words": [
+  ["minimum order quantity", "n", "최소 주문 수량(MOQ)", "Our minimum order quantity for this toner is 3,000 units.", "이 토너의 최소 주문 수량은 3천 개예요."],
+  ["trial order", "n", "시험 주문", "We'd like to start with a small trial order to test the market.", "시장을 시험해 보려고 소량 시험 주문부터 하고 싶어요."],
+  ["surcharge", "n", "추가 요금", "Orders below the MOQ carry a 10% surcharge.", "MOQ 미만 주문에는 10% 추가 요금이 붙어요."]
+ ],
+ "exprs": [
+  ["협상", "As a one-time exception, ...", "이번 한 번만 예외로 …", "As a one-time exception, we can accept 1,500 units for your first order.", ["As a one-time ___, we can accept 1,500 units.", "exception", ["exception", "exclusion", "excuse"]]],
+  ["이메일", "We're willing to meet you halfway.", "중간 선에서 맞춰 드릴 의향이 있어요.", "We can't go down to 1,000 units, but we're willing to meet you halfway at 2,000.", ["We're willing to ___ you halfway at 2,000 units.", "meet", ["meet", "join", "reach"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Re: MOQ for First Order",
+  "text": "Dear Mr. Ahmed,\n\nThank you for your interest in our cica cream. I understand that you would like to start with 1,000 units to test the market in Dubai.\n\nOur standard minimum order quantity is 3,000 units because of production costs. However, we're willing to meet you halfway. As a one-time exception, we can accept a trial order of 1,500 units with a 5% surcharge. If your reorder reaches 3,000 units, the surcharge will be removed.\n\nPlease let us know if this works for you.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "cica cream": "시카 크림(진정 크림)",
+   "production costs": "생산 비용",
+   "reorder": "재주문",
+   "removed": "없어진, 제외된"
+  },
+  "qs": [
+   ["판매자가 이번에 받아 주겠다는 수량은?", "1,500개", ["1,500개", "1,000개", "3,000개"]],
+   ["추가 요금이 없어지는 조건은?", "재주문이 3,000개에 이를 때", ["재주문이 3,000개에 이를 때", "첫 주문을 바로 결제할 때", "두바이 판매가 시작될 때"]]
+  ]
+ },
+ "write": {
+  "task": "새 바이어가 MOQ 5,000개보다 훨씬 적은 800개만 주문하고 싶다고 해요. 그대로는 어렵다고 말하고, 이번만 예외로 2,000개를 제안하는 답장을 써 보세요.",
+  "en": "Reply to a new buyer who wants only 800 units: explain that it's difficult and offer 2,000 units as a one-time exception.",
+  "hints": ["minimum order quantity", "As a one-time exception", "meet you halfway"],
+  "model": "Dear Ms. Garcia,\n\nThank you for your order inquiry. Our minimum order quantity is 5,000 units, so 800 units is difficult for us to produce. However, we're willing to meet you halfway. As a one-time exception, we can accept 2,000 units for your first order. Please let me know if this works for you.\n\nBest regards,\nMinsu Lee"
+ }
+}

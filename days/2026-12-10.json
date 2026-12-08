@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-10",
+ "theme": "정중하게 거절하기",
+ "en": "Saying No",
+ "words": [
+  [
+   "turn down",
+   "phr",
+   "거절하다",
+   "I had to turn down the invitation because of a prior commitment.",
+   "선약이 있어서 초대를 거절해야 했어요."
+  ],
+  [
+   "stretched thin",
+   "phr",
+   "일이 많아 여유가 없는",
+   "Our team is stretched thin until the year-end report is done.",
+   "연말 보고서가 끝날 때까지 우리 팀은 여유가 없어요."
+  ],
+  [
+   "commitment",
+   "n",
+   "맡은 일, 약속",
+   "My current commitments keep me busy until Friday.",
+   "지금 맡은 일들 때문에 금요일까지 바빠요."
+  ],
+  [
+   "alternative",
+   "n",
+   "대안",
+   "Could we look at an alternative that takes less time?",
+   "시간이 덜 드는 대안을 살펴볼 수 있을까요?"
+  ],
+  [
+   "overcommit",
+   "v",
+   "감당 못 할 만큼 일을 맡다",
+   "I don't want to overcommit and miss the deadline.",
+   "일을 너무 많이 맡아서 마감을 놓치고 싶지 않아요."
+  ]
+ ],
+ "exprs": [
+  [
+   "회의",
+   "I'm afraid I'll have to pass on this one.",
+   "죄송하지만 이번 건은 빠져야 할 것 같아요.",
+   "Thanks for thinking of me, but I'm afraid I'll have to pass on this one.",
+   [
+    "I'm afraid I'll have to ___ on this one.",
+    "pass",
+    [
+     "pass",
+     "skip",
+     "leave"
+    ]
+   ]
+  ],
+  [
+   "이메일",
+   "I'm not in a position to ...",
+   "…할 수 있는 상황이 아니에요",
+   "I'm not in a position to approve extra spending right now.",
+   [
+    "I'm not in a ___ to approve this right now.",
+    "position",
+    [
+     "position",
+     "post",
+     "chance"
+    ]
+   ]
+  ],
+  [
+   "업무",
+   "What I can do is ...",
+   "제가 할 수 있는 건 …예요",
+   "I can't join the whole project, but what I can do is review the final draft.",
+   [
+    "I can't join the project, but ___ I can do is review the draft.",
+    "what",
+    [
+     "what",
+     "that",
+     "which"
+    ]
+   ]
+  ]
+ ],
+ "listen": {
+  "title": "추가 업무 요청 거절하기",
+  "lines": [
+   [
+    "A",
+    "Hey Sora, could you help us with the trade show booth design next week?"
+   ],
+   [
+    "B",
+    "Thanks for asking, but I'm afraid I'll have to pass on this one."
+   ],
+   [
+    "A",
+    "Oh, are you busy with something else?"
+   ],
+   [
+    "B",
+    "Yes, the year-end sales report is due on Friday, and I don't want to overcommit."
+   ],
+   [
+    "A",
+    "That makes sense. Is there anyone else you would suggest?"
+   ],
+   [
+    "B",
+    "What I can do is send you last year's design files. Jiwon also has some free time."
+   ],
+   [
+    "A",
+    "That would be really helpful. Thanks, Sora."
+   ]
+  ],
+  "qs": [
+   [
+    "Sora가 요청을 거절한 이유는?",
+    "연말 매출 보고서 마감이 있어서",
+    [
+     "연말 매출 보고서 마감이 있어서",
+     "다음 주에 휴가를 가서",
+     "부스 디자인을 해 본 적이 없어서"
+    ]
+   ],
+   [
+    "Sora가 대신 해 주겠다고 한 것은?",
+    "작년 디자인 파일을 보내 주기",
+    [
+     "작년 디자인 파일을 보내 주기",
+     "금요일 이후에 부스 디자인하기",
+     "Jiwon에게 직접 부탁하기"
+    ]
+   ]
+  ],
+  "dict": "I don't want to overcommit."
+ },
+ "read": {
+  "kind": "Email",
+  "title": "Re: Request to Join the Packaging Task Force",
+  "text": "Hi Daniel,\n\nThank you for inviting me to join the new packaging task force. I really appreciate you thinking of me, and the project sounds exciting.\n\nUnfortunately, I have to decline for now. I am leading the year-end inventory review, and my current commitments will keep me fully booked until the end of January. I don't have the bandwidth to give the task force the attention it deserves, and I would rather not overcommit.\n\nWhat I can do is share the customer survey results from our last packaging update. They may be a useful starting point. I would also be happy to join one of your meetings in February if that helps.\n\nBest regards,\nSujin",
+  "gloss": {
+   "task force": "전담팀, 태스크포스",
+   "inventory review": "재고 점검",
+   "fully booked": "일정이 꽉 찬",
+   "deserves": "~을 받을 만하다",
+   "starting point": "출발점"
+  },
+  "qs": [
+   [
+    "Sujin이 태스크포스 참여를 거절한 이유는?",
+    "연말 재고 점검을 이끌고 있어서",
+    [
+     "연말 재고 점검을 이끌고 있어서",
+     "포장 업무에 관심이 없어서",
+     "1월에 휴가를 가서"
+    ]
+   ],
+   [
+    "Sujin이 제안한 것이 아닌 것은?",
+    "1월에 태스크포스 회의 주관하기",
+    [
+     "1월에 태스크포스 회의 주관하기",
+     "고객 설문 결과 공유하기",
+     "2월 회의에 한 번 참석하기"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "옆 팀 팀장이 다음 주 신제품 발표 자료 작업을 도와 달라고 부탁했어요. 지금은 여력이 없다고 정중하게 거절하고, 대신 할 수 있는 일을 하나 제안하는 이메일을 써 보세요.",
+  "en": "Write an email politely declining another team leader's request for help with next week's product presentation, and offer one thing you can do instead.",
+  "hints": [
+   "I'm afraid I'll have to pass on this one",
+   "bandwidth",
+   "What I can do is"
+  ],
+  "model": "Hi Jason,\n\nThank you for asking me to help with next week's product presentation. I'm afraid I'll have to pass on this one. I'm finishing the quarterly report, and I don't have the bandwidth to do a good job on both. What I can do is review your slides on Thursday afternoon and share my comments. I hope that helps.\n\nBest regards,\nMinsu"
+ }
+}

@@ -29,5 +29,6 @@
  {"date": "2026-12-06", "theme": "전화 응대", "en": "Phone Calls", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-07", "theme": "후속 확인 메일 보내기", "en": "Following Up", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-08", "theme": "동료에게 도움 요청하기", "en": "Asking for Help", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
- {"date": "2026-12-09", "theme": "업무 개선 제안하기", "en": "Suggesting Improvements", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
+ {"date": "2026-12-09", "theme": "업무 개선 제안하기", "en": "Suggesting Improvements", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
+ {"date": "2026-12-10", "theme": "정중하게 거절하기", "en": "Saying No", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
 ]
