@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-11",
+ "track": "ecom",
+ "theme": "연말 반품 기간 연장 안내",
+ "en": "Holiday Returns",
+ "words": [
+  ["return window", "n", "반품 가능 기간", "The return window for holiday orders is longer than usual.", "연말 주문의 반품 가능 기간은 평소보다 길어요."],
+  ["prepaid label", "n", "선불 반송 라벨", "We will email you a prepaid label for the return.", "반품용 선불 라벨을 이메일로 보내 드릴게요."],
+  ["extend", "v", "연장하다", "Amazon extends the return period for most items bought in December.", "아마존은 12월에 산 대부분의 상품에 대해 반품 기간을 연장해요."]
+ ],
+ "exprs": [
+  ["고객응대", "can be returned until ...", "…까지 반품할 수 있어요", "Items bought for the holidays can be returned until January 31.", ["Holiday purchases can be returned ___ January 31.", "until", ["until", "since", "during"]]],
+  ["공지", "in its original packaging", "원래 포장 그대로", "Unopened items should be sent back in their original packaging.", ["Please send the item back in its ___ packaging.", "original", ["original", "initial", "early"]]]
+ ],
+ "read": {
+  "kind": "Notice",
+  "title": "Extended Return Window for Holiday Gifts",
+  "text": "Shopping for gifts this season? We have extended our return window to make it easier for you.\n\nAll Glowbase skincare products purchased between November 1 and December 31 can be returned until January 31. Unopened items must be sent back in their original packaging. If a gift set has been opened, please contact us first and we will review your request.\n\nTo start a return, go to Your Orders and select the item. You will receive a prepaid label by email, so there is no shipping cost for you. Refunds are usually processed within five business days after we receive the item.",
+  "gloss": {
+   "purchased": "구매된",
+   "unopened": "개봉하지 않은",
+   "gift set": "선물 세트",
+   "processed": "처리된"
+  },
+  "qs": [
+   ["11월에 산 제품을 반품할 수 있는 마지막 날은?", "1월 31일", ["1월 31일", "12월 31일", "11월 30일"]],
+   ["개봉한 선물 세트를 반품하려면?", "먼저 판매자에게 연락한다", ["먼저 판매자에게 연락한다", "원래 포장에 넣어 바로 보낸다", "반품이 전혀 안 된다"]]
+  ]
+ },
+ "write": {
+  "task": "고객이 12월에 선물로 산 앰플 세트를 1월에도 반품할 수 있는지 물었어요. 1월 31일까지 반품할 수 있고, 미개봉 상태로 원래 포장에 넣어 보내야 한다고 답해 보세요.",
+  "en": "Reply to a customer asking if a December gift can be returned in January: say it can be returned until January 31 if it is unopened and in its original packaging.",
+  "hints": ["can be returned until", "in its original packaging", "prepaid label"],
+  "model": "Hi Emily,\n\nThank you for your question. Good news: the ampoule set you bought in December can be returned until January 31. Please make sure it is unopened and sent back in its original packaging. Once you start the return in Your Orders, we will email you a prepaid label.\n\nBest regards,\nGlowbase Customer Care"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-11",
+ "track": "export",
+ "theme": "선적 서류 정정 요청",
+ "en": "Document Corrections",
+ "words": [
+  ["consignee", "n", "수하인(물건을 받는 사람)", "Please check that the consignee's address matches the purchase order.", "수하인 주소가 발주서와 일치하는지 확인해 주세요."],
+  ["revised", "adj", "수정된", "We will send you the revised packing list today.", "오늘 수정된 포장 명세서를 보내 드릴게요."],
+  ["customs clearance", "n", "통관", "Any error on the invoice can delay customs clearance.", "인보이스에 오류가 있으면 통관이 늦어질 수 있어요."]
+ ],
+ "exprs": [
+  ["이메일", "Please find attached ...", "…을 첨부해 드려요", "Please find attached the revised commercial invoice with the correct HS code.", ["Please find ___ the revised commercial invoice.", "attached", ["attached", "attaching", "attach"]]],
+  ["요청", "at your earliest convenience", "가능한 한 빨리, 편하실 때 바로", "Please confirm the corrected details at your earliest convenience.", ["Please confirm the details at your earliest ___.", "convenience", ["convenience", "comfort", "chance"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Correction to Shipping Documents",
+  "text": "Dear Ms. Novak,\n\nThank you for pointing out the error in our shipping documents for order KB-2218. You are right: the consignee's name on the commercial invoice was spelled incorrectly, and the number of cartons on the packing list did not match the invoice.\n\nPlease find attached the revised invoice and packing list. We have also asked our forwarder to update the bill of lading before the vessel arrives.\n\nWe apologize for the trouble. We understand that these errors could delay customs clearance on your side. Please confirm the corrected documents at your earliest convenience.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "pointing out": "지적해 주는 것",
+   "spelled incorrectly": "철자가 틀린",
+   "forwarder": "포워더(운송 주선 업체)",
+   "vessel": "선박"
+  },
+  "qs": [
+   ["인보이스에서 잘못된 것은?", "수하인 이름의 철자", ["수하인 이름의 철자", "제품 단가", "선박 도착일"]],
+   ["판매자가 포워더에게 부탁한 것은?", "선하증권(B/L) 수정", ["선하증권(B/L) 수정", "선적 일정 연기", "박스 수 추가"]]
+  ]
+ },
+ "write": {
+  "task": "바이어가 원산지 증명서의 제품명이 인보이스와 다르다고 알려 왔어요. 실수를 인정하고, 수정본을 첨부했다고 알리며 빠른 확인을 부탁하는 답장을 써 보세요.",
+  "en": "Reply to a buyer who found that the product name on the certificate of origin differs from the invoice: admit the error, say the revised version is attached, and ask for a quick confirmation.",
+  "hints": ["Please find attached", "revised", "at your earliest convenience"],
+  "model": "Dear Mr. Silva,\n\nThank you for letting us know about the error. The product name on the certificate of origin should match the invoice, and we apologize for the mistake. Please find attached the revised certificate with the correct product name. Please confirm it at your earliest convenience so that customs clearance is not delayed.\n\nBest regards,\nMinsu Lee"
+ }
+}

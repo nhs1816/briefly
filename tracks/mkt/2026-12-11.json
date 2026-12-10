@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-11",
+ "track": "mkt",
+ "theme": "소셜 리스닝 결과 공유",
+ "en": "Social Listening",
+ "words": [
+  ["social listening", "n", "소셜 리스닝(SNS 반응 모니터링)", "Social listening showed that customers love the new scent.", "소셜 리스닝 결과 고객들이 새 향을 아주 좋아한다는 걸 알았어요."],
+  ["sentiment", "n", "(고객) 반응, 정서", "Overall sentiment toward the launch was positive.", "출시에 대한 전반적인 반응은 긍정적이었어요."],
+  ["mention", "n", "언급", "Brand mentions doubled after the influencer video went up.", "인플루언서 영상이 올라간 뒤 브랜드 언급이 두 배가 됐어요."]
+ ],
+ "exprs": [
+  ["보고", "has been largely positive", "대체로 긍정적이었어요", "Feedback on the new sunscreen has been largely positive this week.", ["Feedback on the sunscreen has been ___ positive.", "largely", ["largely", "widely", "greatly"]]],
+  ["회의", "keep an eye on ...", "…을 계속 지켜보다", "Let's keep an eye on comments about the pump bottle this week.", ["Let's keep an ___ on comments about the pump bottle.", "eye", ["eye", "ear", "look"]]]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "Weekly Social Listening Summary",
+  "text": "Brand mentions rose by 35 percent this week, mainly because of the holiday gift set campaign. Overall sentiment has been largely positive. Many users praised the packaging design and called the set a good stocking gift.\n\nHowever, about 12 percent of mentions were negative. Most of these complaints were about the pump on the toner bottle, which some users said was hard to press. We have shared this with the product team.\n\nNext week, we will keep an eye on comments about the pump and reply to users who report problems.",
+  "gloss": {
+   "rose": "늘었다(rise의 과거형)",
+   "praised": "칭찬했다",
+   "complaints": "불만",
+   "hard to press": "누르기 어려운"
+  },
+  "qs": [
+   ["이번 주 브랜드 언급이 늘어난 주된 이유는?", "연말 선물 세트 캠페인", ["연말 선물 세트 캠페인", "펌프 용기 문제", "신제품 토너 출시"]],
+   ["부정적인 언급은 주로 무엇에 관한 것이었나요?", "토너 펌프가 누르기 어렵다는 것", ["토너 펌프가 누르기 어렵다는 것", "선물 세트 가격", "포장 디자인"]]
+  ]
+ },
+ "write": {
+  "task": "팀장님께 신제품 쿠션 출시 후 일주일간의 소셜 리스닝 결과를 짧게 보고하세요. 반응은 대체로 긍정적이지만 색상 선택지가 적다는 의견이 있어 계속 지켜보겠다고 적어 보세요.",
+  "en": "Write a short update to your manager on one week of social listening after the cushion launch: reactions are mostly positive, but some users want more shades, so you will keep watching.",
+  "hints": ["sentiment", "has been largely positive", "keep an eye on"],
+  "model": "Hi Ms. Han,\n\nHere is a quick update on social listening for the new cushion. Mentions grew steadily this week, and overall sentiment has been largely positive. Users like the light texture and long wear. However, some users said there are not enough shade options. We will keep an eye on these comments and share them with the product team.\n\nBest regards,\nMinsu"
+ }
+}
