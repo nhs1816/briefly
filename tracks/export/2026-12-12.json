@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-12",
+ "track": "export",
+ "theme": "연간 공급 계약 갱신",
+ "en": "Contract Renewal",
+ "words": [
+  ["renewal", "n", "(계약 등의) 갱신", "Our supply contract with the buyer is up for renewal in January.", "바이어와의 공급 계약이 1월에 갱신 시점이 돼요."],
+  ["volume commitment", "n", "물량 약정(일정 물량 구매 약속)", "A larger volume commitment would help us offer a better price.", "더 큰 물량 약정이 있으면 더 좋은 가격을 드릴 수 있어요."],
+  ["rebate", "n", "리베이트(실적에 따라 돌려주는 금액)", "We offer a 3% rebate if annual purchases exceed the target.", "연간 구매액이 목표를 넘으면 3% 리베이트를 드려요."]
+ ],
+ "exprs": [
+  ["협상", "We'd like to propose ...", "…을 제안드리고 싶어요", "We'd like to propose a two-year term with the same unit prices.", ["We'd like to ___ a two-year term with the same unit prices.", "propose", ["propose", "suggestion", "proposal"]]],
+  ["이메일", "under the same terms", "같은 조건으로", "We are happy to renew the contract under the same terms as last year.", ["We are happy to renew the contract ___ the same terms.", "under", ["under", "over", "above"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Renewal of Our Supply Agreement",
+  "text": "Dear Mr. Haddad,\n\nOur supply agreement for the hydrating skincare line will expire on January 31. Thank you for a strong year together; your orders grew by 25% compared with last year.\n\nFor the renewal, we'd like to propose a two-year term. We can keep the current unit prices under the same terms if you agree to a volume commitment of 60,000 units per year. In addition, we would offer a 2% rebate on any purchases above that level.\n\nPlease let us know if these conditions work for you. We are happy to arrange a call next week to discuss the details.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "expire": "만료되다",
+   "compared with": "~와 비교해",
+   "term": "(계약) 기간",
+   "arrange a call": "통화 일정을 잡다"
+  },
+  "qs": [
+   ["판매자가 제안한 계약 기간은?", "2년", ["2년", "1년", "3년"]],
+   ["리베이트를 받는 조건은?", "연 6만 개를 넘는 구매분", ["연 6만 개를 넘는 구매분", "작년보다 25% 많은 주문", "1월 31일 전 계약 서명"]]
+  ]
+ },
+ "write": {
+  "task": "대리점 바이어에게 내년 계약을 같은 단가로 갱신하자고 제안하면서, 연간 물량 약정을 조금 늘려 달라고 요청하는 이메일을 써 보세요.",
+  "en": "Write an email proposing to renew next year's contract with a distributor at the same unit prices, while asking for a slightly higher annual volume commitment.",
+  "hints": ["We'd like to propose", "under the same terms", "volume commitment"],
+  "model": "Dear Ms. Grant,\n\nAs our contract ends next month, we'd like to propose renewing it for another year under the same terms and unit prices. To keep prices stable despite rising material costs, we would ask for a volume commitment of 40,000 units, up from 35,000 this year. Please let us know your thoughts.\n\nBest regards,\nMinsu Lee"
+ }
+}

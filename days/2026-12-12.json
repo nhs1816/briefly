@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-12",
+ "theme": "IT 지원 요청하기",
+ "en": "IT Support",
+ "words": [
+  [
+   "malfunction",
+   "v",
+   "제대로 작동하지 않다, 고장 나다",
+   "My laptop keyboard started to malfunction this morning.",
+   "오늘 아침부터 노트북 키보드가 제대로 작동하지 않아요."
+  ],
+  [
+   "reset",
+   "v",
+   "(비밀번호 등을) 재설정하다",
+   "Could you reset my password? I've been locked out.",
+   "제 비밀번호를 재설정해 주실 수 있나요? 계정이 잠겼어요."
+  ],
+  [
+   "troubleshoot",
+   "v",
+   "문제의 원인을 찾아 해결하다",
+   "The IT team will troubleshoot the printer this afternoon.",
+   "IT팀이 오늘 오후에 프린터 문제를 살펴볼 거예요."
+  ],
+  [
+   "glitch",
+   "n",
+   "(기기·프로그램의) 작은 오류, 결함",
+   "There was a glitch in the system, so some emails were not sent.",
+   "시스템에 작은 오류가 있어서 일부 이메일이 발송되지 않았어요."
+  ],
+  [
+   "ticket",
+   "n",
+   "(IT 지원 등의) 요청 건, 티켓",
+   "Please submit a ticket so we can track the issue.",
+   "문제를 추적할 수 있게 요청 티켓을 올려 주세요."
+  ]
+ ],
+ "exprs": [
+  [
+   "이메일",
+   "I'm having trouble with ...",
+   "…에 문제가 있어요",
+   "I'm having trouble with my VPN connection when I work from home.",
+   [
+    "I'm having ___ with my VPN connection.",
+    "trouble",
+    [
+     "trouble",
+     "difficult",
+     "error"
+    ]
+   ]
+  ],
+  [
+   "요청",
+   "Could you take a look at ...?",
+   "…을 한번 봐 주실 수 있나요?",
+   "Could you take a look at my monitor? The screen keeps flickering.",
+   [
+    "Could you take a ___ at my monitor?",
+    "look",
+    [
+     "look",
+     "see",
+     "view"
+    ]
+   ]
+  ],
+  [
+   "업무",
+   "It's been fixed.",
+   "해결됐어요, 고쳐졌어요",
+   "Thanks for your help. It's been fixed, and everything works fine now.",
+   [
+    "Thanks for your help. It's been ___.",
+    "fixed",
+    [
+     "fixed",
+     "fixing",
+     "fix"
+    ]
+   ]
+  ]
+ ],
+ "listen": {
+  "title": "IT팀에 노트북 문제 알리기",
+  "lines": [
+   [
+    "A",
+    "IT help desk, this is Daniel. How can I help you?"
+   ],
+   [
+    "B",
+    "Hi, I'm having trouble with my laptop. It keeps freezing during video calls."
+   ],
+   [
+    "A",
+    "I see. When did the problem start?"
+   ],
+   [
+    "B",
+    "Yesterday afternoon, right after a software update."
+   ],
+   [
+    "A",
+    "That might be the cause. Could you submit a ticket first so we can track it?"
+   ],
+   [
+    "B",
+    "Sure. Could you take a look at it today? I have a client call tomorrow."
+   ],
+   [
+    "A",
+    "I'll come to your desk at three and troubleshoot it then."
+   ]
+  ],
+  "qs": [
+   [
+    "노트북 문제가 시작된 때는?",
+    "어제 오후 소프트웨어 업데이트 직후",
+    [
+     "어제 오후 소프트웨어 업데이트 직후",
+     "오늘 아침 출근 직후",
+     "지난주 화상회의 도중"
+    ]
+   ],
+   [
+    "Daniel이 먼저 부탁한 것은?",
+    "요청 티켓 올리기",
+    [
+     "요청 티켓 올리기",
+     "노트북 다시 켜기",
+     "비밀번호 재설정하기"
+    ]
+   ]
+  ],
+  "dict": "Could you submit a ticket first so we can track it?"
+ },
+ "read": {
+  "kind": "Notice",
+  "title": "How to Get IT Support",
+  "text": "Dear all,\n\nTo help us respond faster, please follow these steps when you need IT support.\n\nFirst, submit a ticket through the help desk page on the intranet. Describe the problem clearly, including when it started and any error messages you see. Screenshots are very helpful. For urgent issues, such as a laptop that will not turn on before a client meeting, mark the ticket as high priority and call extension 2400.\n\nIf you are locked out of your account, you can reset your password yourself on the login page. Requests for access to shared folders must be approved by your team leader before we can process them.\n\nWe aim to respond to all tickets within four working hours. Once your issue has been fixed, you will receive an email asking you to close the ticket.\n\nThank you for your cooperation.\n\nIT Team",
+  "gloss": {
+   "respond": "응답하다, 처리하다",
+   "high priority": "높은 우선순위",
+   "extension": "내선 번호",
+   "locked out of": "~에 로그인할 수 없게 잠긴",
+   "error messages": "오류 메시지"
+  },
+  "qs": [
+   [
+    "급한 문제일 때 해야 하는 것은?",
+    "티켓을 높은 우선순위로 표시하고 내선 2400에 전화하기",
+    [
+     "티켓을 높은 우선순위로 표시하고 내선 2400에 전화하기",
+     "팀장에게 이메일 보내기",
+     "IT팀 자리에 직접 찾아가기"
+    ]
+   ],
+   [
+    "공유 폴더 접근을 요청하려면 먼저 필요한 것은?",
+    "팀장의 승인",
+    [
+     "팀장의 승인",
+     "비밀번호 재설정",
+     "스크린샷 첨부"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "회사 메일이 휴대폰에서 동기화되지 않아요. IT팀에 문제를 설명하고, 내일 출장 전에 확인해 줄 수 있는지 묻는 이메일을 써 보세요.",
+  "en": "Write an email to the IT team explaining that your work email is not syncing on your phone, and ask if they can check it before your business trip tomorrow.",
+  "hints": [
+   "I'm having trouble with",
+   "Could you take a look at",
+   "ticket"
+  ],
+  "model": "Hi IT Team,\n\nI'm having trouble with my work email on my phone. Since this morning, new messages are not syncing, although everything works fine on my laptop. I have already restarted the phone and submitted a ticket.\n\nI'm leaving for a business trip tomorrow morning and will need email on the road. Could you take a look at it before the end of today?\n\nThank you for your help.\n\nBest regards,\nMinsu"
+ }
+}

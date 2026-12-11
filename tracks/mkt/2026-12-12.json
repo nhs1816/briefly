@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-12",
+ "track": "mkt",
+ "theme": "인플루언서 첫 협업 제안 DM",
+ "en": "Creator Outreach",
+ "words": [
+  ["outreach", "n", "(협업 등을 위한) 먼저 연락하기, 섭외", "Our creator outreach for the spring launch starts next week.", "봄 신제품 런칭을 위한 크리에이터 섭외가 다음 주에 시작돼요."],
+  ["gifted", "adj", "무상 제공된(협찬 제품으로 받은)", "This is a gifted collaboration, so there is no fee.", "이번은 제품만 제공하는 협업이라 비용은 없어요."],
+  ["engagement rate", "n", "참여율(좋아요·댓글 등 반응 비율)", "Her engagement rate is higher than most creators of her size.", "그녀의 참여율은 비슷한 규모의 크리에이터 대부분보다 높아요."]
+ ],
+ "exprs": [
+  ["DM", "We're big fans of ...", "저희는 …을 정말 좋아해요", "We're big fans of your skincare routine videos.", ["We're big ___ of your skincare routine videos.", "fans", ["fans", "follows", "likes"]]],
+  ["제안", "Would you be open to ...?", "…해 보실 생각이 있으신가요?", "Would you be open to trying our new sunscreen?", ["Would you be ___ to trying our new sunscreen?", "open", ["open", "ready", "willing"]]]
+ ],
+ "read": {
+  "kind": "Guide",
+  "title": "Tips for Creator Outreach DMs",
+  "text": "When you contact a creator for the first time, keep the message short and personal. Start by showing that you know their content. For example: \"We're big fans of your honest reviews for sensitive skin.\"\n\nNext, explain the offer in one or two sentences. Say clearly whether it is a paid partnership or a gifted collaboration. Then ask a simple question, such as \"Would you be open to trying our new cica cream?\"\n\nBefore you send anything, check the creator's engagement rate and recent posts to make sure the brand is a good fit. If there is no reply after a week, one polite follow-up is fine.",
+  "gloss": {
+   "personal": "개인에게 맞춘",
+   "paid partnership": "유료 협업",
+   "good fit": "잘 맞는 상대",
+   "polite": "정중한"
+  },
+  "qs": [
+   ["DM 첫 부분에서 해야 하는 것은?", "크리에이터 콘텐츠를 알고 있다는 것 보여 주기", ["크리에이터 콘텐츠를 알고 있다는 것 보여 주기", "협업 비용 먼저 말하기", "회사 소개를 길게 쓰기"]],
+   ["답이 없을 때 가이드의 조언은?", "일주일 뒤 정중하게 한 번 다시 연락하기", ["일주일 뒤 정중하게 한 번 다시 연락하기", "매일 다시 연락하기", "다른 계정으로 연락하기"]]
+  ]
+ },
+ "write": {
+  "task": "민감성 피부 리뷰를 올리는 크리에이터에게 처음으로 DM을 보내요. 콘텐츠를 좋아한다고 말하고, 신제품 진정 토너를 제품 협찬으로 써 볼 생각이 있는지 물어보세요.",
+  "en": "Write a first DM to a creator who reviews products for sensitive skin, saying you love their content and asking if they would try your new soothing toner as a gifted collaboration.",
+  "hints": ["We're big fans of", "Would you be open to", "gifted"],
+  "model": "Hi Mina! We're big fans of your honest reviews for sensitive skin, especially your winter routine video. We're launching a soothing toner next month, made for easily irritated skin. Would you be open to trying it as a gifted collaboration? There's no obligation to post. If you're interested, just reply and we'll send it this week. Thanks! - Minsu, Glowmere Skincare"
+ }
+}
