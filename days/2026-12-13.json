@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-13",
+ "theme": "연말 업무 마무리",
+ "en": "Year-End Wrap-Up",
+ "words": [
+  ["wrap up", "phr", "(일을) 마무리하다", "Let's wrap up the report before the holidays start.", "연휴가 시작되기 전에 보고서를 마무리해요."],
+  ["carry over", "phr", "(다음으로) 넘기다, 이월하다", "We will carry over the remaining tasks to next year.", "남은 업무는 내년으로 넘길 거예요."],
+  ["finalize", "v", "최종 확정하다", "Please finalize the sales figures by Friday.", "금요일까지 매출 수치를 최종 확정해 주세요."],
+  ["reflect on", "phr", "(지난 일을) 되돌아보다", "Let's take some time to reflect on what went well this year.", "올해 잘된 점을 되돌아보는 시간을 가져요."],
+  ["out of office", "adj", "부재중인, 사무실에 없는", "I will be out of office from December 24 to January 2.", "저는 12월 24일부터 1월 2일까지 부재중이에요."]
+ ],
+ "exprs": [
+  ["회의", "tie up loose ends", "남은 자잘한 일을 정리하다", "I'll use this week to tie up loose ends before my vacation.", ["I'll use this week to tie up ___ ends.", "loose", ["loose", "lost", "late"]]],
+  ["인사", "I'd like to thank everyone for ...", "모두에게 …에 대해 감사드리고 싶어요", "I'd like to thank everyone for your hard work this year.", ["I'd like to thank everyone ___ your hard work this year.", "for", ["for", "with", "about"]]],
+  ["보고", "Looking ahead to next year, ...", "내년을 내다보면, …", "Looking ahead to next year, our top goal is to enter two new markets.", ["Looking ___ to next year, our top goal is to enter two new markets.", "ahead", ["ahead", "front", "away"]]]
+ ],
+ "listen": {
+  "title": "연말 전 남은 업무 정리하기",
+  "lines": [
+   ["A", "Hi Jenny, do you have a minute to go over our year-end list?"],
+   ["B", "Sure. I'd like to tie up loose ends before the office closes."],
+   ["A", "Good. Can you finalize the budget report by Thursday?"],
+   ["B", "Yes, I'm almost done. What about the website update?"],
+   ["A", "That will take longer, so let's carry it over to January."],
+   ["B", "Okay. I'll be out of office from Friday, so I'll set up an auto-reply."],
+   ["A", "Great. Thanks for all your hard work this year."]
+  ],
+  "qs": [
+   ["예산 보고서를 언제까지 마치기로 했나요?", "목요일", ["목요일", "금요일", "1월"]],
+   ["웹사이트 업데이트는 어떻게 하기로 했나요?", "1월로 넘기기", ["1월로 넘기기", "이번 주에 끝내기", "다른 팀에 맡기기"]]
+  ],
+  "dict": "That will take longer, so let's carry it over to January."
+ },
+ "read": {
+  "kind": "Memo",
+  "title": "Year-End Checklist",
+  "text": "To: All Staff\nFrom: Operations Team\n\nAs the year comes to a close, please take a moment to wrap up your work before the office closes on December 24.\n\nFirst, finalize and submit all expense claims by December 20. Claims received after this date will be processed in January.\n\nSecond, update the shared project tracker. Mark finished tasks as complete, and add a short note to any task you plan to carry over to next year. This will help your team start smoothly in January.\n\nThird, if you will be out of office during the holidays, set up an automatic reply with the name of a backup contact.\n\nFinally, please clean your desk and switch off all equipment before you leave.\n\nThank you for your hard work this year. We look forward to another great year together.",
+  "gloss": {
+   "comes to a close": "끝나 가다",
+   "expense claims": "경비 청구",
+   "processed": "처리되는",
+   "project tracker": "프로젝트 진행 관리표",
+   "backup contact": "대신 연락받을 사람",
+   "switch off": "(전원을) 끄다"
+  },
+  "qs": [
+   ["경비 청구를 마감일 이후에 내면 어떻게 되나요?", "1월에 처리돼요", ["1월에 처리돼요", "처리되지 않아요", "팀장 승인이 필요해요"]],
+   ["내년으로 넘길 업무에는 무엇을 해야 하나요?", "짧은 메모를 덧붙이기", ["짧은 메모를 덧붙이기", "완료로 표시하기", "삭제하기"]]
+  ]
+ },
+ "write": {
+  "task": "연말 휴가 전에 팀장에게 이메일을 써 보세요. 올해 마무리한 일, 내년으로 넘길 일, 부재 기간을 알려 주세요.",
+  "en": "Write an email to your manager before your year-end vacation, explaining what you have finished, what you will carry over, and when you will be away.",
+  "hints": ["tie up loose ends", "carry over", "out of office", "Looking ahead to next year"],
+  "model": "Hi Ms. Park,\n\nBefore my vacation, I wanted to share a quick update. I have finalized the Q4 sales report and closed all customer tickets. The new supplier contract still needs legal review, so I will carry it over to January.\n\nI will be out of office from December 24 to January 2. Mina will be my backup contact.\n\nLooking ahead to next year, I'm excited to work on the Japan launch.\n\nBest regards,\nMinsu"
+ }
+}

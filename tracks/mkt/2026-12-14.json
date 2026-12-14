@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-14",
+ "track": "mkt",
+ "theme": "제품 촬영 준비",
+ "en": "Photo Shoots",
+ "words": [
+  [
+   "shoot",
+   "n",
+   "(사진·영상) 촬영",
+   "The product shoot is scheduled for next Wednesday.",
+   "제품 촬영은 다음 주 수요일로 잡혀 있어요."
+  ],
+  [
+   "shot list",
+   "n",
+   "촬영 컷 목록",
+   "Please review the shot list before the shoot.",
+   "촬영 전에 촬영 컷 목록을 검토해 주세요."
+  ],
+  [
+   "retouch",
+   "v",
+   "(사진을) 보정하다",
+   "Please do not retouch the skin texture too much.",
+   "피부 결을 너무 많이 보정하지 말아 주세요."
+  ]
+ ],
+ "exprs": [
+  [
+   "기획",
+   "We're going for ...",
+   "…한 느낌을 내려고 해요",
+   "We're going for a clean and natural look.",
+   [
+    "We're going ___ a clean and natural look.",
+    "for",
+    [
+     "for",
+     "to",
+     "at"
+    ]
+   ]
+  ],
+  [
+   "요청",
+   "Could you make sure ...?",
+   "…하도록 꼭 챙겨 주실 수 있나요?",
+   "Could you make sure the logo is clearly visible?",
+   [
+    "Could you make ___ the logo is clearly visible?",
+    "sure",
+    [
+     "sure",
+     "certain",
+     "clear"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Shot List for the Spring Serum Shoot",
+  "text": "Hi Alex,\n\nThanks for confirming the studio for next Wednesday. I've attached the shot list for the spring serum shoot.\n\nWe're going for a fresh, bright look with soft morning light. We need 12 product shots on a white background, 6 texture close-ups, and 4 lifestyle shots with a model.\n\nCould you make sure the serum looks clear, not cloudy, in every shot? For the model photos, please keep retouching light so the skin still looks real.\n\nWe need the final files by March 5.\n\nBest,\nMinsu",
+  "gloss": {
+   "confirming": "확정해 준",
+   "close-ups": "근접 촬영 컷",
+   "cloudy": "뿌연",
+   "final files": "최종 파일"
+  },
+  "qs": [
+   [
+    "흰 배경 제품 컷은 몇 장 필요한가요?",
+    "12장",
+    [
+     "12장",
+     "6장",
+     "4장"
+    ]
+   ],
+   [
+    "모델 사진 보정에 대한 요청은?",
+    "피부가 자연스럽게 보이도록 가볍게",
+    [
+     "피부가 자연스럽게 보이도록 가볍게",
+     "잡티 없이 매끈하게",
+     "흑백으로 처리하기"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "촬영 대행사에 새 선크림 촬영 방향을 알려 주세요. 원하는 분위기, 필요한 컷 종류, 꼭 지켜야 할 점을 담아 짧은 이메일을 써 보세요.",
+  "en": "Write a short email to a photo studio describing the mood, the types of shots, and key requests for a new sun cream shoot.",
+  "hints": [
+   "We're going for",
+   "shot list",
+   "Could you make sure"
+  ],
+  "model": "Hi Hana,\n\nFor the sun cream shoot, we're going for a bright summer beach mood. The shot list includes 10 product shots, 5 texture shots, and 3 outdoor shots with a model. Could you make sure the SPF label is easy to read in every product shot? Please keep retouching natural.\n\nThanks,\nMinsu"
+ }
+}

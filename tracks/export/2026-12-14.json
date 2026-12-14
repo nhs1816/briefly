@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-14",
+ "track": "export",
+ "theme": "독점 판매권 요청 응대",
+ "en": "Exclusivity Requests",
+ "words": [
+  [
+   "sole distributor",
+   "n",
+   "단독(독점) 유통사",
+   "The buyer wants to become our sole distributor in Vietnam.",
+   "그 바이어는 베트남에서 저희의 독점 유통사가 되고 싶어 해요."
+  ],
+  [
+   "non-exclusive",
+   "adj",
+   "비독점의",
+   "We prefer to start with a non-exclusive agreement.",
+   "저희는 비독점 계약으로 시작하는 걸 선호해요."
+  ],
+  [
+   "minimum purchase",
+   "n",
+   "최소 구매 금액(물량)",
+   "Exclusivity requires a minimum purchase of $300,000 a year.",
+   "독점권을 받으려면 연간 최소 30만 달러를 구매해야 해요."
+  ]
+ ],
+ "exprs": [
+  [
+   "협상",
+   "on a trial basis",
+   "시험적으로, 시범 삼아",
+   "We can work together on a trial basis for the first year.",
+   [
+    "We can work together on a trial ___ for the first year.",
+    "basis",
+    [
+     "basis",
+     "base",
+     "based"
+    ]
+   ]
+  ],
+  [
+   "협상",
+   "subject to ...",
+   "…을 조건으로",
+   "Exclusive rights are subject to meeting the annual target.",
+   [
+    "Exclusive rights are ___ to meeting the annual target.",
+    "subject",
+    [
+     "subject",
+     "object",
+     "submit"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Re: Exclusive Distribution in Vietnam",
+  "text": "Dear Mr. Nguyen,\n\nThank you for your proposal to become our sole distributor in Vietnam. We are glad that your first orders sold well.\n\nAt this stage, we would like to continue on a non-exclusive basis for one more year. After that, exclusive rights could be granted, subject to a minimum purchase of $250,000 per year and a clear marketing plan for online and offline channels.\n\nWe believe this approach will help both companies grow with less risk. I would be happy to discuss the details on a call next week.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "at this stage": "현재 단계에서는",
+   "granted": "부여된",
+   "channels": "판매 채널",
+   "with less risk": "위험을 줄여서"
+  },
+  "qs": [
+   [
+    "판매자가 지금 제안한 것은?",
+    "1년 더 비독점으로 거래하기",
+    [
+     "1년 더 비독점으로 거래하기",
+     "바로 독점 계약하기",
+     "거래 중단하기"
+    ]
+   ],
+   [
+    "독점권의 조건이 아닌 것은?",
+    "현지 매장 3곳 개설",
+    [
+     "현지 매장 3곳 개설",
+     "연간 최소 25만 달러 구매",
+     "온·오프라인 마케팅 계획"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "태국 바이어가 독점 판매권을 요청했어요. 우선 6개월 시범 거래를 하고, 판매 목표를 달성하면 독점권을 검토하겠다는 답장을 써 보세요.",
+  "en": "Reply to a Thai buyer who asked for exclusivity, proposing a six-month trial first and considering exclusive rights if sales targets are met.",
+  "hints": [
+   "on a trial basis",
+   "subject to",
+   "sole distributor"
+  ],
+  "model": "Dear Ms. Chai,\n\nThank you for your interest in becoming our sole distributor in Thailand. We'd like to start on a trial basis for six months. Exclusive rights can then be considered, subject to reaching the agreed sales target. We look forward to building a strong partnership.\n\nBest regards,\nMinsu Lee"
+ }
+}

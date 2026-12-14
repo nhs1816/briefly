@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-15",
+ "track": "ecom",
+ "theme": "스폰서드 브랜드 광고 만들기",
+ "en": "Sponsored Brands",
+ "words": [
+  [
+   "headline",
+   "n",
+   "(광고의) 헤드라인, 제목 문구",
+   "The headline should be short and clear.",
+   "헤드라인은 짧고 분명해야 해요."
+  ],
+  [
+   "custom image",
+   "n",
+   "(광고용) 맞춤 이미지",
+   "A custom image of the product in use works well.",
+   "제품을 쓰는 모습의 맞춤 이미지가 효과가 좋아요."
+  ],
+  [
+   "landing page",
+   "n",
+   "(광고 클릭 후) 연결 페이지",
+   "Let's use our brand store as the landing page.",
+   "브랜드 스토어를 연결 페이지로 써요."
+  ]
+ ],
+ "exprs": [
+  [
+   "기획",
+   "stand out from ...",
+   "…보다 눈에 띄다",
+   "Our ad needs to stand out from other K-beauty brands.",
+   [
+    "Our ad needs to stand ___ from other K-beauty brands.",
+    "out",
+    [
+     "out",
+     "up",
+     "off"
+    ]
+   ]
+  ],
+  [
+   "보고",
+   "compared to ...",
+   "…와 비교해",
+   "The new ad had a higher click rate compared to last month.",
+   [
+    "The new ad had a higher click rate ___ to last month.",
+    "compared",
+    [
+     "compared",
+     "comparing",
+     "comparison"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Guide",
+  "title": "Tips for Our Sponsored Brands Ads",
+  "text": "Sponsored Brands ads appear at the top of search results, so they need to stand out from competitors.\n\nKeep the headline under 50 characters and focus on one clear benefit, such as \"Calm Skin in 7 Days.\" Avoid claims Amazon may reject, like \"best\" or \"number one.\"\n\nChoose a custom image that shows the product in use, not just the bottle. Images with real texture or a model's hands usually perform better.\n\nFor the landing page, send shoppers to a brand store page with the full line instead of a single product. In our last test, this raised sales by 18% compared to a product page.",
+  "gloss": {
+   "search results": "검색 결과",
+   "benefit": "효과, 장점",
+   "claims": "주장, 광고 문구",
+   "perform better": "성과가 더 좋다"
+  },
+  "qs": [
+   [
+    "헤드라인은 몇 자 이하로 써야 하나요?",
+    "50자",
+    [
+     "50자",
+     "30자",
+     "80자"
+    ]
+   ],
+   [
+    "지난 테스트에서 매출이 오른 방법은?",
+    "브랜드 스토어 페이지로 연결하기",
+    [
+     "브랜드 스토어 페이지로 연결하기",
+     "제품 페이지로 연결하기",
+     "헤드라인에 'best' 넣기"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "새 스폰서드 브랜드 광고 시안을 팀장에게 공유해 보세요. 헤드라인, 이미지, 연결 페이지를 간단히 설명하고 의견을 물어보세요.",
+  "en": "Share a draft Sponsored Brands ad with your manager, briefly describing the headline, image, and landing page, and ask for feedback.",
+  "hints": [
+   "headline",
+   "custom image",
+   "landing page",
+   "stand out from"
+  ],
+  "model": "Hi Ms. Kang,\n\nHere is the draft for our new Sponsored Brands ad. The headline is \"Glow Without the Grease.\" The custom image shows the cream's light texture on a model's hand, which should help us stand out from other brands. The landing page is our moisturizer page in the brand store. Any feedback?\n\nThanks,\nMinsu"
+ }
+}

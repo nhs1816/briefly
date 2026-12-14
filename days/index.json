@@ -32,5 +32,8 @@
  {"date": "2026-12-09", "theme": "업무 개선 제안하기", "en": "Suggesting Improvements", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-10", "theme": "정중하게 거절하기", "en": "Saying No", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-11", "theme": "사내 교육 신청하기", "en": "Training Courses", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
- {"date": "2026-12-12", "theme": "IT 지원 요청하기", "en": "IT Support", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
+ {"date": "2026-12-12", "theme": "IT 지원 요청하기", "en": "IT Support", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
+ {"date": "2026-12-13", "theme": "연말 업무 마무리", "en": "Year-End Wrap-Up", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
+ {"date": "2026-12-14", "theme": "회사 방문 손님 맞이", "en": "Hosting Visitors", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
+ {"date": "2026-12-15", "theme": "동료 승진 축하하기", "en": "Congratulations", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
 ]

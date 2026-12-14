@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-15",
+ "track": "export",
+ "theme": "현지 판매 실적 요청",
+ "en": "Sell-out Data",
+ "words": [
+  [
+   "sell-out",
+   "n",
+   "(유통사가 소비자에게 판) 실판매",
+   "Could you share the monthly sell-out by store?",
+   "매장별 월간 실판매 자료를 공유해 주실 수 있나요?"
+  ],
+  [
+   "shelf space",
+   "n",
+   "매대 공간",
+   "We hope to get more shelf space in the new year.",
+   "새해에는 매대 공간을 더 확보하고 싶어요."
+  ],
+  [
+   "market share",
+   "n",
+   "시장 점유율",
+   "Our market share in the toner category is growing.",
+   "토너 카테고리에서 저희 점유율이 늘고 있어요."
+  ]
+ ],
+ "exprs": [
+  [
+   "요청",
+   "Would it be possible to ...?",
+   "…하는 것이 가능할까요?",
+   "Would it be possible to receive the data by the end of the month?",
+   [
+    "Would it be ___ to receive the data by the end of the month?",
+    "possible",
+    [
+     "possible",
+     "possibly",
+     "possibility"
+    ]
+   ]
+  ],
+  [
+   "분석",
+   "break it down by ...",
+   "…별로 나눠 보다",
+   "Could you break it down by product and region?",
+   [
+    "Could you break it ___ by product and region?",
+    "down",
+    [
+     "down",
+     "up",
+     "off"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Request for Sell-out Data",
+  "text": "Dear Ms. Wong,\n\nAs we plan next year's marketing support, we would like to better understand how our products are selling in Malaysia.\n\nWould it be possible to share your sell-out data for the past six months? If you can, please break it down by product and by store. Information on our market share and current shelf space in each chain would also be very helpful.\n\nWith this data, we can decide where to focus our promotion budget and which items to add to your next order.\n\nWe would appreciate it if you could send the file by December 28.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "marketing support": "마케팅 지원",
+   "chain": "(유통) 체인점",
+   "focus": "집중하다",
+   "promotion budget": "판촉 예산"
+  },
+  "qs": [
+   [
+    "판매자가 요청한 기간의 자료는?",
+    "지난 6개월",
+    [
+     "지난 6개월",
+     "지난 1년",
+     "지난달"
+    ]
+   ],
+   [
+    "판매자가 이 자료로 하려는 것은?",
+    "판촉 예산 배분과 다음 주문 품목 결정",
+    [
+     "판촉 예산 배분과 다음 주문 품목 결정",
+     "단가 인상",
+     "계약 해지 검토"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "대만 유통사에 분기별 실판매 자료를 요청해 보세요. 제품별로 나눠 달라고 하고, 그 자료로 내년 판촉을 함께 계획하고 싶다고 써 주세요.",
+  "en": "Write an email asking a distributor in Taiwan for quarterly sell-out data by product, explaining that you want to plan next year's promotions together.",
+  "hints": [
+   "Would it be possible to",
+   "break it down by",
+   "sell-out"
+  ],
+  "model": "Dear Mr. Lin,\n\nThank you for a great year. Would it be possible to share your sell-out data for the last quarter? Please break it down by product if you can. We'd like to use it to plan next year's promotions together and support the best-selling items.\n\nBest regards,\nMinsu Lee"
+ }
+}

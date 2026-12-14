@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-14",
+ "track": "ecom",
+ "theme": "FBA 입고 한도 대응",
+ "en": "Capacity Limits",
+ "words": [
+  [
+   "capacity limit",
+   "n",
+   "(창고) 보관·입고 한도",
+   "Our FBA capacity limit was lowered for January.",
+   "1월 FBA 입고 한도가 낮아졌어요."
+  ],
+  [
+   "fast-moving",
+   "adj",
+   "잘 팔리는, 회전이 빠른",
+   "We should send fast-moving items first.",
+   "잘 팔리는 상품부터 먼저 보내야 해요."
+  ],
+  [
+   "split shipment",
+   "n",
+   "분할 발송",
+   "We will use a split shipment to stay under the limit.",
+   "한도를 넘지 않도록 분할 발송을 할 거예요."
+  ]
+ ],
+ "exprs": [
+  [
+   "보고",
+   "free up space",
+   "공간을 확보하다",
+   "Removing slow sellers will free up space for best-sellers.",
+   [
+    "Removing slow sellers will free ___ space for best-sellers.",
+    "up",
+    [
+     "up",
+     "out",
+     "off"
+    ]
+   ]
+  ],
+  [
+   "회의",
+   "We'll need to ...",
+   "…해야 할 거예요",
+   "We'll need to reduce the inbound quantity this month.",
+   [
+    "We'll ___ to reduce the inbound quantity this month.",
+    "need",
+    [
+     "need",
+     "must",
+     "should"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "January FBA Capacity Update",
+  "text": "Our FBA capacity limit for January has dropped from 8,000 to 5,500 units. This means we'll need to change our inbound plan.\n\nFirst, we will prioritize fast-moving items such as the sheet mask set and the cica cream. Second, the planned shipment of 4,000 units will be sent as a split shipment, with 2,500 units now and the rest in February.\n\nWe also recommend a removal order for 600 units of slow-selling body lotion. This will free up space and lower our storage fees.",
+  "gloss": {
+   "dropped": "줄었다",
+   "inbound plan": "입고 계획",
+   "removal order": "재고 회수 주문",
+   "slow-selling": "잘 안 팔리는"
+  },
+  "qs": [
+   [
+    "1월 입고 한도는 몇 개로 줄었나요?",
+    "5,500개",
+    [
+     "5,500개",
+     "8,000개",
+     "4,000개"
+    ]
+   ],
+   [
+    "바디로션 600개는 어떻게 하자고 제안했나요?",
+    "회수 주문하기",
+    [
+     "회수 주문하기",
+     "할인 판매하기",
+     "2월에 입고하기"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "물류 담당자에게 이번 달 FBA 입고 한도가 줄었다고 알리고, 잘 팔리는 상품부터 나눠서 보내자고 요청하는 메시지를 써 보세요.",
+  "en": "Write a message to your logistics coordinator explaining that the FBA limit was cut and asking to send fast-moving items first in split shipments.",
+  "hints": [
+   "capacity limit",
+   "fast-moving",
+   "We'll need to"
+  ],
+  "model": "Hi Daniel,\n\nOur FBA capacity limit for this month was cut to 3,000 units, so we'll need to adjust the shipment. Could you send the fast-moving items first, especially the sun cream and toner pads? Let's split the rest into a second shipment next month.\n\nThanks,\nMinsu"
+ }
+}

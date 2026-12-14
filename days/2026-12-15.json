@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-15",
+ "theme": "동료 승진 축하하기",
+ "en": "Congratulations",
+ "words": [
+  ["well-deserved", "adj", "충분히 받을 만한", "Your promotion is well-deserved after all your hard work.", "그동안 열심히 일했으니 승진은 충분히 받을 만해요."],
+  ["achievement", "n", "성과, 업적", "Launching the new brand in Japan was a great achievement.", "일본에서 새 브랜드를 출시한 것은 큰 성과였어요."],
+  ["dedication", "n", "헌신, 열정", "Thank you for your dedication to the team.", "팀을 위해 헌신해 주셔서 고마워요."],
+  ["celebrate", "v", "축하하다, 기념하다", "Let's celebrate your promotion with a team lunch.", "팀 점심으로 승진을 축하해요."],
+  ["step into", "phr", "(새 역할을) 맡다", "She will step into the role of team leader next month.", "그녀는 다음 달부터 팀장 역할을 맡을 거예요."]
+ ],
+ "exprs": [
+  ["축하", "Congratulations on ...", "…을 축하해요", "Congratulations on your promotion to senior manager!", ["Congratulations ___ your promotion to senior manager!", "on", ["on", "at", "to"]]],
+  ["축하", "You deserve it.", "그럴 자격이 충분해요", "You've worked so hard this year. You deserve it.", ["You've worked so hard this year. You ___ it.", "deserve", ["deserve", "deserving", "deservedly"]]],
+  ["인사", "I couldn't be happier for you.", "정말 내 일처럼 기뻐요", "When I heard the news, I couldn't be happier for you.", ["When I heard the news, I couldn't be ___ for you.", "happier", ["happier", "happy", "happiest"]]]
+ ],
+ "listen": {
+  "title": "승진 소식을 들은 동료에게",
+  "lines": [
+   ["A", "Hey Chris, I just saw the announcement. Congratulations on your promotion!"],
+   ["B", "Thanks so much! I'm still a little surprised."],
+   ["A", "You shouldn't be. You led the Japan launch. You deserve it."],
+   ["B", "That's kind of you. I couldn't have done it without the team."],
+   ["A", "When do you step into the new role?"],
+   ["B", "Starting next month. I'll be managing the export team."],
+   ["A", "That's great news. Let's celebrate with a team lunch this Friday."]
+  ],
+  "qs": [
+   ["Chris는 언제부터 새 역할을 맡나요?", "다음 달", ["다음 달", "이번 주 금요일", "내년 초"]],
+   ["A가 제안한 축하 방법은?", "금요일 팀 점심", ["금요일 팀 점심", "저녁 회식", "선물 보내기"]]
+  ],
+  "dict": "I couldn't have done it without the team."
+ },
+ "read": {
+  "kind": "Notice",
+  "title": "Please Join Us in Congratulating Our Colleagues",
+  "text": "Dear all,\n\nWe are pleased to announce the following promotions, effective January 1.\n\nChris Han will step into the role of Export Team Leader. Over the past three years, Chris has built strong relationships with partners in Japan and Southeast Asia. His biggest achievement this year was leading the successful launch of our toner line in Tokyo.\n\nJiwon Lee has been promoted to Senior Marketing Manager. Jiwon's creative campaigns helped our social media following grow by forty percent this year.\n\nBoth promotions are well-deserved, and we thank Chris and Jiwon for their dedication and leadership.\n\nTo celebrate, there will be a small reception in the main lounge this Friday at 4 p.m. Snacks and drinks will be provided. We hope to see you there.\n\nBest regards,\nHR Team",
+  "gloss": {
+   "pleased to announce": "알리게 되어 기쁜",
+   "effective": "(날짜부터) 효력이 생기는",
+   "relationships": "관계",
+   "following": "팔로워 수",
+   "leadership": "리더십, 이끄는 능력"
+  },
+  "qs": [
+   ["Chris의 올해 가장 큰 성과는?", "도쿄 토너 라인 출시를 이끈 것", ["도쿄 토너 라인 출시를 이끈 것", "SNS 팔로워를 40% 늘린 것", "동남아 신규 바이어 계약"]],
+   ["축하 모임은 언제 열리나요?", "이번 주 금요일 오후 4시", ["이번 주 금요일 오후 4시", "1월 1일 오전", "다음 주 월요일 점심"]]
+  ]
+ },
+ "write": {
+  "task": "팀장으로 승진한 다른 팀 동료에게 축하 메시지를 써 보세요. 함께 일하며 고마웠던 점과 앞으로의 응원을 담아 주세요.",
+  "en": "Write a message congratulating a colleague from another team on becoming a team leader, mentioning what you appreciated about working together.",
+  "hints": ["Congratulations on", "well-deserved", "You deserve it", "I couldn't be happier for you"],
+  "model": "Hi Sora,\n\nCongratulations on your promotion to team leader! It's well-deserved. Working with you on the holiday campaign was a real pleasure, and your calm leadership kept the whole project on schedule. I couldn't be happier for you.\n\nI look forward to working with your team next year. Let's grab coffee soon to celebrate.\n\nBest,\nMinsu"
+ }
+}

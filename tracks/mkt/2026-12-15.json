@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-15",
+ "track": "mkt",
+ "theme": "새 SNS 채널 오픈 준비",
+ "en": "New Channels",
+ "words": [
+  [
+   "handle",
+   "n",
+   "(SNS) 계정 아이디",
+   "Let's use the same handle on every platform.",
+   "모든 플랫폼에서 같은 계정 아이디를 써요."
+  ],
+  [
+   "soft launch",
+   "n",
+   "(정식 전) 조용한 시범 오픈",
+   "We'll do a soft launch before the official announcement.",
+   "공식 발표 전에 조용히 시범 오픈을 할 거예요."
+  ],
+  [
+   "audience overlap",
+   "n",
+   "(채널 간) 겹치는 팔로워층",
+   "There is little audience overlap between TikTok and our Instagram.",
+   "틱톡과 저희 인스타그램 사이에 겹치는 팔로워층이 적어요."
+  ]
+ ],
+ "exprs": [
+  [
+   "기획",
+   "The goal is to ...",
+   "목표는 …하는 거예요",
+   "The goal is to reach younger shoppers in the US.",
+   [
+    "The goal is ___ reach younger shoppers in the US.",
+    "to",
+    [
+     "to",
+     "for",
+     "at"
+    ]
+   ]
+  ],
+  [
+   "회의",
+   "Let's start small and ...",
+   "작게 시작해서 …해요",
+   "Let's start small and post three times a week.",
+   [
+    "Let's start ___ and post three times a week.",
+    "small",
+    [
+     "small",
+     "little",
+     "tiny"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Plan for Our New TikTok Account",
+  "text": "Team,\n\nWe will open a US TikTok account in January. The goal is to reach shoppers aged 18 to 24, who rarely follow our Instagram. Our data shows very little audience overlap between the two groups.\n\nWe have secured the handle @glowlab.us. Let's start small: a soft launch on January 5 with three short videos a week, mainly skincare routines and texture clips. We will announce the account on Instagram only after we have at least 15 posts.\n\nPlease send content ideas to Jiwon by December 22.\n\nThanks,\nMinsu",
+  "gloss": {
+   "rarely": "거의 ~하지 않는",
+   "secured": "확보한",
+   "routines": "루틴(정해진 사용 순서)",
+   "announce": "알리다"
+  },
+  "qs": [
+   [
+    "새 틱톡 계정의 주요 대상은?",
+    "18~24세 쇼핑객",
+    [
+     "18~24세 쇼핑객",
+     "기존 인스타그램 팔로워",
+     "30대 직장인"
+    ]
+   ],
+   [
+    "인스타그램에서 계정을 알리는 시점은?",
+    "게시물이 15개 이상 쌓인 뒤",
+    [
+     "게시물이 15개 이상 쌓인 뒤",
+     "1월 5일 당일",
+     "12월 22일"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "팀장에게 핀터레스트 채널을 새로 열자고 제안하는 짧은 메시지를 써 보세요. 목표, 계정 아이디, 시작 방법을 담아 주세요.",
+  "en": "Write a short message to your manager proposing a new Pinterest channel, including the goal, the handle, and how you will start.",
+  "hints": [
+   "The goal is to",
+   "handle",
+   "Let's start small",
+   "soft launch"
+  ],
+  "model": "Hi Mr. Oh,\n\nI'd like to propose opening a Pinterest account next quarter. The goal is to reach US shoppers who search for skincare routines. The handle @glowlab.pins is available. Let's start small with a soft launch of two pins a day and review the results after a month.\n\nBest,\nMinsu"
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-13",
+ "track": "export",
+ "theme": "인증서 문의 응대",
+ "en": "Certification Inquiries",
+ "words": [
+  [
+   "certification",
+   "n",
+   "인증(서)",
+   "The buyer asked whether our toner has vegan certification.",
+   "바이어가 저희 토너에 비건 인증이 있는지 물어봤어요."
+  ],
+  [
+   "cruelty-free",
+   "adj",
+   "동물실험을 하지 않은",
+   "All of our products are cruelty-free.",
+   "저희 모든 제품은 동물실험을 하지 않아요."
+  ],
+  [
+   "expiry date",
+   "n",
+   "만료일, 유효기간",
+   "Please check the expiry date of the certificate before sending it.",
+   "보내기 전에 인증서 유효기간을 확인해 주세요."
+  ]
+ ],
+ "exprs": [
+  [
+   "이메일",
+   "Please find attached ...",
+   "첨부한 …을 확인해 주세요",
+   "Please find attached a copy of our vegan certificate.",
+   [
+    "Please find ___ a copy of our vegan certificate.",
+    "attached",
+    [
+     "attached",
+     "attaching",
+     "attach"
+    ]
+   ]
+  ],
+  [
+   "응대",
+   "We are in the process of ...",
+   "…을 진행하고 있는 중이에요",
+   "We are in the process of renewing our halal certification.",
+   [
+    "We are in the ___ of renewing our halal certification.",
+    "process",
+    [
+     "process",
+     "proceed",
+     "progress"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Re: Certification Documents",
+  "text": "Dear Ms. Rahman,\n\nThank you for your interest in our skincare line. As requested, please find attached copies of our vegan and cruelty-free certificates. Both are valid until October next year.\n\nRegarding halal certification, we are in the process of applying for it now. The review usually takes about three months, and we expect to receive the certificate in March. We will send it to you as soon as it is issued.\n\nIf your team needs any other documents for import registration, please let me know.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "as requested": "요청하신 대로",
+   "valid until": "~까지 유효한",
+   "issued": "발급된",
+   "import registration": "수입 등록"
+  },
+  "qs": [
+   [
+    "비건 인증서는 언제까지 유효한가요?",
+    "내년 10월",
+    [
+     "내년 10월",
+     "올해 12월",
+     "내년 3월"
+    ]
+   ],
+   [
+    "할랄 인증서는 언제 받을 것으로 예상하나요?",
+    "3월",
+    [
+     "3월",
+     "10월",
+     "다음 주"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "중동 바이어가 할랄 인증서를 요청했어요. 지금 신청 중이라 2개월 뒤 받을 예정이고, 대신 비건 인증서를 먼저 첨부한다는 이메일을 써 보세요.",
+  "en": "Write an email telling a Middle East buyer that your halal certificate is in progress and expected in two months, and attach your vegan certificate for now.",
+  "hints": [
+   "Please find attached",
+   "We are in the process of",
+   "certification"
+  ],
+  "model": "Dear Mr. Saleh,\n\nThank you for your request. We are in the process of obtaining halal certification and expect to receive it in about two months. In the meantime, please find attached our vegan certificate, which is valid until next August. I will send the halal certificate as soon as it is issued.\n\nBest regards,\nMinsu Lee"
+ }
+}

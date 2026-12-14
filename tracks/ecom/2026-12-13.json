@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-13",
+ "track": "ecom",
+ "theme": "구매 후기 요청하기",
+ "en": "Review Requests",
+ "words": [
+  [
+   "review request",
+   "n",
+   "리뷰 요청",
+   "We send a review request seven days after delivery.",
+   "배송 7일 뒤에 리뷰 요청을 보내요."
+  ],
+  [
+   "verified purchase",
+   "n",
+   "실구매 인증(구매 확인된 리뷰)",
+   "Reviews with a verified purchase label are more trusted.",
+   "실구매 인증 표시가 있는 리뷰가 더 신뢰받아요."
+  ],
+  [
+   "incentivize",
+   "v",
+   "(보상을 주며) 유도하다",
+   "Sellers must not incentivize customers to leave reviews.",
+   "판매자는 보상을 주며 리뷰를 유도해서는 안 돼요."
+  ]
+ ],
+ "exprs": [
+  [
+   "규정",
+   "in line with ...",
+   "…에 맞게, …을 따라",
+   "All our review emails are in line with Amazon's policy.",
+   [
+    "All our review emails are ___ line with Amazon's policy.",
+    "in",
+    [
+     "in",
+     "on",
+     "at"
+    ]
+   ]
+  ],
+  [
+   "보고",
+   "As a result, ...",
+   "그 결과, …",
+   "We started using the review button. As a result, our review count doubled.",
+   [
+    "We started using the review button. As a ___, our review count doubled.",
+    "result",
+    [
+     "result",
+     "reason",
+     "cause"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "New Review Request Process",
+  "text": "Team,\n\nStarting next week, we will use the Request a Review button in Seller Central for every order instead of our own follow-up emails. This method is fully in line with Amazon's policy, and the message is sent in the customer's language.\n\nPlease remember that we must never incentivize reviews with free products, discounts, or refunds. We also cannot ask only happy customers to leave a review.\n\nIn our test with the cleansing foam, review requests were sent four to seven days after delivery. As a result, the number of new reviews rose by 60% in one month.\n\nThanks,\nMinsu",
+  "gloss": {
+   "instead of": "~ 대신에",
+   "fully": "완전히",
+   "leave a review": "리뷰를 남기다",
+   "rose": "늘었다(rise의 과거)"
+  },
+  "qs": [
+   [
+    "앞으로 리뷰 요청은 어떻게 보내나요?",
+    "셀러센트럴의 리뷰 요청 버튼으로",
+    [
+     "셀러센트럴의 리뷰 요청 버튼으로",
+     "자체 후속 이메일로",
+     "제품 상자 안 카드로"
+    ]
+   ],
+   [
+    "클렌징폼 테스트에서 새 리뷰는 얼마나 늘었나요?",
+    "60%",
+    [
+     "60%",
+     "40%",
+     "두 배"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "대행사가 '리뷰 써 주면 할인 쿠폰 제공' 이메일을 제안했어요. 아마존 정책에 맞지 않아 쓸 수 없다고 설명하고, 리뷰 요청 버튼을 쓰자고 답장해 보세요.",
+  "en": "Reply to an agency that suggested offering coupons for reviews, explaining that it breaks Amazon's policy and proposing the Request a Review button instead.",
+  "hints": [
+   "in line with",
+   "incentivize",
+   "review request"
+  ],
+  "model": "Hi Jason,\n\nThanks for the idea. Unfortunately, offering coupons for reviews would incentivize customers, which is not in line with Amazon's policy and could put our account at risk. Instead, let's send a review request through Seller Central for every order. It's simple and fully allowed.\n\nBest,\nMinsu"
+ }
+}

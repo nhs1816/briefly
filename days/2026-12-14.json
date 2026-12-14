@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-14",
+ "theme": "회사 방문 손님 맞이",
+ "en": "Hosting Visitors",
+ "words": [
+  ["reception", "n", "(회사의) 안내 데스크, 로비", "Please check in at reception when you arrive.", "도착하시면 안내 데스크에서 방문 등록을 해 주세요."],
+  ["escort", "v", "(안내하며) 모시고 가다", "Our assistant will escort you to the meeting room.", "저희 직원이 회의실까지 모셔다드릴 거예요."],
+  ["visitor badge", "n", "방문자 출입증", "Please wear your visitor badge while you are in the building.", "건물 안에 계시는 동안 방문자 출입증을 착용해 주세요."],
+  ["refreshments", "n", "다과, 간단한 음료와 간식", "Refreshments will be served before the presentation.", "발표 전에 다과가 준비될 거예요."],
+  ["tour", "n", "견학, 둘러보기", "After lunch, we will give you a short tour of our lab.", "점심 후에 저희 연구소를 잠깐 둘러보시게 해 드릴게요."]
+ ],
+ "exprs": [
+  ["인사", "Welcome to ...", "…에 오신 것을 환영해요", "Welcome to our Seoul office. It's great to finally meet you in person.", ["___ to our Seoul office.", "Welcome", ["Welcome", "Welcoming", "Welcomed"]]],
+  ["응대", "Please make yourself at home.", "편하게 계세요", "Please make yourself at home. Can I get you some coffee?", ["Please make yourself at ___.", "home", ["home", "house", "room"]]],
+  ["안내", "Let me show you around.", "제가 안내해 드릴게요", "Let me show you around before the meeting starts.", ["Let me show you ___ before the meeting starts.", "around", ["around", "between", "across"]]]
+ ],
+ "listen": {
+  "title": "로비에서 해외 손님 맞이하기",
+  "lines": [
+   ["A", "Good morning, Mr. Lopez. Welcome to our office!"],
+   ["B", "Thank you. It's nice to finally meet you in person."],
+   ["A", "Here is your visitor badge. Please wear it while you are in the building."],
+   ["B", "Sure. Is the meeting room far from here?"],
+   ["A", "It's on the fifth floor. I'll escort you there now."],
+   ["B", "Great. Will we have time to see the lab today?"],
+   ["A", "Yes. After the meeting, let me show you around."]
+  ],
+  "qs": [
+   ["회의실은 몇 층에 있나요?", "5층", ["5층", "3층", "1층"]],
+   ["연구소는 언제 둘러보기로 했나요?", "회의가 끝난 뒤", ["회의가 끝난 뒤", "회의 전", "점심 전"]]
+  ],
+  "dict": "Please wear it while you are in the building."
+ },
+ "read": {
+  "kind": "Email",
+  "title": "Your Visit to Our Office on Thursday",
+  "text": "Dear Ms. Clarke,\n\nWe are looking forward to welcoming you to our office this Thursday. Here are a few details to help you plan your visit.\n\nOur office is on the eighth floor of the Hanbit Tower, a five-minute walk from City Hall Station. When you arrive, please check in at reception on the ground floor and show your passport. You will receive a visitor badge there.\n\nI will meet you in the lobby at 10 a.m. and escort you to the meeting room. Light refreshments will be available during the meeting. In the afternoon, we would be happy to give you a tour of our product development center.\n\nIf you have any dietary needs for lunch, please let me know in advance.\n\nBest regards,\nMinsu Kim",
+  "gloss": {
+   "looking forward to": "~을 기대하다",
+   "check in": "방문 등록을 하다",
+   "ground floor": "1층",
+   "available": "준비된, 이용할 수 있는",
+   "in advance": "미리"
+  },
+  "qs": [
+   ["안내 데스크에서 보여 줘야 하는 것은?", "여권", ["여권", "명함", "초대 이메일"]],
+   ["오후 일정은 무엇인가요?", "제품 개발 센터 견학", ["제품 개발 센터 견학", "공장 방문", "시내 관광"]]
+  ]
+ },
+ "write": {
+  "task": "다음 주 회사를 방문하는 해외 거래처 담당자에게 도착 방법, 안내 데스크 등록, 당일 일정을 알려 주는 이메일을 써 보세요.",
+  "en": "Write an email to a visiting overseas partner explaining how to get to your office, how to check in at reception, and the plan for the day.",
+  "hints": ["Welcome to", "reception", "escort", "Let me show you around"],
+  "model": "Dear Mr. Tan,\n\nWe look forward to your visit next Tuesday. Our office is on the sixth floor, right next to Gangnam Station Exit 3. Please check in at reception and you will receive a visitor badge. I will meet you there at 2 p.m. and escort you to the meeting room.\n\nAfter the meeting, I'd be glad to show you around our showroom.\n\nBest regards,\nMinsu"
+ }
+}
