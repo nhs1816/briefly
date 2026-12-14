@@ -1,0 +1,186 @@
+{
+ "date": "2026-12-16",
+ "theme": "내년 목표 세우기",
+ "en": "Setting Goals",
+ "words": [
+  [
+   "ambitious",
+   "adj",
+   "야심 찬, 도전적인",
+   "Our sales target is ambitious, but I think we can reach it.",
+   "매출 목표가 도전적이지만 달성할 수 있을 것 같아요."
+  ],
+  [
+   "measurable",
+   "adj",
+   "측정할 수 있는",
+   "Please make each goal specific and measurable.",
+   "목표마다 구체적이고 측정할 수 있게 정해 주세요."
+  ],
+  [
+   "milestone",
+   "n",
+   "중간 목표, 주요 단계",
+   "Our first milestone is to finish product testing by March.",
+   "첫 번째 중간 목표는 3월까지 제품 테스트를 끝내는 거예요."
+  ],
+  [
+   "realistic",
+   "adj",
+   "현실적인",
+   "A thirty percent increase sounds realistic to me.",
+   "30% 증가는 현실적인 것 같아요."
+  ],
+  [
+   "track",
+   "v",
+   "(진행 상황을) 추적하다, 점검하다",
+   "We will track our progress at the end of every quarter.",
+   "매 분기 말에 진행 상황을 점검할 거예요."
+  ]
+ ],
+ "exprs": [
+  [
+   "회의",
+   "aim to ...",
+   "…하는 것을 목표로 하다",
+   "We aim to double online sales by the end of next year.",
+   [
+    "We ___ to double online sales by the end of next year.",
+    "aim",
+    [
+     "aim",
+     "target",
+     "goal"
+    ]
+   ]
+  ],
+  [
+   "보고",
+   "on track",
+   "계획대로 진행 중인",
+   "So far, the project is on track for a June launch.",
+   [
+    "So far, the project is ___ track for a June launch.",
+    "on",
+    [
+     "on",
+     "in",
+     "at"
+    ]
+   ]
+  ],
+  [
+   "회의",
+   "break it into smaller steps",
+   "작은 단계로 나누다",
+   "The goal looks big, so let's break it into smaller steps.",
+   [
+    "The goal looks big, so let's ___ it into smaller steps.",
+    "break",
+    [
+     "break",
+     "cut off",
+     "give"
+    ]
+   ]
+  ]
+ ],
+ "listen": {
+  "title": "팀장과 내년 목표 이야기하기",
+  "lines": [
+   [
+    "A",
+    "Minsu, have you thought about your goals for next year?"
+   ],
+   [
+    "B",
+    "Yes. I aim to grow our sales in Vietnam by twenty percent."
+   ],
+   [
+    "A",
+    "That sounds realistic. How will you get there?"
+   ],
+   [
+    "B",
+    "I'll break it into smaller steps. First, I want to sign two new distributors by June."
+   ],
+   [
+    "A",
+    "Good. That can be your first milestone."
+   ],
+   [
+    "B",
+    "And I'd like to review the numbers with you every quarter."
+   ],
+   [
+    "A",
+    "Great idea. That way we can make sure you're on track."
+   ]
+  ],
+  "qs": [
+   [
+    "Minsu의 내년 목표는?",
+    "베트남 매출 20% 늘리기",
+    [
+     "베트남 매출 20% 늘리기",
+     "신제품 두 개 출시",
+     "독일 시장 진출"
+    ]
+   ],
+   [
+    "첫 번째 중간 목표는?",
+    "6월까지 새 유통사 두 곳과 계약",
+    [
+     "6월까지 새 유통사 두 곳과 계약",
+     "3월까지 제품 테스트 완료",
+     "매달 판매 보고서 작성"
+    ]
+   ]
+  ],
+  "dict": "That way we can make sure you're on track."
+ },
+ "read": {
+  "kind": "Memo",
+  "title": "Setting Your Goals for Next Year",
+  "text": "To: All Sales Team Members\nFrom: Jiyoung Park, Sales Director\n\nAs this year comes to an end, it is time to set our objectives for next year. Please prepare three personal goals and send them to your manager by December 23.\n\nWhen you write your goals, keep these points in mind. First, each goal should be measurable. Instead of \"increase sales,\" write \"increase sales in Thailand by 15 percent.\" Second, goals should be ambitious but realistic. Third, include at least one milestone for each goal so that we can check progress during the year.\n\nWe will track everyone's progress in quarterly one-on-one meetings. If a goal is no longer on track, we will adjust it together rather than wait until the end of the year.\n\nThank you for your hard work this year.",
+  "gloss": {
+   "comes to an end": "끝나 가다",
+   "objectives": "목표",
+   "quarterly": "분기별의",
+   "one-on-one": "일대일의",
+   "adjust": "조정하다"
+  },
+  "qs": [
+   [
+    "목표는 언제까지 누구에게 보내야 하나요?",
+    "12월 23일까지 담당 매니저에게",
+    [
+     "12월 23일까지 담당 매니저에게",
+     "연말까지 영업 이사에게",
+     "1월 초까지 인사팀에게"
+    ]
+   ],
+   [
+    "목표가 계획대로 안 될 때는 어떻게 하나요?",
+    "연말을 기다리지 않고 함께 조정한다",
+    [
+     "연말을 기다리지 않고 함께 조정한다",
+     "목표를 그대로 유지한다",
+     "다음 해로 미룬다"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "팀장에게 내년 개인 목표 한 가지를 정리해 보내 보세요. 측정할 수 있는 목표와 첫 번째 중간 목표, 진행 점검 방법을 담아 주세요.",
+  "en": "Write an email to your manager sharing one personal goal for next year, with a measurable target, a first milestone, and how you will track progress.",
+  "hints": [
+   "aim to",
+   "milestone",
+   "break it into smaller steps",
+   "on track"
+  ],
+  "model": "Hi Jiyoung,\n\nHere is my main goal for next year. I aim to increase our Amazon sales in Japan by 25 percent. To make it realistic, I will break it into smaller steps. My first milestone is to update all of our product listings by the end of March. I will track our monthly sales and share a short report with you every quarter, so we can see if we are on track.\n\nPlease let me know if you have any feedback.\n\nBest regards,\nMinsu"
+ }
+}

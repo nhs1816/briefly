@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-16",
+ "track": "mkt",
+ "theme": "신제품 런칭 공지 게시물",
+ "en": "Launch Posts",
+ "words": [
+  [
+   "teaser",
+   "n",
+   "(사전 공개용) 티저",
+   "We'll post a teaser three days before the launch.",
+   "런칭 사흘 전에 티저를 올릴 거예요."
+  ],
+  [
+   "sneak peek",
+   "n",
+   "살짝 미리 보기",
+   "Here's a sneak peek of our new cream's texture.",
+   "새 크림의 제형을 살짝 미리 보여 드릴게요."
+  ],
+  [
+   "reveal",
+   "v",
+   "공개하다",
+   "We will reveal the product name on launch day.",
+   "출시일에 제품 이름을 공개할 거예요."
+  ]
+ ],
+ "exprs": [
+  [
+   "공지",
+   "Stay tuned for ...",
+   "…을 기대해 주세요",
+   "Stay tuned for our biggest launch of the year!",
+   [
+    "Stay ___ for our biggest launch of the year!",
+    "tuned",
+    [
+     "tuned",
+     "tuning",
+     "tunes"
+    ]
+   ]
+  ],
+  [
+   "기획",
+   "build up excitement",
+   "기대감을 높이다",
+   "We want to build up excitement before the release.",
+   [
+    "We want to build ___ excitement before the release.",
+    "up",
+    [
+     "up",
+     "on",
+     "over"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Guide",
+  "title": "Launch Post Plan for Our New Cica Cream",
+  "text": "Here is the posting plan for the cica cream launch on January 10.\n\nJanuary 6: Post a teaser image showing only the green cap. The caption should say \"Something calm is coming. Stay tuned.\"\n\nJanuary 8: Share a short video of the texture and add a countdown sticker to our Story.\n\nJanuary 10: Post the full product photo with the price and a link in bio. Pin this post to the top of our profile.\n\nPlease do not reveal the product name before January 10. We want to build up excitement step by step.",
+  "gloss": {
+   "texture": "제형, 질감",
+   "link in bio": "프로필 링크",
+   "pin": "(게시물을) 고정하다",
+   "step by step": "한 단계씩"
+  },
+  "qs": [
+   [
+    "1월 6일 티저에는 무엇을 보여 주나요?",
+    "초록색 뚜껑만",
+    [
+     "초록색 뚜껑만",
+     "제형 영상",
+     "제품 전체 사진과 가격"
+    ]
+   ],
+   [
+    "제품 이름은 언제 공개하나요?",
+    "1월 10일 런칭 당일",
+    [
+     "1월 10일 런칭 당일",
+     "1월 6일 티저 때",
+     "1월 8일 영상 때"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "신제품 선크림 출시 사흘 전에 올릴 인스타그램 티저 캡션을 써 보세요. 제품 이름은 숨기고 기대감을 주며 출시일을 알려 주세요.",
+  "en": "Write an Instagram teaser caption for a new sun cream three days before launch, without revealing the product name.",
+  "hints": [
+   "Stay tuned for",
+   "build up excitement",
+   "reveal"
+  ],
+  "model": "Something bright is coming this spring. Light, fresh, and made for your daily routine. Can you guess what it is? Stay tuned for the big reveal on March 3. We can't wait to show you!"
+ }
+}

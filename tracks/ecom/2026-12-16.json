@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-16",
+ "track": "ecom",
+ "theme": "아마존 쿠폰 설정",
+ "en": "Coupons",
+ "words": [
+  [
+   "budget cap",
+   "n",
+   "예산 상한",
+   "The coupon stops when it reaches the budget cap.",
+   "쿠폰은 예산 상한에 닿으면 멈춰요."
+  ],
+  [
+   "redemption",
+   "n",
+   "(쿠폰) 사용, 교환",
+   "Each redemption costs us a small fee.",
+   "쿠폰이 한 번 쓰일 때마다 소액 수수료가 들어요."
+  ],
+  [
+   "clip",
+   "v",
+   "(쿠폰을) 받다, 클립하다",
+   "Shoppers need to clip the coupon before checkout.",
+   "쇼핑객은 결제 전에 쿠폰을 받아야 해요."
+  ]
+ ],
+ "exprs": [
+  [
+   "보고",
+   "stack with ...",
+   "…와 중복 적용되다",
+   "Be careful, the coupon can stack with the Prime Day deal.",
+   [
+    "Be careful, the coupon can ___ with the Prime Day deal.",
+    "stack",
+    [
+     "stack",
+     "pile",
+     "heap"
+    ]
+   ]
+  ],
+  [
+   "설정",
+   "cap the budget at ...",
+   "예산 상한을 …로 정하다",
+   "Let's cap the budget at 2,000 dollars for this month.",
+   [
+    "Let's ___ the budget at 2,000 dollars for this month.",
+    "cap",
+    [
+     "cap",
+     "top",
+     "head"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "January Coupon Plan",
+  "text": "To: E-commerce Team\n\nWe will run a coupon for our hyaluronic toner from January 5 to January 25. The discount will be 20 percent, and we will cap the budget at 3,000 dollars. When the budget runs out, the coupon will stop automatically.\n\nPlease note that each redemption has a fee, so a high clip rate is not always good news. Also, check that the coupon does not stack with our existing Subscribe & Save discount. Otherwise, the final price could fall below our margin.\n\nI will share a redemption report every Monday.",
+  "gloss": {
+   "runs out": "다 떨어지다",
+   "automatically": "자동으로",
+   "clip rate": "쿠폰 받기 비율",
+   "margin": "이익률, 마진"
+  },
+  "qs": [
+   [
+    "쿠폰 예산이 다 떨어지면 어떻게 되나요?",
+    "쿠폰이 자동으로 멈춘다",
+    [
+     "쿠폰이 자동으로 멈춘다",
+     "할인율이 내려간다",
+     "광고비에서 차감된다"
+    ]
+   ],
+   [
+    "중복 적용을 확인해야 하는 할인은?",
+    "정기 구매 할인",
+    [
+     "정기 구매 할인",
+     "프라임데이 딜",
+     "브랜드 스토어 할인"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "팀장에게 다음 달 쿠폰 계획을 짧게 보고해 보세요. 할인율과 예산 상한, 다른 할인과의 중복 여부를 확인하겠다는 내용을 넣어 주세요.",
+  "en": "Write a short message to your manager about next month's coupon plan, including the discount, the budget cap, and a check on stacking with other deals.",
+  "hints": [
+   "cap the budget at",
+   "stack with",
+   "redemption"
+  ],
+  "model": "Hi Jiyoung,\n\nFor February, I plan to run a 15% coupon on our sun cream. I'll cap the budget at 2,500 dollars. Before launch, I'll check that it doesn't stack with the lightning deal on the same item. I'll share redemption numbers every week.\n\nThanks,\nMinsu"
+ }
+}

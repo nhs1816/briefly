@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-16",
+ "track": "export",
+ "theme": "박람회 후 바이어 후속 연락",
+ "en": "Trade Show Follow-up",
+ "words": [
+  [
+   "booth",
+   "n",
+   "(박람회) 부스",
+   "Thank you for visiting our booth in Dubai last week.",
+   "지난주 두바이에서 저희 부스를 방문해 주셔서 감사해요."
+  ],
+  [
+   "business card",
+   "n",
+   "명함",
+   "I found your business card and wanted to reach out.",
+   "명함을 보고 연락드리고 싶었어요."
+  ],
+  [
+   "price list",
+   "n",
+   "가격표",
+   "Please find our export price list attached.",
+   "수출 가격표를 첨부했으니 확인해 주세요."
+  ]
+ ],
+ "exprs": [
+  [
+   "이메일",
+   "It was a pleasure meeting you at ...",
+   "…에서 만나 뵙게 되어 반가웠어요",
+   "It was a pleasure meeting you at the beauty fair in Dubai.",
+   [
+    "It was a ___ meeting you at the beauty fair in Dubai.",
+    "pleasure",
+    [
+     "pleasure",
+     "pleased",
+     "pleasant"
+    ]
+   ]
+  ],
+  [
+   "제안",
+   "As promised, ...",
+   "약속드린 대로 …",
+   "As promised, I've attached our catalog and samples list.",
+   [
+    "As ___, I've attached our catalog and samples list.",
+    "promised",
+    [
+     "promised",
+     "promise",
+     "promising"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Following Up from Beautyworld Dubai",
+  "text": "Dear Mr. Haddad,\n\nIt was a pleasure meeting you at our booth at Beautyworld Dubai last week. Thank you for your interest in our sheet mask and sun care lines.\n\nAs promised, I have attached our catalog and export price list. The prices are FOB Busan, and our minimum order is 3,000 units per item.\n\nYou mentioned that your stores in the UAE are looking for products with halal certification. Five of our items are already certified, and I have marked them in the catalog.\n\nIf you are interested, we would be happy to send free samples next week. Could we schedule a short video call to discuss your needs?\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "interest": "관심",
+   "minimum order": "최소 주문량",
+   "halal certification": "할랄 인증",
+   "certified": "인증을 받은",
+   "schedule": "(일정을) 잡다"
+  },
+  "qs": [
+   [
+    "바이어의 매장이 찾는 제품 조건은?",
+    "할랄 인증 제품",
+    [
+     "할랄 인증 제품",
+     "대용량 제품",
+     "무향 제품"
+    ]
+   ],
+   [
+    "판매자가 다음으로 제안한 것은?",
+    "무료 샘플 발송과 화상 통화",
+    [
+     "무료 샘플 발송과 화상 통화",
+     "공장 방문",
+     "가격 할인"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "박람회에서 만난 태국 바이어에게 후속 메일을 써 보세요. 만나서 반가웠다는 인사와 함께, 약속한 가격표를 첨부했다고 알리고 샘플 발송을 제안해 주세요.",
+  "en": "Write a follow-up email to a Thai buyer you met at a trade show, attaching the promised price list and offering to send samples.",
+  "hints": [
+   "It was a pleasure meeting you at",
+   "As promised",
+   "price list"
+  ],
+  "model": "Dear Ms. Suda,\n\nIt was a pleasure meeting you at the Bangkok beauty fair. As promised, I've attached our price list for the cleansing line. If you'd like, we can send samples of your three favorite items next week. Please let me know your shipping address.\n\nBest regards,\nMinsu Lee"
+ }
+}
