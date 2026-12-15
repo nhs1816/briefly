@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-17",
+ "theme": "부재중 자동 응답 설정하기",
+ "en": "Out of Office",
+ "words": [
+  [
+   "absence",
+   "n",
+   "부재, 자리를 비움",
+   "During my absence, Jisoo will handle all customer orders.",
+   "제가 자리를 비운 동안 지수 씨가 고객 주문을 모두 처리할 거예요."
+  ],
+  [
+   "emergency",
+   "n",
+   "긴급 상황, 비상",
+   "Please call me only in an emergency while I'm on leave.",
+   "휴가 중에는 긴급 상황일 때만 전화해 주세요."
+  ],
+  [
+   "auto-reply",
+   "n",
+   "자동 응답",
+   "Don't forget to set up an auto-reply before you leave.",
+   "떠나기 전에 자동 응답 설정하는 거 잊지 마세요."
+  ],
+  [
+   "in charge of",
+   "phr",
+   "…을 맡은, 담당하는",
+   "Jisoo will be in charge of my accounts while I'm away.",
+   "제가 없는 동안 지수 씨가 제 거래처를 맡을 거예요."
+  ],
+  [
+   "return",
+   "n",
+   "복귀, 돌아옴",
+   "I will answer all of your emails upon my return.",
+   "복귀하면 보내 주신 메일에 모두 답할게요."
+  ]
+ ],
+ "exprs": [
+  [
+   "이메일",
+   "be out of the office",
+   "사무실에 없다, 부재중이다",
+   "I will be out of the office from December 24 to January 2.",
+   [
+    "I will be ___ of the office from December 24 to January 2.",
+    "out",
+    [
+     "out",
+     "off",
+     "away"
+    ]
+   ]
+  ],
+  [
+   "이메일",
+   "For urgent matters, please contact ...",
+   "급한 일은 …에게 연락해 주세요",
+   "For urgent matters, please contact my colleague Jisoo Kim.",
+   [
+    "For ___ matters, please contact my colleague Jisoo Kim.",
+    "urgent",
+    [
+     "urgent",
+     "urgency",
+     "urgently"
+    ]
+   ]
+  ],
+  [
+   "이메일",
+   "get back to you",
+   "다시 연락드리다, 답변드리다",
+   "I'll get back to you as soon as I return.",
+   [
+    "I'll ___ back to you as soon as I return.",
+    "get",
+    [
+     "get",
+     "give",
+     "take"
+    ]
+   ]
+  ]
+ ],
+ "listen": {
+  "title": "휴가 전 동료에게 업무 부탁하기",
+  "lines": [
+   [
+    "A",
+    "Minsu, you're off from next Thursday, right?"
+   ],
+   [
+    "B",
+    "Yes. I'll be out of the office until January 2."
+   ],
+   [
+    "A",
+    "Have you set up your auto-reply yet?"
+   ],
+   [
+    "B",
+    "Not yet. I'll do it this afternoon. Could you cover my clients while I'm away?"
+   ],
+   [
+    "A",
+    "Sure. Who should I call if something urgent comes up?"
+   ],
+   [
+    "B",
+    "You can text me. I'll be reachable, but only for emergencies."
+   ],
+   [
+    "A",
+    "Got it. Enjoy your holiday."
+   ]
+  ],
+  "qs": [
+   [
+    "Minsu는 언제까지 자리를 비우나요?",
+    "1월 2일까지",
+    [
+     "1월 2일까지",
+     "12월 26일까지",
+     "1월 9일까지"
+    ]
+   ],
+   [
+    "급한 일이 생기면 어떻게 하기로 했나요?",
+    "Minsu에게 문자를 보낸다",
+    [
+     "Minsu에게 문자를 보낸다",
+     "팀장에게 메일을 보낸다",
+     "Minsu가 돌아올 때까지 기다린다"
+    ]
+   ]
+  ],
+  "dict": "I'll be reachable, but only for emergencies."
+ },
+ "read": {
+  "kind": "Memo",
+  "title": "Out-of-Office Messages for the Holidays",
+  "text": "To: All Staff\nFrom: Hyejin Cho, Office Manager\n\nMany of you will take time off during the holiday season. Before you leave, please set up an auto-reply on your email so that customers and partners know about your absence.\n\nYour message should include three things: the dates you will be away, the name of a colleague who will cover your work, and that person's contact details. Please keep the message short and professional. There is no need to explain why you are away.\n\nAlso, remember to tell your backup person about any open orders or pending requests. If you plan to check email while you are away, do not say so in the message. Customers may then expect a fast reply.\n\nThank you, and happy holidays.",
+  "gloss": {
+   "time off": "휴가, 쉬는 시간",
+   "partners": "거래처, 협력사",
+   "contact details": "연락처",
+   "backup person": "업무를 대신 맡을 사람",
+   "pending": "처리 대기 중인"
+  },
+  "qs": [
+   [
+    "자동 응답 메시지에 쓰지 말라고 한 것은?",
+    "휴가 중에도 메일을 확인한다는 말",
+    [
+     "휴가 중에도 메일을 확인한다는 말",
+     "자리를 비우는 날짜",
+     "업무를 대신 맡을 동료 이름"
+    ]
+   ],
+   [
+    "떠나기 전 대신 맡을 동료에게 알려야 할 것은?",
+    "진행 중인 주문과 처리 대기 요청",
+    [
+     "진행 중인 주문과 처리 대기 요청",
+     "휴가 여행 일정",
+     "자동 응답 설정 방법"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "연말 휴가 동안 쓸 이메일 자동 응답 메시지를 써 보세요. 자리를 비우는 기간, 급한 일이 있을 때 연락할 동료, 복귀 후 답장하겠다는 약속을 담아 주세요.",
+  "en": "Write an out-of-office auto-reply for your year-end vacation, with your dates away, a colleague to contact for urgent matters, and a promise to reply when you return.",
+  "hints": [
+   "be out of the office",
+   "For urgent matters, please contact",
+   "get back to you"
+  ],
+  "model": "Thank you for your email.\n\nI am out of the office from December 24 to January 2 and will have limited access to email during this time. For urgent matters, please contact my colleague Jisoo Kim at extension 204. She will be happy to help you.\n\nI will get back to you as soon as I return.\n\nBest regards,\nMinsu"
+ }
+}

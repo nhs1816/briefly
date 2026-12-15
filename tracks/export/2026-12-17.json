@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-17",
+ "track": "export",
+ "theme": "견적 유효기간 안내",
+ "en": "Quotation Validity",
+ "words": [
+  ["quotation", "n", "견적서", "We have revised the quotation based on your new order volume.", "새 주문 수량에 맞춰 견적서를 수정했어요."],
+  ["validity", "n", "유효 기간", "The validity of this offer is 30 days from today.", "이 제안의 유효 기간은 오늘부터 30일이에요."],
+  ["expire", "v", "만료되다", "Our current quotation will expire on December 31.", "현재 견적서는 12월 31일에 만료돼요."]
+ ],
+ "exprs": [
+  ["이메일", "This quotation is valid until ...", "이 견적은 …까지 유효해요", "This quotation is valid until January 31.", ["This quotation is ___ until January 31.", "valid", ["valid", "validity", "validate"]]],
+  ["협상", "subject to change", "변경될 수 있는", "Prices are subject to change after the expiry date.", ["Prices are ___ to change after the expiry date.", "subject", ["subject", "submit", "suspect"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Updated Quotation for Toner and Serum Lines",
+  "text": "Dear Ms. Nguyen,\n\nThank you for your inquiry about our toner and serum lines. Please find our updated quotation attached.\n\nPlease note that this quotation is valid until January 31. Because raw material costs are expected to rise next year, prices are subject to change after that date. If you confirm your order before the quotation expires, we can keep the current prices for all items, even for shipments in March.\n\nIf you need more time to decide, please let me know. We may be able to extend the validity by two weeks.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "inquiry": "문의",
+   "raw material costs": "원자재 비용",
+   "confirm": "확정하다",
+   "extend": "연장하다"
+  },
+  "qs": [
+   ["이 견적서는 언제까지 유효한가요?", "1월 31일까지", ["1월 31일까지", "12월 31일까지", "3월 말까지"]],
+   ["바이어가 결정할 시간이 더 필요하면 어떻게 해 줄 수 있나요?", "유효 기간을 2주 연장", ["유효 기간을 2주 연장", "가격을 10% 할인", "무료 샘플 추가 발송"]]
+  ]
+ },
+ "write": {
+  "task": "인도네시아 바이어에게 클렌징 라인 견적서를 보내는 메일을 써 보세요. 견적 유효 기간과, 그 이후에는 가격이 바뀔 수 있다는 점을 알려 주세요.",
+  "en": "Write an email to an Indonesian buyer sending a quotation for your cleansing line, stating how long it is valid and that prices may change after that.",
+  "hints": ["quotation", "This quotation is valid until", "subject to change"],
+  "model": "Dear Mr. Pratama,\n\nThank you for your interest in our cleansing line. I've attached our quotation for the five items you requested. This quotation is valid until February 15. After that date, prices are subject to change because of rising packaging costs. If you have any questions, please feel free to ask.\n\nBest regards,\nMinsu Lee"
+ }
+}

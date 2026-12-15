@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-17",
+ "track": "mkt",
+ "theme": "고객 영상(UGC) 재게시 허락 받기",
+ "en": "UGC Permission",
+ "words": [
+  ["repost", "v", "다시 게시하다, 리포스트하다", "We'd love to repost your video on our brand account.", "고객님 영상을 저희 브랜드 계정에 다시 올리고 싶어요."],
+  ["permission", "n", "허락, 승인", "Always get permission before you share a customer's photo.", "고객 사진을 공유하기 전에는 항상 허락을 받으세요."],
+  ["credit", "v", "(출처·제작자를) 밝히다", "We will credit the creator in the caption.", "캡션에 제작자를 밝혀 둘 거예요."]
+ ],
+ "exprs": [
+  ["DM", "Would you mind if we ...?", "…해도 괜찮을까요?", "Would you mind if we reposted your video on our page?", ["Would you ___ if we reposted your video on our page?", "mind", ["mind", "matter", "want"]]],
+  ["SNS", "with full credit to ...", "…의 출처를 분명히 밝혀서", "We will repost it with full credit to you.", ["We will repost it ___ full credit to you.", "with", ["with", "by", "on"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Can We Share Your Video?",
+  "text": "Hi Yuna,\n\nWe loved your morning skincare video featuring our Green Tea Toner! It has already been shared over 500 times.\n\nWould you mind if we reposted it on our brand Instagram account and used a short clip on our website? We will tag your account and repost it with full credit to you. We will not edit your voice or add any text without asking first.\n\nIf you agree, simply reply \"Yes\" to this message. As a thank-you, we'd like to send you our new holiday gift set.\n\nWarm regards,\nMinsu, Brand Team",
+  "gloss": {
+   "featuring": "…가 나오는",
+   "clip": "짧은 영상",
+   "tag": "(계정을) 태그하다",
+   "As a thank-you": "감사의 뜻으로"
+  },
+  "qs": [
+   ["브랜드는 영상을 어디에 쓰고 싶어 하나요?", "브랜드 인스타그램과 웹사이트", ["브랜드 인스타그램과 웹사이트", "유튜브 광고와 매장 화면", "이메일 뉴스레터"]],
+   ["Yuna가 동의하려면 어떻게 하면 되나요?", "메시지에 \"Yes\"라고 답장한다", ["메시지에 \"Yes\"라고 답장한다", "계약서에 서명한다", "브랜드에 전화한다"]]
+  ]
+ },
+ "write": {
+  "task": "자사 선크림 후기 사진을 올린 고객에게 DM을 보내 보세요. 사진을 브랜드 계정에 다시 올려도 되는지 묻고, 출처를 꼭 밝히겠다고 알려 주세요.",
+  "en": "Write a DM to a customer who posted a review photo of your sunscreen, asking to repost it on your brand account and promising to give them credit.",
+  "hints": ["Would you mind if we", "repost", "with full credit to"],
+  "model": "Hi Dana! Thank you so much for sharing your photo with our Daily Sun Cream. It looks amazing! Would you mind if we reposted it on our brand account? We will tag you and share it with full credit to you. Just reply here if that's okay. Thanks again!\n\nMinsu from the Brand Team"
+ }
+}
