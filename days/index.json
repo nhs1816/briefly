@@ -37,5 +37,6 @@
  {"date": "2026-12-14", "theme": "회사 방문 손님 맞이", "en": "Hosting Visitors", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-15", "theme": "동료 승진 축하하기", "en": "Congratulations", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-16", "theme": "내년 목표 세우기", "en": "Setting Goals", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
- {"date": "2026-12-17", "theme": "부재중 자동 응답 설정하기", "en": "Out of Office", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
+ {"date": "2026-12-17", "theme": "부재중 자동 응답 설정하기", "en": "Out of Office", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
+ {"date": "2026-12-18", "theme": "되묻고 확인하기", "en": "Clarifying", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
 ]

@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-18",
+ "track": "export",
+ "theme": "파손 클레임 처리",
+ "en": "Damage Claims",
+ "words": [
+  ["claim", "n", "클레임, 배상 요구", "We have received your claim for the broken bottles.", "깨진 병에 대한 클레임을 접수했어요."],
+  ["credit note", "n", "크레딧 노트(다음 주문에서 차감해 주는 증빙)", "We will issue a credit note for the damaged items.", "파손된 제품에 대해 크레딧 노트를 발행해 드릴게요."],
+  ["compensate", "v", "보상하다", "We will compensate you for the lost goods.", "분실된 물품은 보상해 드릴게요."]
+ ],
+ "exprs": [
+  ["클레임", "We sincerely apologize for ...", "…에 대해 진심으로 사과드립니다", "We sincerely apologize for the damaged cartons in your last shipment.", ["We sincerely ___ for the inconvenience.", "apologize", ["apologize", "regret", "sorry"]]],
+  ["이메일", "We will look into the matter.", "이 문제를 확인해 보겠습니다", "We will look into the matter with our logistics partner right away.", ["We will ___ into the matter right away.", "look", ["look", "search", "watch"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Re: Damaged Cartons – Order #4471",
+  "text": "Dear Mr. Haddad,\n\nThank you for your email and the photos of the damaged cartons. We sincerely apologize for the inconvenience. According to our records, the goods left our warehouse in good condition, so the damage most likely occurred during transit.\n\nWe have already filed a claim with the shipping company. In the meantime, we will issue a credit note for the 120 broken units, which you can deduct from your next order. If you prefer, we can also send replacements with the next shipment.\n\nPlease let us know which option works better for you.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "in good condition": "상태가 좋은",
+   "during transit": "운송 중에",
+   "filed a claim": "클레임을 제기했다",
+   "deduct": "빼다, 공제하다",
+   "replacements": "교체품, 대체품"
+  },
+  "qs": [
+   ["파손은 언제 생긴 것으로 보나요?", "운송 중에", ["운송 중에", "창고 보관 중에", "바이어 매장에 진열하다가"]],
+   ["깨진 120개에 대해 먼저 제안한 보상은?", "다음 주문에서 뺄 수 있는 크레딧 노트", ["다음 주문에서 뺄 수 있는 크레딧 노트", "현금 환불", "다음 주문 10% 할인"]]
+  ]
+ },
+ "write": {
+  "task": "해외 바이어가 토너 일부가 깨진 채 도착했다고 알려 왔어요. 사과하고, 사진을 요청하고, 보상 방법을 안내하는 답장을 써 보세요.",
+  "en": "Reply to a buyer whose goods arrived damaged: apologize, ask for photos, and explain how you will compensate.",
+  "hints": ["We sincerely apologize for", "We will look into the matter", "credit note"],
+  "model": "Dear Ms. Garcia,\n\nWe sincerely apologize for the damaged toner bottles in your last shipment. We will look into the matter with our logistics partner right away. Could you send us photos of the damaged cartons and the delivery note? Once we confirm the damage, we will issue a credit note or send replacements, whichever you prefer.\n\nBest regards,\nMinsu Lee"
+ }
+}

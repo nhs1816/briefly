@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-18",
+ "track": "mkt",
+ "theme": "대행사에 브랜드 가이드 전달",
+ "en": "Brand Guidelines",
+ "words": [
+  ["brand guidelines", "n", "브랜드 가이드라인", "Please follow the brand guidelines in every post.", "모든 게시물에서 브랜드 가이드라인을 지켜 주세요."],
+  ["tone of voice", "n", "말투, 브랜드 어조", "Our tone of voice is friendly but never too casual.", "우리 브랜드 말투는 친근하지만 너무 가볍지는 않아요."],
+  ["color palette", "n", "색상 팔레트, 사용 색 조합", "The new color palette uses soft pink and beige.", "새 색상 팔레트는 연분홍과 베이지를 써요."]
+ ],
+ "exprs": [
+  ["대행사", "Please refer to ...", "…를 참고해 주세요", "Please refer to the attached brand guidelines.", ["Please ___ to the attached guidelines.", "refer", ["refer", "follow", "read"]]],
+  ["피드백", "It doesn't feel on-brand.", "브랜드 느낌과 맞지 않아요", "The visuals are nice, but the caption doesn't feel on-brand.", ["This caption doesn't feel ___-brand.", "on", ["on", "in", "at"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Brand Guidelines for the Spring Campaign",
+  "text": "Hi Rachel,\n\nWelcome aboard! Before you start creating content for our spring skincare campaign, please refer to the attached brand guidelines.\n\nA few key points: our tone of voice is warm and honest, so please avoid slang and exaggerated claims like \"instant results.\" Use only our color palette of soft green, white, and light gray. The logo should always appear in the bottom right corner with enough empty space around it.\n\nWe will review the first three posts together to make sure everything feels on-brand.\n\nBest,\nMinsu",
+  "gloss": {
+   "Welcome aboard": "함께하게 된 걸 환영해요",
+   "slang": "속어, 유행어",
+   "exaggerated claims": "과장된 주장",
+   "bottom right corner": "오른쪽 아래 구석"
+  },
+  "qs": [
+   ["피해 달라고 한 표현은?", "속어와 과장된 효능 표현", ["속어와 과장된 효능 표현", "영어 해시태그", "긴 문장"]],
+   ["로고는 어디에 넣어야 하나요?", "오른쪽 아래", ["오른쪽 아래", "왼쪽 위", "가운데"]]
+  ]
+ },
+ "write": {
+  "task": "대행사가 보낸 게시물 문구가 너무 가볍고 과장되어 있어요. 브랜드 가이드라인을 참고해서 고쳐 달라고 요청하는 메일을 써 보세요.",
+  "en": "Ask the agency to revise a caption that is too casual and exaggerated, and point them to the brand guidelines.",
+  "hints": ["Please refer to", "tone of voice", "on-brand"],
+  "model": "Hi Rachel,\n\nThanks for the drafts. The visuals look great, but the caption for post two doesn't feel on-brand. Phrases like \"OMG, glass skin overnight!\" are too casual and exaggerated for our tone of voice. Please refer to page 4 of the brand guidelines and revise the caption. Could you send the new version by Friday?\n\nBest,\nMinsu"
+ }
+}
