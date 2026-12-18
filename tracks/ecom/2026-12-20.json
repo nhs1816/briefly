@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-20",
+ "track": "ecom",
+ "theme": "재고 보충 계획 세우기",
+ "en": "Restock Planning",
+ "words": [
+  ["replenish", "v", "(재고를) 다시 채우다, 보충하다", "We need to replenish the toner before the January sale.", "1월 세일 전에 토너 재고를 다시 채워야 해요."],
+  ["sell-through rate", "n", "판매 소진율", "The sell-through rate of the new cushion is over 80%.", "새 쿠션의 판매 소진율은 80%가 넘어요."],
+  ["days of supply", "n", "재고 소진 예상 일수, 재고 일수", "We only have 18 days of supply left for the cleansing oil.", "클렌징 오일은 재고가 18일 치밖에 안 남았어요."]
+ ],
+ "exprs": [
+  ["재고", "run low on ...", "…이 떨어져 가다", "We are running low on the 50 ml vitamin serum.", ["We are running ___ on the lip mask.", "low", ["low", "little", "few"]]],
+  ["보고", "Based on ...", "…을 바탕으로 보면", "Based on last month's sales, we need 3,000 more units.", ["___ on current sales, we will sell out in three weeks.", "Based", ["Based", "Basing", "Base"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Restock Plan for January",
+  "text": "Team,\n\nWe are running low on two of our best-sellers. Based on December sales, the vitamin serum has only 18 days of supply left in FBA, and the sell-through rate of the lip mask is 92%.\n\nTo avoid stockouts during the New Year sale, we will replenish both items next week. The factory will ship 4,000 serums and 2,500 lip masks to the warehouse on Monday. Please create the inbound shipment plans by Friday so the boxes can be labeled in time.\n\nI will review the numbers again on January 10.\n\nSora",
+  "gloss": {
+   "best-sellers": "가장 잘 팔리는 상품",
+   "stockouts": "품절",
+   "inbound shipment plans": "입고 배송 계획",
+   "labeled": "라벨이 붙은"
+  },
+  "qs": [
+   ["비타민 세럼의 FBA 재고는 며칠 치 남았나요?", "18일", ["18일", "10일", "92일"]],
+   ["입고 배송 계획은 언제까지 만들어야 하나요?", "금요일까지", ["금요일까지", "월요일까지", "1월 10일까지"]]
+  ]
+ },
+ "write": {
+  "task": "아마존에서 잘 팔리는 수분 크림 재고가 2주 치밖에 안 남았어요. 팀장님께 지난달 판매량을 바탕으로 3,000개를 보충하자고 제안하는 짧은 메시지를 써 보세요.",
+  "en": "Write a short message to your manager suggesting restocking 3,000 units of a fast-selling cream based on last month's sales.",
+  "hints": ["run low on", "Based on", "replenish", "days of supply"],
+  "model": "Hi Jiyeon,\n\nWe are running low on the moisture cream. We only have about 14 days of supply left in FBA. Based on last month's sales, I suggest we replenish 3,000 units next week so we don't miss the New Year sale. Could you approve the order by Wednesday?\n\nThanks,\nMinsu"
+ }
+}

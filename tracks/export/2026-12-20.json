@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-20",
+ "track": "export",
+ "theme": "단가 인하 요청 대응",
+ "en": "Price Reduction Requests",
+ "words": [
+  ["counteroffer", "n", "역제안, 수정 제안", "We received a counteroffer from the buyer this morning.", "오늘 아침 바이어에게서 역제안을 받았어요."],
+  ["margin", "n", "이익률, 마진", "A 12% discount would leave us almost no margin.", "12% 할인을 하면 남는 마진이 거의 없어요."],
+  ["volume discount", "n", "대량 구매 할인", "We offer a volume discount for orders over 20,000 units.", "2만 개 이상 주문하시면 대량 구매 할인을 드려요."]
+ ],
+ "exprs": [
+  ["협상", "meet you halfway", "중간에서 타협하다, 한발씩 양보하다", "We can't accept a 10% cut, but we can meet you halfway at 5%.", ["We can't go that low, but we can meet you ___ at 4%.", "halfway", ["halfway", "middle", "between"]]],
+  ["이메일", "We regret that we are unable to ...", "유감스럽게도 …해 드릴 수 없습니다", "We regret that we are unable to lower the unit price any further.", ["We ___ that we are unable to offer a lower price.", "regret", ["regret", "sorrow", "pity"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Re: Request for a Lower Unit Price",
+  "text": "Dear Mr. Castillo,\n\nThank you for your email about the unit price of our Hydra Ampoule. We understand that the market in your country has become very competitive.\n\nWe regret that we are unable to accept a 12% reduction, as raw material costs have risen this year and it would leave us almost no margin. However, we would like to meet you halfway. As a counteroffer, we can give you a 5% volume discount on orders of 20,000 units or more.\n\nThis offer is valid for orders placed by the end of January. Please let us know if this works for you.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "unit price": "개당 가격, 단가",
+   "competitive": "경쟁이 치열한",
+   "raw material costs": "원자재 비용",
+   "valid": "유효한"
+  },
+  "qs": [
+   ["바이어가 처음 요청한 할인율은?", "12%", ["12%", "5%", "20%"]],
+   ["5% 할인을 받으려면 어떤 조건이 필요한가요?", "2만 개 이상 주문", ["2만 개 이상 주문", "선금 100% 결제", "1년 계약 체결"]]
+  ]
+ },
+ "write": {
+  "task": "베트남 바이어가 선크림 단가를 10% 깎아 달라고 했어요. 그대로는 어렵다고 정중히 말하고, 1만 개 이상 주문하면 4% 할인해 주겠다고 역제안하는 이메일을 써 보세요.",
+  "en": "Email a buyer that you cannot give a 10% price cut, and offer a 4% discount for orders of 10,000 units or more instead.",
+  "hints": ["We regret that we are unable to", "meet you halfway", "counteroffer", "volume discount"],
+  "model": "Dear Ms. Tran,\n\nThank you for your request regarding the price of our sun cream. We regret that we are unable to offer a 10% reduction, as it would leave us very little margin.\n\nHowever, we would like to meet you halfway. As a counteroffer, we can give you a 4% volume discount on orders of 10,000 units or more.\n\nI hope this works for you.\n\nBest regards,\nMinsu Lee"
+ }
+}

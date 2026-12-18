@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-20",
+ "theme": "출장 경비 정산하기",
+ "en": "Expense Reports",
+ "words": [
+  ["reimburse", "v", "(비용을) 돌려주다, 환급하다", "The company will reimburse your hotel costs.", "호텔 비용은 회사에서 돌려줄 거예요."],
+  ["receipt", "n", "영수증", "Please keep the receipt for every taxi ride.", "택시를 탈 때마다 영수증을 꼭 챙겨 주세요."],
+  ["itemize", "v", "(비용을) 항목별로 나누어 적다", "Please itemize your meals and transportation costs.", "식비와 교통비를 항목별로 나누어 적어 주세요."],
+  ["per diem", "n", "(출장 시) 일일 수당, 하루 경비 한도", "The per diem for meals is sixty dollars a day.", "식비 일일 한도는 하루 60달러예요."],
+  ["out-of-pocket", "adj", "(자기 돈으로) 먼저 낸, 자비로 쓴", "I had some out-of-pocket costs during the trip.", "출장 중에 제 돈으로 먼저 낸 비용이 좀 있어요."]
+ ],
+ "exprs": [
+  ["정산", "I'd like to get reimbursed for ...", "…에 대해 환급받고 싶어요", "I'd like to get reimbursed for the train tickets to Busan.", ["I'd like to get ___ for the taxi fare.", "reimbursed", ["reimbursed", "reimbursing", "reimburse"]]],
+  ["이메일", "I've attached ...", "…을 첨부했어요", "I've attached the receipts for last week's business trip.", ["I've ___ the receipts for your review.", "attached", ["attached", "attaching", "attach"]]],
+  ["보고", "on behalf of ...", "…을 대신하여, …을 대표해서", "I paid for the client dinner on behalf of the team.", ["I paid for lunch on ___ of the sales team.", "behalf", ["behalf", "instead", "place"]]]
+ ],
+ "listen": {
+  "title": "출장 경비 정산 문의",
+  "lines": [
+   ["A", "Hi Jisoo, I'm submitting my expense report for the Singapore trip. Do I need receipts for everything?"],
+   ["B", "Yes, please attach a receipt for each item you want to claim."],
+   ["A", "I lost the receipt for one taxi ride. Is that a problem?"],
+   ["B", "Not really. Just fill out the missing receipt form, and your manager has to sign it."],
+   ["A", "Got it. I also paid for the client dinner on behalf of the team."],
+   ["B", "Then itemize it separately and write down the names of the guests."],
+   ["A", "Thanks. When will I get reimbursed?"],
+   ["B", "Usually within two weeks after your manager approves it."]
+  ],
+  "qs": [
+   ["A가 영수증을 잃어버린 것은?", "택시 요금", ["택시 요금", "호텔 숙박비", "항공권"]],
+   ["환급은 보통 언제 되나요?", "승인 후 2주 안에", ["승인 후 2주 안에", "다음 날 바로", "연말에 한 번에"]]
+  ],
+  "dict": "I lost the receipt for one taxi ride."
+ },
+ "read": {
+  "kind": "Notice",
+  "title": "New Expense Reimbursement Policy",
+  "text": "To all staff,\n\nStarting next month, all expense reports must be submitted through our new online system. Paper forms will no longer be accepted.\n\nPlease submit your report within 30 days of the expense. Each cost must be itemized and supported by a receipt. If you lose a receipt, complete the missing receipt form and ask your manager to sign it. Out-of-pocket expenses over $500 require pre-approval from your department head.\n\nFor business trips, the per diem for meals is $60 in Asia and $75 in Europe and the US. Alcohol and personal entertainment cannot be reimbursed.\n\nApproved expenses will be paid with your next monthly salary. If you have any questions, please contact the Finance team.\n\nFinance Team",
+  "gloss": {
+   "no longer": "더 이상 …않는",
+   "supported by": "…로 증빙되는",
+   "pre-approval": "사전 승인",
+   "department head": "부서장",
+   "personal entertainment": "개인적인 유흥비"
+  },
+  "qs": [
+   ["경비 보고서는 언제까지 내야 하나요?", "비용이 생긴 뒤 30일 안에", ["비용이 생긴 뒤 30일 안에", "출장 다음 날까지", "분기 말까지"]],
+   ["승인된 경비는 언제 지급되나요?", "다음 월급과 함께", ["다음 월급과 함께", "신청한 다음 날", "연말에 한 번에"]]
+  ]
+ },
+ "write": {
+  "task": "지난주 부산 거래처 출장 경비를 정산하려고 해요. 재무팀에 영수증을 첨부해 보고서를 냈다고 알리고, 잃어버린 영수증 한 건은 어떻게 처리하면 되는지 묻는 이메일을 써 보세요.",
+  "en": "Write an email to the Finance team saying you submitted your expense report with receipts and asking how to handle one lost receipt.",
+  "hints": ["I'd like to get reimbursed for", "I've attached", "itemize", "receipt"],
+  "model": "Hi Jisoo,\n\nI've just submitted my expense report for last week's business trip to Busan. I've attached the receipts for the train tickets, the hotel, and two client meals, and I've itemized each cost.\n\nI'd like to get reimbursed for one taxi ride as well, but I lost the receipt. Could you let me know what I need to do in this case?\n\nThank you for your help.\n\nBest,\nMinsu"
+ }
+}

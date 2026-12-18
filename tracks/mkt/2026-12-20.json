@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-20",
+ "track": "mkt",
+ "theme": "팝업 행사 초대하기",
+ "en": "Pop-Up Invitations",
+ "words": [
+  ["pop-up", "n", "팝업 매장, 기간 한정 행사", "Our first pop-up in Seoul opens next Friday.", "서울 첫 팝업 매장이 다음 주 금요일에 열려요."],
+  ["RSVP", "v", "참석 여부를 알려 주다", "Please RSVP by January 5 so we can prepare your gift.", "선물을 준비할 수 있게 1월 5일까지 참석 여부를 알려 주세요."],
+  ["attendee", "n", "참석자", "Each attendee will receive a full-size cream.", "참석자 한 분마다 정품 크림을 드려요."]
+ ],
+ "exprs": [
+  ["초대", "We'd be delighted if you could ...", "…해 주시면 정말 기쁘겠어요", "We'd be delighted if you could join us for the preview night.", ["We'd be ___ if you could visit our booth.", "delighted", ["delighted", "delighting", "delight"]]],
+  ["안내", "Feel free to bring a guest.", "편하게 한 분과 함께 오셔도 돼요", "Feel free to bring a guest to the event.", ["Feel ___ to bring a friend with you.", "free", ["free", "easy", "open"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Invitation: Soonhae Lab Pop-Up Preview Night",
+  "text": "Hi Hana,\n\nWe are opening our first pop-up in Seongsu on January 9, and we'd be delighted if you could join us for the preview night the evening before.\n\nYou will be one of the first people to try our new barrier cream, and each attendee will take home a full-size gift set. There will also be a photo zone and a short talk by our lead researcher. Feel free to bring a guest.\n\nPlease RSVP by January 5 so we can add your name to the guest list.\n\nWarm regards,\nMinsu\nSoonhae Lab Marketing Team",
+  "gloss": {
+   "preview night": "사전 공개 행사",
+   "full-size": "정품 크기의",
+   "photo zone": "포토존",
+   "guest list": "초대 명단"
+  },
+  "qs": [
+   ["사전 공개 행사는 언제 열리나요?", "1월 8일 저녁", ["1월 8일 저녁", "1월 9일 오전", "1월 5일 저녁"]],
+   ["참석자에게 주는 것은?", "정품 크기 선물 세트", ["정품 크기 선물 세트", "할인 쿠폰", "샘플 파우치"]]
+  ]
+ },
+ "write": {
+  "task": "새 립 라인 팝업 행사에 평소 협업하던 인플루언서를 초대하려고 해요. 날짜와 장소를 알리고, 동반 1인 가능하다는 것과 회신 기한을 담은 짧은 초대 메시지를 써 보세요.",
+  "en": "Write a short message inviting an influencer to a pop-up event, with the date, place, plus-one option, and RSVP deadline.",
+  "hints": ["We'd be delighted if you could", "Feel free to bring a guest", "RSVP"],
+  "model": "Hi Yuna,\n\nWe are hosting a pop-up for our new lip line in Hannam on February 3, and we'd be delighted if you could come to the opening party at 6 p.m. Feel free to bring a guest. Please RSVP by January 25 so we can save your spot.\n\nHope to see you there!\nMinsu"
+ }
+}
