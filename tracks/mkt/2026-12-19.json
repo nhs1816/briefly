@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-19",
+ "track": "mkt",
+ "theme": "캠페인 브리프 작성",
+ "en": "Campaign Briefs",
+ "words": [
+  ["brief", "n", "브리프, 작업 요청서", "I'll send the creative brief to the agency today.", "오늘 대행사에 크리에이티브 브리프를 보낼게요."],
+  ["objective", "n", "목표", "The main objective of this campaign is brand awareness.", "이번 캠페인의 주요 목표는 브랜드 인지도예요."],
+  ["deliverable", "n", "결과물, 납품물", "The deliverables include three Reels and five Stories.", "결과물에는 릴스 3개와 스토리 5개가 포함돼요."]
+ ],
+ "exprs": [
+  ["브리프", "The goal of this campaign is to ...", "이번 캠페인의 목표는 …하는 것이에요", "The goal of this campaign is to introduce our new sunscreen to Gen Z.", ["The goal of this campaign is ___ reach new customers.", "to", ["to", "for", "that"]]],
+  ["요청", "Please make sure to ...", "꼭 …해 주세요", "Please make sure to include the product name in the caption.", ["Please make ___ to tag our account in every post.", "sure", ["sure", "clear", "right"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Campaign Brief: Glow Cushion Launch",
+  "text": "To: Creative Agency Team\nFrom: Brand Marketing\n\nThe goal of this campaign is to introduce our new Glow Cushion to women aged 20 to 34 in the US. The main objective is awareness, so reach and video views matter more than sales this time.\n\nKey message: a light, dewy finish that lasts all day. Please make sure to show the product on different skin tones.\n\nDeliverables: two short videos (15 seconds each) and six Instagram Stories. The first drafts are due on January 8, and the campaign will go live on January 20. Please follow our brand guidelines and avoid medical claims.",
+  "gloss": {
+   "awareness": "인지도",
+   "dewy finish": "촉촉하고 윤기 나는 마무리감",
+   "skin tones": "피부 톤",
+   "are due": "마감이다, 내야 한다",
+   "medical claims": "의학적 효능 주장"
+  },
+  "qs": [
+   ["이번 캠페인의 주된 목표는?", "인지도 높이기", ["인지도 높이기", "매출 늘리기", "팔로워 이벤트"]],
+   ["첫 초안 마감일은?", "1월 8일", ["1월 8일", "1월 20일", "1월 15일"]]
+  ]
+ },
+ "write": {
+  "task": "인플루언서 대행사에 새 립 틴트 캠페인 브리프를 보내요. 캠페인 목표, 결과물, 꼭 지켜야 할 점 하나를 넣은 짧은 메일을 써 보세요.",
+  "en": "Send a short campaign brief to an influencer agency with the goal, the deliverables, and one must-follow rule.",
+  "hints": ["The goal of this campaign is to", "Please make sure to", "deliverables"],
+  "model": "Hi Jenna,\n\nHere is our brief for the Velvet Lip Tint campaign. The goal of this campaign is to drive sales during the Valentine's season. The deliverables are four TikTok videos and eight Stories from mid-tier creators. Please make sure to show the color on the lips, not only on the hand. The first drafts are due by February 2.\n\nThanks,\nMinsu"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-19",
+ "track": "ecom",
+ "theme": "광고 성과 보고",
+ "en": "Ad Performance",
+ "words": [
+  ["ACoS", "n", "광고비 대비 매출 비율(ACoS)", "Our ACoS dropped to 22% after we paused weak keywords.", "성과가 낮은 키워드를 멈춘 뒤 ACoS가 22%로 떨어졌어요."],
+  ["conversion rate", "n", "구매 전환율", "The conversion rate improved after we updated the main image.", "대표 이미지를 바꾼 뒤 구매 전환율이 좋아졌어요."],
+  ["impression", "n", "노출 (수)", "The campaign got 80,000 impressions last week.", "그 캠페인은 지난주 8만 회 노출됐어요."]
+ ],
+ "exprs": [
+  ["보고", "compared to ...", "…와 비교해서", "Sales rose 15% compared to last month.", ["Clicks went up 20% ___ to the previous week.", "compared", ["compared", "comparing", "compare"]]],
+  ["제안", "I recommend that we ...", "…할 것을 제안드려요", "I recommend that we increase the budget for the top campaign.", ["I ___ that we lower the bids on broad keywords.", "recommend", ["recommend", "want", "let"]]]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "Weekly Sponsored Products Report",
+  "text": "Here is a summary of our Sponsored Products campaigns for the week of December 7.\n\nTotal ad spend was $3,200, and ad sales reached $12,800, so our ACoS was 25%, compared to 31% the week before. Impressions increased by 18%, mainly because of the holiday traffic. The conversion rate for the vitamin C serum also improved to 14% after we added new images.\n\nHowever, the sheet mask campaign is still underperforming. It has a high click-through rate, but few orders. I recommend that we lower the bids on its broad keywords and move part of the budget to the serum campaign.",
+  "gloss": {
+   "ad spend": "광고비",
+   "holiday traffic": "연말 시즌 방문자",
+   "underperforming": "성과가 기대에 못 미치는",
+   "click-through rate": "클릭률",
+   "bids": "입찰가"
+  },
+  "qs": [
+   ["이번 주 ACoS는?", "25%", ["25%", "31%", "18%"]],
+   ["시트 마스크 캠페인의 문제는?", "클릭은 많지만 주문이 적다", ["클릭은 많지만 주문이 적다", "노출이 거의 없다", "광고비를 다 쓰지 못했다"]]
+  ]
+ },
+ "write": {
+  "task": "지난주 아마존 광고 결과를 팀장님께 짧게 보고해요. ACoS 변화, 좋아진 점, 다음 주 제안 하나를 넣어 보세요.",
+  "en": "Write a short report to your manager on last week's Amazon ads, with the ACoS change, one improvement, and one suggestion.",
+  "hints": ["compared to", "I recommend that we", "conversion rate"],
+  "model": "Hi Ms. Kang,\n\nHere is a quick update on last week's ads. Our ACoS fell to 24%, compared to 29% the week before. The conversion rate for the toner also rose after we updated the main image. I recommend that we move part of the budget from the cleanser campaign to the toner campaign next week.\n\nBest regards,\nMinsu"
+ }
+}

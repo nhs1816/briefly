@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-19",
+ "track": "export",
+ "theme": "샘플 발송 안내",
+ "en": "Sample Dispatch",
+ "words": [
+  ["courier", "n", "특송 업체, 쿠리어", "We sent the samples by courier this morning.", "오늘 아침 샘플을 특송으로 보냈어요."],
+  ["tracking number", "n", "운송장 번호", "Here is the tracking number for your package.", "보내 드린 소포의 운송장 번호예요."],
+  ["waive", "v", "(비용 등을) 면제하다", "We will waive the sample fee for your first order.", "첫 주문에 대해서는 샘플 비용을 면제해 드릴게요."]
+ ],
+ "exprs": [
+  ["샘플", "We are pleased to inform you that ...", "…을 알려 드리게 되어 기쁩니다", "We are pleased to inform you that your samples were shipped today.", ["We are ___ to inform you that the samples are ready.", "pleased", ["pleased", "pleasing", "pleasure"]]],
+  ["이메일", "Please find attached ...", "…을 첨부해 드립니다", "Please find attached the invoice for the sample shipment.", ["Please ___ attached the product specifications.", "find", ["find", "look", "watch"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Your Samples Are on the Way",
+  "text": "Dear Ms. Novak,\n\nWe are pleased to inform you that the samples you requested have been sent by courier today. The package includes three serums, two creams, and our new sun cushion. Here is the tracking number: DX 5829 1047. It should arrive within five business days.\n\nPlease note that the samples are free of charge, but import duties may apply in your country. If you place your first order within three months, we will also waive the shipping cost of the samples.\n\nPlease find attached the product specifications and our latest price list. We look forward to your feedback.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "free of charge": "무료로",
+   "import duties": "수입 관세",
+   "business days": "영업일",
+   "specifications": "사양, 제품 규격",
+   "look forward to": "…을 기대하다"
+  },
+  "qs": [
+   ["샘플은 언제쯤 도착할 예정인가요?", "5영업일 안에", ["5영업일 안에", "3개월 안에", "내일 바로"]],
+   ["3개월 안에 첫 주문을 하면 받는 혜택은?", "샘플 배송비 면제", ["샘플 배송비 면제", "수입 관세 면제", "첫 주문 10% 할인"]]
+  ]
+ },
+ "write": {
+  "task": "미국 바이어가 요청한 샘플을 오늘 특송으로 보냈어요. 운송장 번호와 도착 예정일을 알리고, 첨부한 제품 사양서를 확인해 달라는 이메일을 써 보세요.",
+  "en": "Email a buyer that their samples were sent today, with the tracking number, the expected arrival date, and the attached specifications.",
+  "hints": ["We are pleased to inform you that", "Please find attached", "tracking number"],
+  "model": "Dear Mr. Brooks,\n\nWe are pleased to inform you that your samples were sent by courier today. The tracking number is FX 7731 2290, and the package should arrive by next Wednesday. Please find attached the product specifications for each item. If you have any questions after testing the samples, please feel free to contact me.\n\nBest regards,\nMinsu Lee"
+ }
+}

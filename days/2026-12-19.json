@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-19",
+ "theme": "회의 진행하기",
+ "en": "Running Meetings",
+ "words": [
+  ["facilitate", "v", "(회의를) 진행하다, 원활하게 이끌다", "Jiwoo will facilitate today's meeting.", "오늘 회의는 지우 씨가 진행할 거예요."],
+  ["consensus", "n", "합의, 의견 일치", "We finally reached a consensus on the launch date.", "드디어 출시일에 대해 합의를 이뤘어요."],
+  ["digress", "v", "(주제에서) 벗어나다", "Sorry to digress, but has anyone seen the new office plan?", "주제에서 벗어나서 죄송하지만, 새 사무실 배치도 보신 분 있나요?"],
+  ["concise", "adj", "간결한", "Please keep your update concise.", "진행 상황은 간결하게 말씀해 주세요."],
+  ["table", "v", "(안건을) 보류하다, 미루다", "Let's table this issue until next week.", "이 안건은 다음 주까지 보류하죠."]
+ ],
+ "exprs": [
+  ["시작", "Let's get started.", "시작하겠습니다", "Okay, everyone, let's get started with the first item.", ["It's ten o'clock, so let's get ___.", "started", ["started", "begun", "starting"]]],
+  ["진행", "Let's move on to the next item.", "다음 안건으로 넘어가죠", "Thanks for the update. Let's move on to the next item.", ["Let's ___ on to the next item on the agenda.", "move", ["move", "bring", "put"]]],
+  ["마무리", "We're running out of time.", "시간이 얼마 남지 않았어요", "We're running out of time, so let's discuss the rest by email.", ["We're ___ out of time, so let's wrap up.", "running", ["running", "getting", "coming"]]]
+ ],
+ "listen": {
+  "title": "주간 회의 진행하기",
+  "lines": [
+   ["A", "Okay, everyone, let's get started. We have three items on the agenda today."],
+   ["B", "Before we begin, can we add the packaging issue?"],
+   ["A", "Sure, but let's keep it short. First, the launch schedule."],
+   ["B", "The design team needs one more week for the final files."],
+   ["A", "I see. Let's table that until Jieun joins us. Let's move on to the next item."],
+   ["B", "We're running out of time, though. Can we discuss the budget on Monday?"],
+   ["A", "Good idea. I'll send a short summary after the meeting."]
+  ],
+  "qs": [
+   ["B가 안건에 추가하자고 한 것은?", "포장 문제", ["포장 문제", "예산 문제", "채용 문제"]],
+   ["예산은 언제 논의하기로 했나요?", "월요일", ["월요일", "오늘 오후", "다음 달"]]
+  ],
+  "dict": "Before we begin, can we add the packaging issue?"
+ },
+ "read": {
+  "kind": "Guide",
+  "title": "How to Run a Better Meeting",
+  "text": "A good meeting does not happen by chance. The person who facilitates it plays an important role.\n\nFirst, share a clear agenda at least one day before the meeting. This gives people time to prepare and keeps the discussion focused. Second, start on time, even if a few people are late. Third, if the conversation begins to digress, politely bring it back to the main topic. If an issue needs more research, table it and schedule a separate discussion.\n\nBefore the meeting ends, check whether the group has reached a consensus on each item. Finally, send a concise summary that lists decisions, owners, and deadlines. Following these steps will make your meetings shorter and more productive.",
+  "gloss": {
+   "by chance": "우연히",
+   "keeps the discussion focused": "논의가 주제에서 벗어나지 않게 해 준다",
+   "bring it back": "다시 되돌리다",
+   "separate discussion": "별도의 논의",
+   "productive": "생산적인"
+  },
+  "qs": [
+   ["안건은 언제 공유하라고 하나요?", "회의 최소 하루 전", ["회의 최소 하루 전", "회의 시작 직전", "회의가 끝난 뒤"]],
+   ["추가 조사가 필요한 안건은 어떻게 하라고 하나요?", "보류하고 따로 논의 일정을 잡는다", ["보류하고 따로 논의 일정을 잡는다", "그 자리에서 투표로 정한다", "팀장에게 결정을 맡긴다"]]
+  ]
+ },
+ "write": {
+  "task": "다음 주 월요일 신제품 회의를 직접 진행하게 됐어요. 참석자들에게 안건을 미리 알리고, 준비해 올 것을 부탁하는 짧은 이메일을 써 보세요.",
+  "en": "Write a short email to share the agenda for a meeting you will run and ask attendees to prepare.",
+  "hints": ["facilitate", "agenda", "concise", "consensus"],
+  "model": "Hi team,\n\nI will facilitate our product meeting next Monday at 10 a.m. Here is the agenda: the launch schedule, the packaging update, and the marketing budget.\n\nPlease review the attached files before the meeting and come with a concise update on your part. I hope we can reach a consensus on the launch date by the end of the meeting.\n\nThanks,\nMinsu"
+ }
+}
