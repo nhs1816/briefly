@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-21",
+ "track": "ecom",
+ "theme": "메인 이미지 교체",
+ "en": "Main Image Update",
+ "words": [
+  ["main image", "n", "대표 이미지(검색 결과에 보이는 첫 사진)", "Our main image looks too dark on mobile.", "대표 이미지가 모바일에서 너무 어둡게 보여요."],
+  ["click-through rate", "n", "클릭률", "The new photo raised our click-through rate by 15%.", "새 사진으로 클릭률이 15% 올랐어요."],
+  ["suppressed", "adj", "(리스팅이) 노출 중지된", "The listing was suppressed because of the image.", "이미지 때문에 리스팅 노출이 중지됐어요."]
+ ],
+ "exprs": [
+  ["요청", "Could you swap ... for ...?", "…을 …로 바꿔 줄 수 있을까요?", "Could you swap the old photo for the new one with the box?", ["Could you ___ the current image for the brighter version?", "swap", ["swap", "change into", "replace with"]]],
+  ["기준", "comply with ...", "…을 준수하다, 지키다", "All main images must comply with Amazon's image rules.", ["The new image does not ___ with the white background rule.", "comply", ["comply", "follow", "obey"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Main Image Test Results",
+  "text": "Team,\n\nLast month we tested a new main image for our Cica Cream. The new version shows the jar on a pure white background with a small cream texture next to it.\n\nThe click-through rate rose from 0.4% to 0.6%, and sales increased by 18%. Please note that the first draft had text on the image, and the listing was suppressed for a day. The final version complies with Amazon's rules.\n\nNext, let's update the main images of our three toners in the same style.\n\nMinsu",
+  "gloss": {
+   "pure white background": "완전한 흰색 배경",
+   "texture": "제형, 질감",
+   "first draft": "첫 시안",
+   "in the same style": "같은 방식으로"
+  },
+  "qs": [
+   ["새 대표 이미지로 클릭률은 어떻게 바뀌었나요?", "0.4%에서 0.6%로", ["0.4%에서 0.6%로", "0.6%에서 0.4%로", "변화 없음"]],
+   ["첫 시안 때문에 생긴 문제는?", "리스팅이 하루 노출 중지됨", ["리스팅이 하루 노출 중지됨", "리뷰가 삭제됨", "광고비가 두 배로 듦"]]
+  ]
+ },
+ "write": {
+  "task": "디자이너에게 선크림 대표 이미지를 새 사진으로 바꿔 달라고 요청하려고 해요. 흰색 배경 규정을 지켜야 하고 글자는 넣지 말라는 점도 함께 전하는 메시지를 써 보세요.",
+  "en": "Write a message asking a designer to swap the sun cream main image for a new photo that complies with the white background rule and has no text.",
+  "hints": ["Could you swap ... for ...?", "comply with", "main image", "suppressed"],
+  "model": "Hi Yuna,\n\nCould you swap the current main image of our sun cream for the new photo from last week's shoot? Please make sure it complies with Amazon's rules: a pure white background and no text on the image. Otherwise, the listing may be suppressed.\n\nCould you send it to me by Wednesday?\n\nThanks,\nMinsu"
+ }
+}

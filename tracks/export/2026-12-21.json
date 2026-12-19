@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-21",
+ "track": "export",
+ "theme": "원산지 증명서 요청 대응",
+ "en": "Certificate of Origin",
+ "words": [
+  ["certificate of origin", "n", "원산지 증명서", "The buyer needs a certificate of origin for customs.", "바이어는 통관을 위해 원산지 증명서가 필요해요."],
+  ["preferential tariff", "n", "특혜 관세(낮은 관세율)", "With the FTA form, you can apply for a preferential tariff.", "FTA 서식이 있으면 특혜 관세를 신청할 수 있어요."],
+  ["issue", "v", "(서류를) 발급하다", "The chamber of commerce will issue the certificate in two days.", "상공회의소에서 이틀 안에 증명서를 발급해 줄 거예요."]
+ ],
+ "exprs": [
+  ["서류", "Please find ... attached.", "…을 첨부했으니 확인해 주세요", "Please find the certificate of origin attached.", ["Please ___ the invoice and packing list attached.", "find", ["find", "look", "see to"]]],
+  ["일정", "no later than ...", "늦어도 …까지", "We will send the original documents no later than Friday.", ["The documents will arrive no ___ than next Monday.", "later", ["later", "after", "until"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Re: Certificate of Origin for Order No. 5521",
+  "text": "Dear Ms. Nguyen,\n\nThank you for reminding us about the certificate of origin for Order No. 5521.\n\nWe have applied for the FTA certificate so that you can receive the preferential tariff in Vietnam. The chamber of commerce will issue it tomorrow, and please find a scanned copy attached once we receive it.\n\nThe original will be sent by courier no later than Wednesday. Please check that the HS codes and product names match your import license.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "applied for": "신청했다",
+   "chamber of commerce": "상공회의소",
+   "scanned copy": "스캔본",
+   "import license": "수입 허가"
+  },
+  "qs": [
+   ["바이어가 FTA 증명서로 받을 수 있는 혜택은?", "낮은 관세율", ["낮은 관세율", "무료 배송", "빠른 결제"]],
+   ["원본 서류는 언제까지 보내나요?", "늦어도 수요일까지", ["늦어도 수요일까지", "오늘 바로", "다음 달 초"]]
+  ]
+ },
+ "write": {
+  "task": "태국 바이어가 통관용 원산지 증명서를 요청했어요. 증명서를 첨부해 보내고, 원본은 늦어도 금요일까지 특송으로 보내겠다고 알리는 이메일을 써 보세요.",
+  "en": "Email a buyer in Thailand attaching the certificate of origin and saying the original will be sent by courier no later than Friday.",
+  "hints": ["Please find ... attached", "no later than", "certificate of origin", "preferential tariff"],
+  "model": "Dear Mr. Chai,\n\nThank you for your request. Please find the certificate of origin for your order attached. It will allow you to apply for the preferential tariff under the FTA.\n\nWe will send the original by courier no later than Friday and share the tracking number with you.\n\nBest regards,\nMinsu Lee"
+ }
+}

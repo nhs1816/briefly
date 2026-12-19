@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-21",
+ "track": "mkt",
+ "theme": "SNS 경품 이벤트 기획",
+ "en": "Giveaways",
+ "words": [
+  ["giveaway", "n", "경품 이벤트", "We're planning a giveaway for our new lip balm.", "새 립밤으로 경품 이벤트를 준비하고 있어요."],
+  ["entry", "n", "(이벤트) 응모", "Each comment counts as one entry.", "댓글 하나가 응모 한 번으로 인정돼요."],
+  ["winner", "n", "당첨자", "We'll announce the winners in our Stories on Friday.", "금요일에 스토리로 당첨자를 발표할 거예요."]
+ ],
+ "exprs": [
+  ["안내", "To enter, ...", "응모하려면 …하세요", "To enter, follow our account and tag two friends.", ["To ___, like this post and leave a comment.", "enter", ["enter", "entering", "entry"]]],
+  ["조건", "be open to ...", "…가 참여할 수 있다", "This giveaway is open to US residents only.", ["The event is ___ to followers aged 18 and over.", "open", ["open", "joined", "entered"]]]
+ ],
+ "read": {
+  "kind": "Guide",
+  "title": "Holiday Giveaway Plan",
+  "text": "Goal: Grow our Instagram followers by 2,000 in one week.\n\nPrize: Five winners will each get our full skincare set.\n\nHow to enter: To enter, users must follow our account, like the post, and tag a friend in the comments. Each tag counts as one entry.\n\nRules: The giveaway is open to US residents aged 18 and over. It runs from December 26 to January 2. Winners will be chosen at random and announced in our Stories.\n\nNote: Please add the line \"not sponsored by Instagram\" to the caption.",
+  "gloss": {
+   "prize": "경품",
+   "residents": "거주자",
+   "at random": "무작위로",
+   "sponsored by": "…가 후원하는"
+  },
+  "qs": [
+   ["당첨자는 몇 명인가요?", "5명", ["5명", "2명", "10명"]],
+   ["이벤트에 참여할 수 있는 사람은?", "18세 이상 미국 거주자", ["18세 이상 미국 거주자", "누구나", "기존 구매 고객만"]]
+  ]
+ },
+ "write": {
+  "task": "새해맞이 인스타그램 경품 이벤트 게시물 문구를 영어로 써 보세요. 응모 방법(팔로우+친구 태그), 참여 대상(미국 거주자), 당첨자 발표 방법을 넣어요.",
+  "en": "Write an Instagram caption for a New Year giveaway, including how to enter, who it is open to, and how winners will be announced.",
+  "hints": ["To enter,", "be open to", "winner", "entry"],
+  "model": "New Year GIVEAWAY!\n\nStart the year with glowing skin. Three lucky winners will get our best-selling serum set.\n\nTo enter, follow our account and tag a friend below. Each tag counts as one entry.\n\nThis giveaway is open to US residents aged 18 and over and ends on January 5. Winners will be announced in our Stories. Not sponsored by Instagram."
+ }
+}
