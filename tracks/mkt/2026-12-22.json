@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-22",
+ "track": "mkt",
+ "theme": "연말 감사 인사 게시물",
+ "en": "Holiday Greetings",
+ "words": [
+  ["heartfelt", "adj", "진심 어린", "We want to send a heartfelt thank-you to our followers.", "팔로워분들께 진심 어린 감사 인사를 전하고 싶어요."],
+  ["loyal", "adj", "충성스러운, 꾸준히 찾아 주는", "Our loyal customers made this year special.", "꾸준히 찾아 주신 고객님들 덕분에 특별한 한 해였어요."],
+  ["season's greetings", "phr", "연말연시 인사", "We posted a season's greetings video on Instagram.", "인스타그램에 연말연시 인사 영상을 올렸어요."]
+ ],
+ "exprs": [
+  ["게시물", "We couldn't have done it without you.", "여러분이 없었다면 해내지 못했을 거예요", "Thank you for an amazing year. We couldn't have done it without you.", ["Thank you for your support. We couldn't have ___ it without you.", "done", ["done", "did", "doing"]]],
+  ["인사", "Wishing you ...", "…하시길 바라요", "Wishing you a warm and happy holiday season.", ["___ you a healthy and bright new year.", "Wishing", ["Wishing", "Hoping", "Wanting"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Year-End Thank-You Post Plan",
+  "text": "Team,\n\nWe will post a season's greetings carousel on December 24. The goal is to thank our loyal followers, not to sell products, so please keep discounts out of the caption.\n\nSlide one should show our team holding handwritten cards. The caption should be short and heartfelt, ending with \"Wishing you a warm holiday season.\" We will also reply to comments personally for the first two hours.\n\nPlease send me draft captions by Tuesday.\n\nThanks,\nMinsu",
+  "gloss": {
+   "carousel": "여러 장을 넘겨 보는 게시물",
+   "caption": "게시물 설명 글",
+   "handwritten": "손으로 쓴",
+   "personally": "직접"
+  },
+  "qs": [
+   ["이 게시물의 목적은?", "팔로워에게 감사 인사 전하기", ["팔로워에게 감사 인사 전하기", "할인 행사 알리기", "신제품 소개"]],
+   ["게시 후 처음 두 시간 동안 할 일은?", "댓글에 직접 답하기", ["댓글에 직접 답하기", "광고 예산 늘리기", "게시물 수정하기"]]
+  ]
+ },
+ "write": {
+  "task": "브랜드 인스타그램에 올릴 연말 감사 인사 캡션을 써 보세요. 한 해 동안 응원해 준 팔로워에게 고마움을 전하고, 따뜻한 연말을 보내라는 인사로 마무리해요.",
+  "en": "Write a year-end Instagram caption thanking followers for their support and wishing them a warm holiday season.",
+  "hints": ["heartfelt", "loyal", "We couldn't have done it without you.", "Wishing you"],
+  "model": "What a year it has been! From our first serum launch to our pop-up in Seoul, we couldn't have done it without you. A heartfelt thank-you to every loyal follower who shared, commented, and cheered us on. Wishing you a warm and restful holiday season. See you in the new year!"
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-22",
+ "track": "export",
+ "theme": "첫 거래 선급금 요청",
+ "en": "Advance Payment",
+ "words": [
+  ["advance payment", "n", "선급금, 선결제", "For first orders, we ask for full advance payment.", "첫 주문은 전액 선결제를 요청드려요."],
+  ["deposit", "n", "계약금, 보증금", "Please pay a 30% deposit to confirm the order.", "주문 확정을 위해 30% 계약금을 내 주세요."],
+  ["balance", "n", "잔금", "The balance is due before shipment.", "잔금은 선적 전까지 내셔야 해요."]
+ ],
+ "exprs": [
+  ["결제", "upon receipt of ...", "…을 받는 대로", "We will start production upon receipt of your deposit.", ["Production will begin ___ receipt of the payment.", "upon", ["upon", "at", "by"]]],
+  ["조건", "as a standard practice", "통상적인 관행으로, 원칙상", "As a standard practice, we require a deposit for new buyers.", ["As a standard ___, we ask new customers to pay in advance.", "practice", ["practice", "habit", "custom"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Payment Terms for Your First Order",
+  "text": "Dear Mr. Haddad,\n\nThank you for your first order of our hydrating serum line. We are excited to start working with you.\n\nAs a standard practice, we ask new buyers for a 30% deposit when the order is confirmed and the balance before shipment. We will start production upon receipt of your deposit, and the goods will be ready in about four weeks.\n\nAfter three successful orders, we would be happy to review more flexible terms, such as payment after shipment.\n\nOur bank details are on the attached proforma invoice.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "confirmed": "확정된",
+   "successful": "문제없이 끝난",
+   "flexible terms": "유연한(완화된) 조건",
+   "proforma invoice": "견적 송장"
+  },
+  "qs": [
+   ["잔금은 언제 내야 하나요?", "선적 전", ["선적 전", "주문 확정 시", "제품 도착 후"]],
+   ["더 유연한 결제 조건은 언제 검토할 수 있나요?", "세 번의 주문을 문제없이 마친 뒤", ["세 번의 주문을 문제없이 마친 뒤", "첫 주문 바로 다음", "1년이 지난 뒤"]]
+  ]
+ },
+ "write": {
+  "task": "새 바이어가 첫 주문을 넣으면서 후불 결제를 원해요. 첫 거래는 원칙상 계약금 30%를 받고 있으며, 계약금을 받는 대로 생산을 시작한다고 정중히 안내하는 이메일을 써 보세요.",
+  "en": "Politely tell a new buyer that you require a 30% deposit for first orders and will start production upon receipt of it.",
+  "hints": ["As a standard practice", "upon receipt of", "deposit", "balance"],
+  "model": "Dear Ms. Rossi,\n\nThank you for your first order. As a standard practice, we ask new buyers for a 30% deposit, with the balance due before shipment.\n\nWe will start production upon receipt of your deposit. Once we have built a track record together, we will gladly review other terms.\n\nBest regards,\nMinsu Lee"
+ }
+}

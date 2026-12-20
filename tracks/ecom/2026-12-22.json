@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-22",
+ "track": "ecom",
+ "theme": "고객 질문(Q&A) 답변하기",
+ "en": "Customer Questions",
+ "words": [
+  ["fragrance-free", "adj", "무향의, 향료를 넣지 않은", "Yes, this cream is completely fragrance-free.", "네, 이 크림은 향료가 전혀 들어 있지 않아요."],
+  ["patch test", "n", "패치 테스트(피부 일부에 미리 발라 보기)", "We recommend a patch test before the first use.", "처음 쓰시기 전에 패치 테스트를 권해 드려요."],
+  ["suitable", "adj", "적합한, 잘 맞는", "This toner is suitable for oily skin.", "이 토너는 지성 피부에 잘 맞아요."]
+ ],
+ "exprs": [
+  ["답변", "Great question!", "좋은 질문이에요!", "Great question! This serum can be used both morning and night.", ["Great ___! Yes, you can use it under makeup.", "question", ["question", "asking", "ask"]]],
+  ["안내", "we recommend ...ing", "…하시길 권해 드려요", "We recommend applying a small amount first.", ["We recommend ___ it on clean, dry skin.", "using", ["using", "to use", "use"]]]
+ ],
+ "read": {
+  "kind": "Guide",
+  "title": "How to Answer Customer Questions on Amazon",
+  "text": "Customers often decide to buy after reading the Q&A section, so answer new questions within 24 hours.\n\nStart with a friendly line such as \"Great question!\" and give a clear yes or no. Then add one helpful detail. For example, if someone asks whether a cream is fragrance-free, confirm it and mention that it is suitable for sensitive skin.\n\nNever make medical claims. If a customer has a skin condition, we recommend suggesting a patch test and a visit to a doctor. Keep answers short and check the ingredient list before you reply.",
+  "gloss": {
+   "Q&A section": "질문·답변란",
+   "confirm": "확인해 주다",
+   "medical claims": "의학적 효능 주장",
+   "skin condition": "피부 질환"
+  },
+  "qs": [
+   ["새 질문에는 얼마 안에 답해야 하나요?", "24시간 안", ["24시간 안", "일주일 안", "한 달 안"]],
+   ["피부 질환이 있는 고객에게는 무엇을 권하나요?", "패치 테스트와 병원 방문", ["패치 테스트와 병원 방문", "더 큰 용량 구매", "다른 브랜드 제품"]]
+  ]
+ },
+ "write": {
+  "task": "아마존 Q&A에 \"이 선크림은 민감한 피부에도 써도 되나요?\"라는 질문이 올라왔어요. 무향이고 민감 피부에 맞는다고 답하면서 처음 쓸 때는 패치 테스트를 권하는 답변을 써 보세요.",
+  "en": "Answer an Amazon Q&A asking if a sunscreen is okay for sensitive skin, saying it is fragrance-free and recommending a patch test.",
+  "hints": ["Great question!", "fragrance-free", "suitable", "we recommend ...ing"],
+  "model": "Great question! Yes, this sunscreen is fragrance-free and suitable for sensitive skin. Since every skin is different, we recommend doing a patch test on your inner arm before the first use. Thank you for your interest!"
+ }
+}
