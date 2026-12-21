@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-23",
+ "track": "ecom",
+ "theme": "반품 사유 분석",
+ "en": "Return Analysis",
+ "words": [
+  ["return rate", "n", "반품률", "Our return rate went up to 9% last month.", "지난달 반품률이 9%까지 올랐어요."],
+  ["root cause", "n", "근본 원인", "We need to find the root cause before we change the listing.", "리스팅을 바꾸기 전에 근본 원인을 찾아야 해요."],
+  ["not as described", "phr", "설명과 다름", "Most customers chose 'not as described' as the return reason.", "대부분의 고객이 반품 사유로 '설명과 다름'을 골랐어요."]
+ ],
+ "exprs": [
+  ["보고", "This is mainly due to ...", "주로 … 때문이에요", "The rise in returns is mainly due to confusion about the bottle size.", ["The rise in returns is mainly ___ to unclear photos.", "due", ["due", "cause", "result"]]],
+  ["회의", "Let's take a closer look at ...", "…을 좀 더 자세히 봅시다", "Before we decide, let's take a closer look at the customer comments.", ["Let's take a closer ___ at the return data.", "look", ["look", "see", "watch"]]]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "December Return Analysis: Vitamin Toner",
+  "text": "In December, the return rate for our Vitamin Toner reached 9%, compared with a category average of 4%. Over 60% of returns were marked 'not as described.' In their comments, many customers said the bottle was smaller than they expected.\n\nThis is mainly due to our main image. The 150 ml bottle is shown in a close-up shot with no size reference, so it looks much larger than it is. The product itself received few complaints about quality.\n\nWe recommend adding an image that shows the bottle in a hand and putting the volume at the start of the title. We will review the return rate again in four weeks.",
+  "gloss": {
+   "category average": "카테고리 평균",
+   "expected": "기대했던",
+   "close-up shot": "근접 촬영 사진",
+   "size reference": "크기 비교 대상",
+   "volume": "용량"
+  },
+  "qs": [
+   ["반품이 많았던 주된 이유는?", "병이 기대보다 작아서", ["병이 기대보다 작아서", "피부 트러블이 생겨서", "배송 중 파손돼서"]],
+   ["보고서가 제안한 해결책은?", "손에 든 사진을 추가하고 제목 앞에 용량을 쓴다", ["손에 든 사진을 추가하고 제목 앞에 용량을 쓴다", "가격을 낮춘다", "상품 판매를 중단한다"]]
+  ]
+ },
+ "write": {
+  "task": "한 상품의 반품률이 갑자기 올랐어요. 팀장에게 반품률, 주요 원인, 대책을 짧게 보고하는 메시지를 써 보세요.",
+  "en": "Write a short message to your manager reporting a product's return rate, its main cause, and your plan to fix it.",
+  "hints": [
+   "return rate",
+   "This is mainly due to",
+   "root cause"
+  ],
+  "model": "Hi Jenny,\n\nThe return rate for our cushion refill rose to 7% this month. This is mainly due to customers buying the refill without the case, which is sold separately. To fix the root cause, I'll add 'Refill Only' to the title and update the first image. I'll share the results in two weeks.\n\nBest,\nMinsu"
+ }
+}

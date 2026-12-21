@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-23",
+ "track": "export",
+ "theme": "선적 지연 안내",
+ "en": "Shipping Delays",
+ "words": [
+  ["vessel", "n", "선박", "The vessel will leave Busan on December 30.", "선박은 12월 30일에 부산을 출항해요."],
+  ["congestion", "n", "혼잡, 체증", "Port congestion has delayed many shipments this month.", "이번 달 항구 혼잡으로 많은 선적이 늦어졌어요."],
+  ["ETA", "n", "도착 예정 시간", "The new ETA at the port is February 3.", "항구 도착 예정일이 2월 3일로 바뀌었어요."]
+ ],
+ "exprs": [
+  ["이메일", "We regret to inform you that ...", "…을 알려 드리게 되어 유감입니다", "We regret to inform you that the shipment will be delayed by one week.", ["We ___ to inform you that the vessel is delayed.", "regret", ["regret", "sorry", "apologize"]]],
+  ["안내", "We will keep you updated.", "계속 진행 상황을 알려 드릴게요.", "The carrier is checking the new schedule, and we will keep you updated.", ["We will keep you ___ on the new schedule.", "updated", ["updated", "updating", "update"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Delay Notice – PO 2215",
+  "text": "Dear Mr. Jansen,\n\nWe regret to inform you that your order of 8,000 sheet masks (PO 2215) will arrive later than planned. Because of heavy port congestion in Busan, the vessel has been rescheduled to depart on December 30 instead of December 24.\n\nThe new ETA at Rotterdam is February 3. The goods are already packed and stored in a bonded warehouse, so product quality will not be affected.\n\nWe understand this may affect your January promotion. If needed, we can send 1,000 units by air at our own cost. We will keep you updated on any further changes.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "rescheduled": "일정이 변경된",
+   "bonded warehouse": "보세 창고",
+   "affected": "영향을 받은",
+   "at our own cost": "저희 비용으로"
+  },
+  "qs": [
+   ["선적이 늦어진 이유는?", "부산항이 많이 혼잡해서", ["부산항이 많이 혼잡해서", "원료가 부족해서", "선적 서류에 오류가 있어서"]],
+   ["회사가 바이어에게 제안한 것은?", "1,000개를 자사 비용으로 항공 발송", ["1,000개를 자사 비용으로 항공 발송", "전체 주문 가격 할인", "주문 취소 후 환불"]]
+  ]
+ },
+ "write": {
+  "task": "해외 바이어 주문의 선적이 일주일 늦어지게 됐어요. 지연 사실과 이유, 새 도착 예정일을 알리고 계속 소식을 전하겠다고 이메일을 써 보세요.",
+  "en": "Write an email telling a buyer that the shipment is one week late, explaining why, and giving the new ETA.",
+  "hints": [
+   "We regret to inform you that",
+   "vessel",
+   "ETA",
+   "We will keep you updated."
+  ],
+  "model": "Dear Ms. Garcia,\n\nWe regret to inform you that your order (PO 3104) will ship one week later than planned. The vessel was rescheduled because of a typhoon near the port. The new departure date is January 7, and the ETA in Manila is January 15. We are sorry for the inconvenience, and we will keep you updated.\n\nBest regards,\nMinsu Lee"
+ }
+}

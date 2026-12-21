@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-23",
+ "theme": "회의록 공유하기",
+ "en": "Meeting Minutes",
+ "words": [
+  ["minutes", "n", "회의록", "I'll send out the minutes by the end of the day.", "오늘 안에 회의록을 보내 드릴게요."],
+  ["action item", "n", "실행 과제, 할 일", "Each action item should have a clear deadline.", "실행 과제마다 마감일이 분명해야 해요."],
+  ["summarize", "v", "요약하다", "Could you summarize the main decisions in one page?", "주요 결정 사항을 한 페이지로 요약해 주실 수 있나요?"],
+  ["note-taker", "n", "회의 기록 담당자", "Who will be the note-taker for today's meeting?", "오늘 회의 기록은 누가 맡나요?"],
+  ["distribute", "v", "배포하다, 나눠 주다", "Please distribute the slides to everyone before Friday.", "금요일 전에 슬라이드를 모두에게 배포해 주세요."]
+ ],
+ "exprs": [
+  ["이메일", "Here's a quick recap of ...", "…을 간단히 정리해 드려요", "Here's a quick recap of today's budget meeting.", ["Here's a quick ___ of today's meeting.", "recap", ["recap", "repeat", "reply"]]],
+  ["회의", "Who's taking the lead on this?", "이건 누가 맡아서 진행하나요?", "We all agree on the plan, but who's taking the lead on this?", ["Who's taking the ___ on this project?", "lead", ["lead", "head", "hand"]]],
+  ["이메일", "Please let me know if I missed anything.", "빠진 게 있으면 알려 주세요.", "I've attached the minutes. Please let me know if I missed anything.", ["Please let me know if I ___ anything.", "missed", ["missed", "lost", "failed"]]]
+ ],
+ "listen": {
+  "title": "회의록은 언제 보내요?",
+  "lines": [
+   ["A", "Thanks for taking notes today, Sora. When can you send out the minutes?"],
+   ["B", "I'll distribute them by three this afternoon."],
+   ["A", "Great. Please make sure each action item has an owner."],
+   ["B", "Sure. Who's taking the lead on the vendor contract?"],
+   ["A", "Daniel will handle it, and the deadline is next Friday."],
+   ["B", "Got it. I'll add that and let you know if anything is unclear."]
+  ],
+  "qs": [
+   ["회의록은 언제 보내나요?", "오늘 오후 3시까지", ["오늘 오후 3시까지", "내일 아침", "다음 주 금요일"]],
+   ["거래처 계약 건은 누가 맡나요?", "Daniel", ["Daniel", "Sora", "회의를 연 사람"]]
+  ],
+  "dict": "Please make sure each action item has an owner."
+ },
+ "read": {
+  "kind": "Email",
+  "title": "Minutes: Packaging Review Meeting",
+  "text": "Hi all,\n\nThank you for joining today's packaging review meeting. Here's a quick recap of what we discussed and agreed on.\n\nFirst, the team approved the new box design for the spring collection. Second, we agreed to use recycled paper for all outer cartons starting in April. The cost will rise slightly, but the change supports our sustainability goals.\n\nWe also assigned three action items. Jisoo will confirm the final price with the supplier by Monday. Ben will update the design files and share them with the printing company. I will present the plan to the leadership team next week.\n\nThe full minutes are attached. Please let me know if I missed anything or if any details are incorrect.\n\nBest,\nMinsu",
+  "gloss": {
+   "approved": "승인했다",
+   "recycled": "재활용된",
+   "sustainability": "지속 가능성",
+   "supplier": "공급업체",
+   "leadership team": "경영진",
+   "incorrect": "틀린, 잘못된"
+  },
+  "qs": [
+   ["4월부터 바뀌는 것은?", "겉 상자에 재활용 종이를 쓴다", ["겉 상자에 재활용 종이를 쓴다", "봄 상품 출시를 미룬다", "인쇄 업체를 바꾼다"]],
+   ["월요일까지 공급업체와 최종 가격을 확인할 사람은?", "Jisoo", ["Jisoo", "Ben", "Minsu"]]
+  ]
+ },
+ "write": {
+  "task": "오늘 오전 팀 회의가 끝났어요. 참석자들에게 회의 내용을 간단히 정리하고, 누가 무엇을 맡았는지 알려 주는 짧은 이메일을 써 보세요.",
+  "en": "Write a short email to the attendees that sums up this morning's team meeting and says who is responsible for each task.",
+  "hints": [
+   "Here's a quick recap of",
+   "action item",
+   "Please let me know if I missed anything."
+  ],
+  "model": "Hi team,\n\nHere's a quick recap of this morning's meeting. We decided to launch the holiday promotion on January 5. Hana will finalize the banner design by Wednesday, and Tom will check the stock levels with the warehouse. I will share the updated budget on Friday. The full minutes are attached.\n\nPlease let me know if I missed anything.\n\nBest,\nMinsu"
+ }
+}

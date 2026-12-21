@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-23",
+ "track": "mkt",
+ "theme": "라이브 쇼핑 방송 기획",
+ "en": "Live Shopping",
+ "words": [
+  ["livestream", "n", "라이브 방송", "Our first livestream on TikTok will run for one hour.", "틱톡 첫 라이브 방송은 한 시간 동안 진행돼요."],
+  ["co-host", "n", "공동 진행자", "We invited a skincare creator to be our co-host.", "스킨케어 크리에이터를 공동 진행자로 초대했어요."],
+  ["flash deal", "n", "깜짝 특가", "The flash deal lasts only ten minutes.", "깜짝 특가는 10분 동안만 진행돼요."]
+ ],
+ "exprs": [
+  ["회의", "Could you walk us through ...?", "…을 차례대로 설명해 주시겠어요?", "Could you walk us through the plan for the livestream?", ["Could you walk us ___ the run of show?", "through", ["through", "over", "across"]]],
+  ["이메일", "We're aiming for ...", "…을 목표로 하고 있어요", "We're aiming for 2,000 viewers during the first live session.", ["We're ___ for 2,000 live viewers.", "aiming", ["aiming", "pointing", "heading"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Plan for Our First TikTok Live Shopping Event",
+  "text": "Our first TikTok livestream will take place on January 8 at 8 p.m. EST and run for 60 minutes. Mia, a skincare creator with 300,000 followers, has agreed to be our co-host.\n\nMia will demonstrate the new cushion foundation and answer questions from viewers in real time. Every 20 minutes, we will open a flash deal with 30% off for ten minutes. We're aiming for 2,000 viewers and 500 orders.\n\nPlease send me your ideas for the run of show by December 30. We will hold a rehearsal with Mia on January 6.",
+  "gloss": {
+   "demonstrate": "시연하다",
+   "in real time": "실시간으로",
+   "run of show": "진행 순서표",
+   "rehearsal": "리허설, 예행연습"
+  },
+  "qs": [
+   ["깜짝 특가는 얼마나 자주 열리나요?", "20분마다", ["20분마다", "10분마다", "방송 끝에 한 번"]],
+   ["Mia와 리허설을 하는 날은?", "1월 6일", ["1월 6일", "12월 30일", "1월 8일"]]
+  ]
+ },
+ "write": {
+  "task": "다음 달 라이브 쇼핑 방송에 뷰티 크리에이터를 공동 진행자로 초대하려고 해요. 날짜, 진행 방식, 목표를 알리는 짧은 제안 이메일을 써 보세요.",
+  "en": "Write a short email inviting a beauty creator to co-host next month's live shopping event, with the date, format, and goal.",
+  "hints": [
+   "co-host",
+   "flash deal",
+   "We're aiming for"
+  ],
+  "model": "Hi Chloe,\n\nWe're planning a TikTok livestream for our new lip tint on February 12, and we'd love you to be our co-host. You would try the shades on camera and answer viewers' questions, and we'll run two flash deals during the hour. We're aiming for 1,500 viewers. Would you be interested? I'm happy to share more details.\n\nBest,\nMinsu"
+ }
+}
