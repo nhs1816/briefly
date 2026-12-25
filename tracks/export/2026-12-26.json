@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-26",
+ "track": "export",
+ "theme": "테스터·판촉물 지원 요청 응대",
+ "en": "Marketing Support",
+ "words": [
+  [
+   "tester",
+   "n",
+   "테스터(매장 체험용 제품)",
+   "We can include 50 testers with your next order.",
+   "다음 주문에 테스터 50개를 함께 넣어 드릴 수 있어요."
+  ],
+  [
+   "promotional materials",
+   "n",
+   "판촉물",
+   "The promotional materials will ship with the goods.",
+   "판촉물은 제품과 함께 발송돼요."
+  ],
+  [
+   "free of charge",
+   "phr",
+   "무료로",
+   "We will provide the display stands free of charge.",
+   "진열대는 무료로 제공해 드릴게요."
+  ]
+ ],
+ "exprs": [
+  [
+   "제안",
+   "We'd be happy to support you with ...",
+   "…을 기꺼이 지원해 드릴게요",
+   "We'd be happy to support you with testers and posters.",
+   [
+    "We'd be happy to support you ___ testers and posters.",
+    "with",
+    [
+     "with",
+     "at",
+     "to"
+    ]
+   ]
+  ],
+  [
+   "조건",
+   "in proportion to ...",
+   "…에 비례해서",
+   "We provide testers in proportion to your order volume.",
+   [
+    "We provide testers in ___ to your order volume.",
+    "proportion",
+    [
+     "proportion",
+     "balance",
+     "measure"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Re: Request for Testers and Displays",
+  "text": "Dear Mr. Novak,\n\nThank you for sharing your plan to launch our serum line in 40 stores this March. We'd be happy to support you with promotional materials.\n\nFor each store, we can provide two testers and one shelf display free of charge. We usually offer testers in proportion to the order volume, so any additional units would be charged at 50% of the supply price. We can also send you the original design files for posters, so that you can print them locally in your own language.\n\nTo ship everything with your February order, we need the final store list by January 15. After the launch, we would appreciate a few photos of the displays in stores.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "shelf display": "선반 진열대",
+   "additional units": "추가 수량",
+   "supply price": "공급가",
+   "locally": "현지에서"
+  },
+  "qs": [
+   [
+    "매장마다 무료로 받는 것은?",
+    "테스터 2개와 선반 진열대 1개",
+    [
+     "테스터 2개와 선반 진열대 1개",
+     "테스터 1개와 포스터 2장",
+     "세럼 정품 2개"
+    ]
+   ],
+   [
+    "1월 15일까지 바이어가 보내야 하는 것은?",
+    "최종 매장 목록",
+    [
+     "최종 매장 목록",
+     "매장 진열 사진",
+     "번역한 포스터 파일"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "바이어가 새 매장 20곳에 놓을 테스터를 무료로 요청했어요. 지원할 수 있는 수량과 발송 시점을 알리고, 매장 목록을 요청하는 답장을 써 보세요.",
+  "en": "Reply to a buyer who asked for free testers for 20 new stores: say how many you can provide, when they will ship, and ask for the store list.",
+  "hints": [
+   "We'd be happy to support you with",
+   "free of charge",
+   "in proportion to"
+  ],
+  "model": "Dear Ms. Silva,\n\nCongratulations on your 20 new stores. We'd be happy to support you with testers for the opening. We can provide two testers per store free of charge, and they will ship with your next order in January. Could you please send us the store list by next Friday?\n\nBest regards,\nMinsu Lee"
+ }
+}

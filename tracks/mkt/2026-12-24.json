@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-24",
+ "track": "mkt",
+ "theme": "대행사에 제안서 요청하기",
+ "en": "Agency Proposals",
+ "words": [
+  ["agency", "n", "대행사", "We're looking for an agency with beauty experience.", "뷰티 경험이 있는 대행사를 찾고 있어요."],
+  ["proposal", "n", "제안서", "Please send us your proposal by January 15.", "1월 15일까지 제안서를 보내 주세요."],
+  ["case study", "n", "사례 자료, 성공 사례", "Could you share a case study from a similar brand?", "비슷한 브랜드의 사례 자료를 공유해 주시겠어요?"]
+ ],
+ "exprs": [
+  ["이메일", "We are currently looking for ...", "저희는 현재 …를 찾고 있어요", "We are currently looking for a partner to run our TikTok account.", ["We are currently looking ___ a new agency.", "for", ["for", "to", "on"]]],
+  ["요청", "Please include ... in your proposal.", "제안서에 …를 포함해 주세요", "Please include a monthly budget in your proposal.", ["Please ___ a rough timeline in your proposal.", "include", ["include", "consist", "belong"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Invitation to Submit a Proposal",
+  "text": "Hi Rachel,\n\nI'm Minsu from the marketing team at Haneul Beauty, a Korean skincare brand. We are currently looking for an agency to manage our social media in the US from March to August.\n\nWe already have an in-house design team, so we mainly need help with content planning and creator partnerships. Our total budget is around $60,000, not including ad spend.\n\nIf you are interested, please send us a proposal by January 15. Please include a rough timeline, a cost breakdown, and at least one case study from a beauty or wellness brand. We will invite three agencies to present their ideas online in the last week of January.\n\nFeel free to email me with any questions.\n\nBest,\nMinsu",
+  "gloss": {
+   "in-house": "사내의",
+   "rough": "대략적인",
+   "cost breakdown": "비용 내역",
+   "wellness": "웰니스, 건강 관리",
+   "present": "발표하다"
+  },
+  "qs": [
+   ["대행사에 주로 맡기려는 일은?", "콘텐츠 기획과 크리에이터 협업", ["콘텐츠 기획과 크리에이터 협업", "제품 디자인과 패키지 제작", "미국 매장 운영"]],
+   ["1월 마지막 주에 있을 일은?", "대행사 세 곳의 온라인 발표", ["대행사 세 곳의 온라인 발표", "제안서 접수 마감", "SNS 운영 시작"]]
+  ]
+ },
+ "write": {
+  "task": "신제품 세럼의 인스타그램 캠페인을 맡길 대행사를 찾고 있어요. 대행사에 간단히 상황을 소개하고, 비용 내역과 사례 자료가 담긴 제안서를 요청하는 이메일을 써 보세요.",
+  "en": "Write an email to an agency introducing your Instagram campaign for a new serum and asking for a proposal with a cost breakdown and a case study.",
+  "hints": ["We are currently looking for", "proposal", "Please include", "case study"],
+  "model": "Hi Daniel,\n\nI'm Minsu from a Korean skincare brand. We are currently looking for an agency to run an Instagram campaign for our new serum this spring. If you are interested, could you send us a proposal by January 20? Please include a cost breakdown and one case study from a similar brand. I'm happy to set up a short call if you have any questions.\n\nBest,\nMinsu"
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "date": "2026-12-26",
+ "theme": "업무 인수인계",
+ "en": "Handovers",
+ "words": [
+  [
+   "handover",
+   "n",
+   "인수인계",
+   "The handover will take about a week.",
+   "인수인계는 일주일쯤 걸릴 거예요."
+  ],
+  [
+   "successor",
+   "n",
+   "후임자",
+   "I'd like to introduce my successor, Jiwon.",
+   "제 후임자 지원 씨를 소개할게요."
+  ],
+  [
+   "pending",
+   "adj",
+   "아직 처리되지 않은, 보류 중인",
+   "There are three pending requests in the folder.",
+   "폴더에 아직 처리되지 않은 요청이 세 건 있어요."
+  ],
+  [
+   "transition",
+   "n",
+   "전환, 이행 (기간)",
+   "We want to make the transition as smooth as possible.",
+   "전환 과정을 최대한 매끄럽게 만들고 싶어요."
+  ],
+  [
+   "point of contact",
+   "n",
+   "담당 연락 창구",
+   "Jiwon will be your new point of contact.",
+   "앞으로 지원 씨가 새 담당 연락 창구가 될 거예요."
+  ]
+ ],
+ "exprs": [
+  [
+   "인사",
+   "I'll be taking over from ...",
+   "제가 … 님의 업무를 이어받게 됐어요",
+   "I'll be taking over from Daniel starting next Monday.",
+   [
+    "I'll be taking ___ from Daniel next Monday.",
+    "over",
+    [
+     "over",
+     "up",
+     "out"
+    ]
+   ]
+  ],
+  [
+   "인계",
+   "Let me bring you up to speed on ...",
+   "…의 진행 상황을 알려 드릴게요",
+   "Let me bring you up to speed on the Harmon account.",
+   [
+    "Let me bring you up to ___ on the project.",
+    "speed",
+    [
+     "speed",
+     "pace",
+     "level"
+    ]
+   ]
+  ],
+  [
+   "이메일",
+   "Please copy me on ...",
+   "…에 저를 참조로 넣어 주세요",
+   "Please copy me on all emails to the client this month.",
+   [
+    "Please copy me ___ any emails to the client.",
+    "on",
+    [
+     "on",
+     "at",
+     "from"
+    ]
+   ]
+  ]
+ ],
+ "listen": {
+  "title": "옆 팀으로 가는 동료의 인수인계",
+  "lines": [
+   [
+    "A",
+    "Hi Daniel, I hear you're moving to the sales team next month."
+   ],
+   [
+    "B",
+    "That's right. You'll be taking over the Harmon account from me."
+   ],
+   [
+    "A",
+    "Great. Is there anything urgent I should know about?"
+   ],
+   [
+    "B",
+    "Yes, the price quote is still pending. They need it by Friday."
+   ],
+   [
+    "A",
+    "Okay. Do you have all the files in one place?"
+   ],
+   [
+    "B",
+    "Everything is in the shared folder. I also wrote a short handover note."
+   ],
+   [
+    "A",
+    "Perfect. Could you introduce me to the client before you go?"
+   ],
+   [
+    "B",
+    "Of course. I'll set up a short call on Wednesday."
+   ]
+  ],
+  "qs": [
+   [
+    "금요일까지 고객에게 보내야 하는 것은?",
+    "가격 견적",
+    [
+     "가격 견적",
+     "인수인계 노트",
+     "계약서"
+    ]
+   ],
+   [
+    "Daniel이 수요일에 하려는 일은?",
+    "고객과 짧은 통화를 잡아 소개해 주기",
+    [
+     "고객과 짧은 통화를 잡아 소개해 주기",
+     "공유 폴더의 파일 정리하기",
+     "영업팀 첫 회의에 참석하기"
+    ]
+   ]
+  ],
+  "dict": "I also wrote a short handover note."
+ },
+ "read": {
+  "kind": "Email",
+  "title": "Your New Point of Contact",
+  "text": "Dear Ms. Harmon,\n\nI'm writing to let you know that I will be moving to a new role within our company on January 11. From that date, my colleague Jiwon Park will be your new point of contact.\n\nJiwon has five years of experience in client support and is already familiar with your account. We have been working together on the handover for the past two weeks, and all pending requests, including your January order, have been passed on to her.\n\nTo ensure a smooth transition, I would like to set up a short video call next week so that you can meet Jiwon. Until January 8, please feel free to contact either of us.\n\nIt has been a real pleasure working with you.\n\nBest regards,\nDaniel Lim",
+  "gloss": {
+   "role": "직무, 역할",
+   "familiar with": "…을 잘 아는",
+   "account": "거래처, 고객 계정",
+   "passed on to": "…에게 전달된",
+   "ensure": "확실히 하다, 보장하다",
+   "either of us": "우리 둘 중 누구든"
+  },
+  "qs": [
+   [
+    "Daniel이 이메일을 쓴 이유는?",
+    "담당자가 바뀐다는 것을 알리려고",
+    [
+     "담당자가 바뀐다는 것을 알리려고",
+     "1월 주문이 취소됐다고 알리려고",
+     "회사를 그만둔다고 알리려고"
+    ]
+   ],
+   [
+    "다음 주에 하려는 것은?",
+    "Jiwon을 소개하는 짧은 화상 통화",
+    [
+     "Jiwon을 소개하는 짧은 화상 통화",
+     "1월 주문 납품",
+     "Jiwon의 직무 교육"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "다른 팀으로 옮기게 되어 후임자에게 업무를 넘겨야 해요. 급한 일, 자료 위치, 도움을 줄 수 있는 기간을 담아 후임자에게 짧은 인수인계 이메일을 써 보세요.",
+  "en": "Write a short handover email to your successor covering the urgent task, where the files are, and how long you can help.",
+  "hints": [
+   "bring you up to speed on",
+   "pending",
+   "copy me on"
+  ],
+  "model": "Hi Jiwon,\n\nI'd like to bring you up to speed on the Harmon account before I move to the sales team. The most urgent item is the price quote, which is still pending and due this Friday. All the files are in the shared folder, along with my handover note.\n\nPlease copy me on your emails to the client until the end of January, so I can help if anything comes up.\n\nBest regards,\nMinsu"
+ }
+}

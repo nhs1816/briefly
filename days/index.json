@@ -43,5 +43,8 @@
  {"date": "2026-12-20", "theme": "출장 경비 정산하기", "en": "Expense Reports", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-21", "theme": "새 프로젝트 킥오프", "en": "Project Kickoff", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-22", "theme": "업무 맡기기", "en": "Delegating", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
- {"date": "2026-12-23", "theme": "회의록 공유하기", "en": "Meeting Minutes", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
+ {"date": "2026-12-23", "theme": "회의록 공유하기", "en": "Meeting Minutes", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
+ {"date": "2026-12-24", "theme": "다른 의견 말하기", "en": "Disagreeing Politely", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
+ {"date": "2026-12-25", "theme": "연휴 이야기 나누기", "en": "Holiday Chat", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
+ {"date": "2026-12-26", "theme": "업무 인수인계", "en": "Handovers", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
 ]

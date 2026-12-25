@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-24",
+ "track": "ecom",
+ "theme": "FBA 입고 수량 차이 문의",
+ "en": "Missing Units",
+ "words": [
+  ["missing", "adj", "빠진, 없어진", "Twenty units are missing from our latest shipment.", "최근 입고분에서 20개가 비어요."],
+  ["investigate", "v", "조사하다", "Could you investigate what happened to the last box?", "마지막 상자가 어떻게 됐는지 조사해 주시겠어요?"],
+  ["proof of delivery", "n", "배송 완료 증빙", "We uploaded the proof of delivery to the case.", "문의 건에 배송 완료 증빙을 올렸어요."]
+ ],
+ "exprs": [
+  ["문의", "According to our records, ...", "저희 기록에 따르면, …", "According to our records, we sent 480 units.", ["___ to our records, all ten boxes were delivered.", "According", ["According", "Depending", "Regarding"]]],
+  ["문의", "Could you look into ...?", "…를 살펴봐 주시겠어요?", "Could you look into this shipment and update the count?", ["Could you look ___ this issue for us?", "into", ["into", "up", "after"]]]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "Case Summary: Units Not Received",
+  "text": "Shipment: 10 boxes of cica cream, 480 units\nStatus: Closed with 48 units not received\n\nAccording to our records, all 10 boxes left our warehouse on December 3. The carrier's tracking page shows that every box was delivered on December 9. However, Seller Central shows only 432 units received. The difference is exactly one full box, so we believe one box was not scanned at the fulfillment center.\n\nWe opened a case yesterday and asked Amazon to investigate. We attached the proof of delivery and the supplier invoice. Support usually replies within a few business days.\n\nNext step: If the box is found, the units will be added to our stock. If not, we will request a reimbursement. Please do not send extra units until the case is resolved.",
+  "gloss": {
+   "warehouse": "창고",
+   "scanned": "스캔된",
+   "fulfillment center": "물류 센터",
+   "reimbursement": "보상, 환급",
+   "resolved": "해결된"
+  },
+  "qs": [
+   ["수량이 맞지 않는 이유로 보는 것은?", "한 상자가 스캔되지 않아서", ["한 상자가 스캔되지 않아서", "창고에서 아홉 상자만 보내서", "배송 중에 제품이 파손돼서"]],
+   ["상자를 찾지 못하면 어떻게 하나요?", "보상을 요청한다", ["보상을 요청한다", "바로 추가 물량을 보낸다", "배송사를 바꾼다"]]
+  ]
+ },
+ "write": {
+  "task": "FBA로 보낸 클렌징폼 300개 중 260개만 입고된 것으로 나와요. 셀러센트럴에 상황을 설명하고, 증빙을 첨부했다고 알리며 조사를 요청하는 문의를 써 보세요.",
+  "en": "Write a Seller Central message explaining that only 260 of your 300 cleansing foam units were received, say you attached proof, and ask for an investigation.",
+  "hints": ["According to our records", "missing", "proof of delivery", "Could you look into"],
+  "model": "Hello,\n\nAccording to our records, we sent 300 units of cleansing foam in this shipment, but only 260 were received. The carrier confirmed that all the boxes were delivered last week. I have attached the proof of delivery and the supplier invoice. Could you look into the 40 missing units and update our inventory? If they cannot be found, please let us know how to request a reimbursement.\n\nThank you,\nMinsu"
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-26",
+ "track": "mkt",
+ "theme": "광고 소재 A/B 테스트",
+ "en": "A/B Testing",
+ "words": [
+  [
+   "variant",
+   "n",
+   "(비교용) 변형안",
+   "We tested two variants of the same ad.",
+   "같은 광고의 변형안 두 개를 테스트했어요."
+  ],
+  [
+   "inconclusive",
+   "adj",
+   "결론을 내리기 어려운",
+   "The first test was inconclusive, so we ran it again.",
+   "첫 테스트는 결론을 내리기 어려워서 다시 진행했어요."
+  ],
+  [
+   "outperform",
+   "v",
+   "…보다 성과가 좋다",
+   "The video ad outperformed the image ad.",
+   "영상 광고가 이미지 광고보다 성과가 좋았어요."
+  ]
+ ],
+ "exprs": [
+  [
+   "기획",
+   "one variable at a time",
+   "한 번에 변수 하나씩",
+   "Let's test one variable at a time, starting with the opening scene.",
+   [
+    "Let's test one variable ___ a time.",
+    "at",
+    [
+     "at",
+     "in",
+     "by"
+    ]
+   ]
+  ],
+  [
+   "보고",
+   "Based on the results, ...",
+   "결과를 바탕으로, …",
+   "Based on the results, we suggest using the second version.",
+   [
+    "Based ___ the results, we suggest using version B.",
+    "on",
+    [
+     "on",
+     "to",
+     "with"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "Ad Test Results: Cleansing Balm Video",
+  "text": "We ran a two-week test to find out which opening works better for our cleansing balm ad. Both variants used the same product, music, caption, and budget. Only the first three seconds were different.\n\nVariant A opened with a close-up of the product. Variant B opened with a woman removing her waterproof mascara.\n\nVariant B clearly outperformed Variant A. Its click-through rate was 2.4%, compared to 1.5% for Variant A, and the cost per purchase was 20% lower.\n\nBased on the results, we suggest moving the full budget to Variant B from Monday. For the next round, we plan to test the call to action. We will keep changing one variable at a time so that the results stay easy to read.",
+  "gloss": {
+   "close-up": "가까이 찍은 장면",
+   "waterproof": "방수의",
+   "cost per purchase": "구매당 비용",
+   "call to action": "행동 유도 문구",
+   "variable": "변수"
+  },
+  "qs": [
+   [
+    "두 광고에서 달랐던 것은?",
+    "처음 3초 장면",
+    [
+     "처음 3초 장면",
+     "배경 음악",
+     "광고 예산"
+    ]
+   ],
+   [
+    "다음 테스트에서 바꿔 볼 것은?",
+    "행동 유도 문구",
+    [
+     "행동 유도 문구",
+     "광고 제품",
+     "테스트 기간"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "광고 문구 두 가지를 일주일 동안 테스트했더니 B안의 클릭률이 더 높았어요. 팀장에게 결과와 다음 제안을 짧게 보고해 보세요.",
+  "en": "Write a short report to your manager about a one-week test of two ad captions, saying that version B got more clicks and what you suggest next.",
+  "hints": [
+   "Based on the results",
+   "outperform",
+   "one variable at a time"
+  ],
+  "model": "Hi Sora,\n\nWe tested two captions for the toner ad last week. Version B outperformed version A, with a click-through rate of 2.1% compared to 1.4%. Based on the results, I suggest using version B for the rest of the campaign. Next, we'd like to test the main image. We'll keep testing one variable at a time.\n\nThanks,\nMinsu"
+ }
+}

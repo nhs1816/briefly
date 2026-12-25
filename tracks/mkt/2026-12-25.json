@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-25",
+ "track": "mkt",
+ "theme": "댓글·DM 응대 가이드",
+ "en": "Comment Replies",
+ "words": [
+  ["respond", "v", "답하다, 응답하다", "We try to respond to every comment within a day.", "모든 댓글에 하루 안에 답하려고 해요."],
+  ["template", "n", "(미리 만든) 양식, 틀", "Use the template, but change it to fit each question.", "양식을 쓰되 질문에 맞게 바꿔 주세요."],
+  ["escalate", "v", "(윗선·담당 부서로) 넘기다", "Please escalate any skin reactions to the customer care team.", "피부 반응 관련 내용은 고객 관리팀으로 넘겨 주세요."]
+ ],
+ "exprs": [
+  ["댓글", "Thanks for reaching out!", "문의해 주셔서 감사해요!", "Thanks for reaching out! The cream will be back in stock on Monday.", ["Thanks for ___ out to us!", "reaching", ["reaching", "asking", "sending"]]],
+  ["댓글", "Could you send us a DM with ...?", "…를 DM으로 보내 주시겠어요?", "Could you send us a DM with your order number?", ["Could you send us a DM ___ your order number?", "with", ["with", "by", "at"]]]
+ ],
+ "read": {
+  "kind": "Guide",
+  "title": "How We Reply to Comments and DMs",
+  "text": "Our followers often ask questions in the comments, and quick, warm replies build trust. Please follow these steps.\n\n1. Respond within 24 hours on weekdays. On weekends, reply only to urgent messages.\n2. Start with a template, but always add a personal touch. Use the person's name and answer the actual question.\n3. Never ask for personal details in public. Instead, write, \"Could you send us a DM with your order number?\"\n4. Do not give medical advice. If someone reports a skin reaction, tell them to stop using the product and escalate the message to customer care right away.\n5. Do not delete negative comments unless they are spam or contain offensive language.\n\nIf you are not sure what to say, ask in the team chat before you post.",
+  "gloss": {
+   "trust": "신뢰",
+   "personal touch": "개인적인 느낌, 정성",
+   "medical advice": "의학적 조언",
+   "skin reaction": "피부 반응",
+   "offensive": "불쾌한, 모욕적인"
+  },
+  "qs": [
+   ["주문 번호가 필요할 때는 어떻게 하나요?", "DM으로 보내 달라고 한다", ["DM으로 보내 달라고 한다", "댓글로 적어 달라고 한다", "팀 채팅방에 물어본다"]],
+   ["지워도 되는 댓글은?", "스팸 댓글", ["스팸 댓글", "제품에 불만인 댓글", "가격을 묻는 댓글"]]
+  ]
+ },
+ "write": {
+  "task": "인스타그램 댓글에 \"주문한 지 2주가 지났는데 아직 안 왔어요\"라는 글이 달렸어요. 사과하고, 주문 번호를 DM으로 보내 달라고 답글을 써 보세요.",
+  "en": "Reply to an Instagram comment from a customer whose order hasn't arrived after two weeks: apologize and ask for the order number by DM.",
+  "hints": ["Thanks for reaching out", "Could you send us a DM with", "respond"],
+  "model": "Hi Chloe, thanks for reaching out! We're so sorry your order hasn't arrived yet. Could you send us a DM with your order number? We'll check with the delivery company right away and respond by the end of the day."
+ }
+}

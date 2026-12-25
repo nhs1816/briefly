@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-25",
+ "track": "export",
+ "theme": "재주문 제안하기",
+ "en": "Reorder Proposals",
+ "words": [
+  ["reorder", "n", "재주문", "Most buyers place a reorder within three months.", "바이어 대부분은 석 달 안에 재주문을 해요."],
+  ["stock level", "n", "재고 수준", "Could you share your current stock level for the toner?", "토너의 현재 재고 수준을 알려 주시겠어요?"],
+  ["forecast", "n", "(수요) 예측", "Your forecast helps us plan production in advance.", "예측 자료를 주시면 미리 생산 계획을 세울 수 있어요."]
+ ],
+ "exprs": [
+  ["이메일", "We noticed that ...", "…인 것을 확인했어요", "We noticed that your last order was in September.", ["We noticed ___ your last order was three months ago.", "that", ["that", "what", "about"]]],
+  ["제안", "Would you like us to ...?", "저희가 …해 드릴까요?", "Would you like us to reserve some stock for you?", ["Would you like us ___ prepare a new quote?", "to", ["to", "for", "that"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Planning Your Next Order",
+  "text": "Dear Mr. Silva,\n\nI hope the holiday season is going well for your team.\n\nWe noticed that your last order of our calming toner was in September. Based on your usual sales, your stock may run low by the end of January. Our factory will also close for a week in February for Lunar New Year, so orders placed in late January may take longer than usual.\n\nTo avoid a gap in supply, we suggest placing a reorder by January 8. We could then ship before the break. Would you like us to reserve 3,000 units for you? There is no obligation, and we can hold them for two weeks.\n\nIf possible, please also share your sales forecast for the spring.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "calming": "진정(효과의)",
+   "Lunar New Year": "설날",
+   "gap in supply": "공급 공백",
+   "obligation": "의무",
+   "hold": "(물량을) 잡아 두다"
+  },
+  "qs": [
+   ["1월 8일까지 재주문을 권하는 이유는?", "설 연휴 전에 선적하려고", ["설 연휴 전에 선적하려고", "1월에 가격이 올라서", "제품이 곧 단종돼서"]],
+   ["3,000개 물량은 얼마 동안 잡아 둘 수 있나요?", "2주", ["2주", "1주", "석 달"]]
+  ]
+ },
+ "write": {
+  "task": "석 달 전에 선크림을 주문한 바이어에게 재주문을 제안하려고 해요. 현재 재고를 묻고, 물량을 미리 잡아 둘지 물어보는 이메일을 써 보세요.",
+  "en": "Write an email to a buyer who ordered sunscreen three months ago: ask about their stock and offer to reserve units for a reorder.",
+  "hints": ["We noticed that", "stock level", "reorder", "Would you like us to"],
+  "model": "Dear Ms. Novak,\n\nI hope you are doing well. We noticed that your last sunscreen order was three months ago. Could you share your current stock level? Demand usually rises in spring, so we suggest placing a reorder by the end of January. Would you like us to reserve 2,000 units for you? We can hold them for two weeks.\n\nBest regards,\nMinsu Lee"
+ }
+}

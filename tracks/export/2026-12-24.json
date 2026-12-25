@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-24",
+ "track": "export",
+ "theme": "HS 코드 확인 요청 응대",
+ "en": "HS Codes",
+ "words": [
+  ["HS code", "n", "HS 코드, 품목 분류 번호", "Please include the HS code on the commercial invoice.", "상업 송장에 HS 코드를 넣어 주세요."],
+  ["classify", "v", "분류하다", "Customs may classify this product as a cosmetic.", "세관에서 이 제품을 화장품으로 분류할 수도 있어요."],
+  ["import duty", "n", "수입 관세", "The import duty depends on the product category.", "수입 관세는 제품 종류에 따라 달라요."]
+ ],
+ "exprs": [
+  ["안내", "For your reference, ...", "참고로 말씀드리면, …", "For your reference, we use the same code for all our creams.", ["For your ___, I have listed the codes below.", "reference", ["reference", "referring", "refer"]]],
+  ["요청", "Could you check with ...?", "…에 확인해 주시겠어요?", "Could you check with your customs broker before we ship?", ["Could you check ___ your customs broker?", "with", ["with", "at", "for"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Re: HS Codes for the January Order",
+  "text": "Dear Ms. Novak,\n\nThank you for your question about the HS codes for your January order. For your reference, we classify our creams and serums under 3304.99 when we export them from Korea. The cleansing foam has a different code, so I have listed each item in the attached file.\n\nPlease note that the first six digits are shared internationally, but the remaining digits vary by country. The import duty may also be different. Could you check with your customs broker and confirm the full codes for your market?\n\nOnce we hear from you, we will add the codes to the commercial invoice. We would like to finish the documents by next Wednesday.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "digits": "자릿수, 숫자",
+   "vary by country": "나라마다 다르다",
+   "customs broker": "관세사",
+   "commercial invoice": "상업 송장"
+  },
+  "qs": [
+   ["나라마다 달라질 수 있는 것은?", "앞 여섯 자리 뒤의 숫자", ["앞 여섯 자리 뒤의 숫자", "앞 여섯 자리 숫자", "상업 송장의 양식"]],
+   ["Novak 씨가 해야 할 일은?", "관세사에게 전체 코드를 확인한다", ["관세사에게 전체 코드를 확인한다", "상업 송장을 직접 작성한다", "수입 관세를 미리 낸다"]]
+  ]
+ },
+ "write": {
+  "task": "바이어가 새 선크림의 HS 코드를 물어봤어요. 한국에서 쓰는 코드를 첨부 파일로 보냈다고 알리고, 현지 관세사에게 전체 코드를 확인해 달라고 부탁하는 이메일을 써 보세요.",
+  "en": "Write an email to a buyer saying you attached the HS code you use in Korea for a new sunscreen, and ask them to confirm the full code with their customs broker.",
+  "hints": ["For your reference", "HS code", "Could you check with"],
+  "model": "Dear Mr. Silva,\n\nThank you for your interest in our new sunscreen. For your reference, I have attached the HS code we use when exporting it from Korea. The last few digits and the import duty may be different in your country. Could you check with your customs broker and send us the full code by Friday? We will then add it to the commercial invoice.\n\nBest regards,\nMinsu Lee"
+ }
+}

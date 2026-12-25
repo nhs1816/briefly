@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-25",
+ "track": "ecom",
+ "theme": "Vine 리뷰 프로그램 신청",
+ "en": "Amazon Vine",
+ "words": [
+  ["enroll", "v", "등록하다, 신청하다", "Let's enroll the new serum in Vine this week.", "이번 주에 신제품 세럼을 Vine에 등록해요."],
+  ["unbiased", "adj", "편견 없는, 공정한", "Shoppers trust unbiased reviews more than ads.", "고객은 광고보다 공정한 리뷰를 더 믿어요."],
+  ["credibility", "n", "신뢰도", "Detailed reviews add credibility to a new listing.", "자세한 리뷰는 새 리스팅의 신뢰도를 높여 줘요."]
+ ],
+ "exprs": [
+  ["보고", "be eligible for ...", "…의 대상이 되다, 자격이 있다", "Our new sheet mask is eligible for the program.", ["This product is eligible ___ the review program.", "for", ["for", "with", "of"]]],
+  ["보고", "We can't guarantee that ...", "…라고 보장할 수는 없어요", "We can't guarantee that every review will be positive.", ["We can't guarantee ___ all reviewers will like it.", "that", ["that", "what", "of"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Vine Plan for the New Barrier Cream",
+  "text": "Hi all,\n\nOur new barrier cream went live last week, but it has only two reviews. I suggest we enroll it in Amazon Vine. In this program, selected reviewers receive a free unit and share their honest opinions.\n\nThe cream is eligible for Vine because our brand is registered and the listing is still new. I plan to offer 20 units from our FBA stock. There may be an enrollment fee, so I will check the exact cost before we apply.\n\nPlease remember that Vine reviews are unbiased. We can't guarantee that they will all be positive, and we must not contact the reviewers. Before we start, let's make sure the usage directions on the listing are clear.\n\nThanks,\nMinsu",
+  "gloss": {
+   "barrier cream": "장벽 크림",
+   "went live": "판매가 시작됐다, 공개됐다",
+   "registered": "등록된",
+   "enrollment fee": "등록비",
+   "usage directions": "사용 방법"
+  },
+  "qs": [
+   ["Vine을 신청하려는 이유는?", "신제품 리뷰가 두 개뿐이라서", ["신제품 리뷰가 두 개뿐이라서", "부정 리뷰를 지우려고", "FBA 재고를 모두 없애려고"]],
+   ["하면 안 되는 일은?", "리뷰어에게 연락하기", ["리뷰어에게 연락하기", "사용 방법 고치기", "등록비 확인하기"]]
+  ]
+ },
+ "write": {
+  "task": "새로 출시한 클렌징 오일을 Vine에 등록하자고 팀장에게 제안하려고 해요. 이유와 제공할 수량을 알리고, 좋은 리뷰만 나온다는 보장은 없다고 덧붙여 보세요.",
+  "en": "Write a message to your manager suggesting Vine for a new cleansing oil: give the reason, the number of units, and a note that good reviews are not guaranteed.",
+  "hints": ["enroll", "eligible for", "credibility", "We can't guarantee that"],
+  "model": "Hi Jisoo,\n\nI'd like to enroll our new cleansing oil in Amazon Vine. It is eligible for the program, and it has only three reviews so far. Offering 15 units could help us build credibility before the spring campaign. We can't guarantee that all the reviews will be positive, but honest feedback will help us improve the listing. Are you okay with this plan?\n\nThanks,\nMinsu"
+ }
+}
