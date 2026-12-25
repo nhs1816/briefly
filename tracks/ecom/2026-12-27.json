@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-27",
+ "track": "ecom",
+ "theme": "바이박스 되찾기",
+ "en": "Winning the Buy Box",
+ "words": [
+  ["Buy Box", "n", "바이박스(구매 버튼 영역)", "We lost the Buy Box to another seller last night.", "어젯밤에 다른 판매자에게 바이박스를 빼앗겼어요."],
+  ["undercut", "v", "(경쟁자보다) 더 싸게 팔다", "A reseller is undercutting our price by two dollars.", "한 리셀러가 우리보다 2달러 싸게 팔고 있어요."],
+  ["reseller", "n", "재판매업자, 리셀러", "Three resellers are listed on our product page.", "우리 상품 페이지에 리셀러 세 곳이 올라와 있어요."]
+ ],
+ "exprs": [
+  ["보고", "... dropped from A to B", "…가 A에서 B로 떨어졌어요", "Our Buy Box share dropped from 96 percent to 61 percent.", ["Our share dropped ___ 96 percent to 61 percent.", "from", ["from", "since", "between"]]],
+  ["제안", "Rather than -ing, let's ...", "…하기보다는 ~해요", "Rather than cutting the price, let's find out where they got the stock.", ["Rather than ___ the price, let's find the source first.", "cutting", ["cutting", "to cutting", "cuts"]]]
+ ],
+ "read": {
+  "kind": "Report",
+  "title": "Buy Box Loss: Peptide Ampoule 30 ml",
+  "text": "Summary\nOur Buy Box share for the peptide ampoule dropped from 96 percent to 61 percent last week. Daily sales fell by about a third, although traffic to the page stayed the same.\n\nCause\nA new reseller joined the listing on Monday and has been undercutting our price by $2.50. The seller has around 80 units and ships them directly, not through FBA.\n\nNext steps\nRather than starting a price war, we suggest running a small coupon for seven days while the reseller's stock runs out. At the same time, the sales team will check the batch codes to find out which distributor sold the units.\n\nWe will review the numbers again next Monday.",
+  "gloss": {
+   "share": "점유율",
+   "traffic": "유입, 방문 수",
+   "price war": "가격 전쟁, 출혈 경쟁",
+   "batch codes": "제조 번호",
+   "distributor": "유통업체"
+  },
+  "qs": [
+   ["매출이 떨어진 원인은?", "새 리셀러가 더 싸게 팔아서", ["새 리셀러가 더 싸게 팔아서", "페이지 방문 수가 줄어서", "FBA 재고가 떨어져서"]],
+   ["제조 번호를 확인하는 이유는?", "어느 유통업체가 물건을 넘겼는지 알려고", ["어느 유통업체가 물건을 넘겼는지 알려고", "유통기한이 지난 제품을 회수하려고", "쿠폰을 적용할 제품을 고르려고"]]
+  ]
+ },
+ "write": {
+  "task": "우리 상품의 바이박스를 리셀러에게 빼앗겼어요. 팀에 상황과 원인을 알리고, 어떻게 대응할지 짧게 제안해 보세요.",
+  "en": "Tell your team that a reseller has taken the Buy Box, explain why, and suggest what to do.",
+  "hints": ["Buy Box", "undercut", "dropped from A to B", "Rather than -ing"],
+  "model": "Hi team,\n\nWe lost the Buy Box on our toner pads yesterday. Our share dropped from 95 percent to 58 percent because a new reseller is undercutting our price by $1.50. Rather than cutting the price right away, let's run a small coupon this week and find out where the seller got the stock. I'll share an update on Friday.\n\nThanks,\nMinsu"
+ }
+}

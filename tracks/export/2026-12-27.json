@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-27",
+ "track": "export",
+ "theme": "컨테이너 적재 방식 협의",
+ "en": "Container Loads",
+ "words": [
+  ["full container load", "n", "컨테이너 단독 적재(FCL)", "A full container load is cheaper per unit.", "컨테이너를 단독으로 채우면 개당 비용이 더 저렴해요."],
+  ["cubic meter", "n", "세제곱미터(CBM)", "Your order takes up about 18 cubic meters.", "이번 주문은 부피가 약 18세제곱미터예요."],
+  ["freight forwarder", "n", "포워더, 운송 주선업체", "Our freight forwarder will contact you about the pickup.", "저희 포워더가 픽업 건으로 연락드릴 거예요."]
+ ],
+ "exprs": [
+  ["제안", "It would be more cost-effective to ...", "…하는 편이 비용 면에서 더 효율적이에요", "It would be more cost-effective to ship both orders together.", ["It would be more cost-effective to ___ both orders together.", "ship", ["ship", "shipping", "shipped"]]],
+  ["이메일", "Let us know how you would like to proceed.", "어떻게 진행하실지 알려 주세요", "Please review the two options and let us know how you would like to proceed.", ["Let us know how you would like to ___.", "proceed", ["proceed", "process", "precede"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Shipping Options for Your February Order",
+  "text": "Dear Ms. Novak,\n\nThank you for your February order. The goods take up about 20 cubic meters, which is not enough to fill a 20-foot container. We would like to suggest two options.\n\nOption 1 is to share a container with other shippers. There is no need to change your order, but unloading and sorting at the port may add about five days.\n\nOption 2 is to add around 60 cartons and book a full container load. The freight cost per carton would drop by about 15 percent, and the goods would be handled less, so the risk of damage is lower.\n\nIf you expect to reorder in March, it would be more cost-effective to choose Option 2. Please let us know how you would like to proceed by Friday.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "take up": "(공간을) 차지하다",
+   "shippers": "화주, 화물을 보내는 업체",
+   "unloading": "하역, 짐 내리기",
+   "sorting": "분류",
+   "handled": "취급되는, 다뤄지는"
+  },
+  "qs": [
+   ["다른 업체와 컨테이너를 함께 쓸 때의 단점은?", "항구에서 5일 정도 더 걸릴 수 있다", ["항구에서 5일 정도 더 걸릴 수 있다", "주문 수량을 줄여야 한다", "선급금을 더 내야 한다"]],
+   ["두 번째 방법을 고르면 달라지는 점은?", "상자당 운임이 약 15% 내려간다", ["상자당 운임이 약 15% 내려간다", "제품 단가가 15% 내려간다", "출고가 3월로 미뤄진다"]]
+  ]
+ },
+ "write": {
+  "task": "바이어의 주문량이 컨테이너 하나를 채우기에 조금 모자라요. 수량을 늘려 컨테이너를 단독으로 쓰자고 제안하고, 장점을 한 가지 이상 알려 주세요.",
+  "en": "Suggest that a buyer add some cartons to fill a container, and mention at least one benefit.",
+  "hints": ["It would be more cost-effective to", "full container load", "Let us know how you would like to proceed"],
+  "model": "Dear Mr. Silva,\n\nYour current order takes up about 22 cubic meters, so there is still some space left in the container. It would be more cost-effective to add around 40 cartons and book a full container load. This would lower the freight cost per carton and reduce the risk of damage. Please let us know how you would like to proceed.\n\nBest regards,\nMinsu Lee"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-27",
+ "track": "mkt",
+ "theme": "고객 설문 조사 만들기",
+ "en": "Customer Surveys",
+ "words": [
+  ["survey", "n", "설문 조사", "The survey takes less than three minutes.", "설문은 3분도 안 걸려요."],
+  ["respondent", "n", "응답자", "Half of the respondents found us on Instagram.", "응답자의 절반이 인스타그램에서 우리를 알게 됐어요."],
+  ["multiple-choice", "adj", "객관식의", "Most of the questions are multiple-choice.", "질문은 대부분 객관식이에요."]
+ ],
+ "exprs": [
+  ["피드백", "I'd suggest leaving out ...", "…는 빼는 게 좋겠어요", "I'd suggest leaving out the question about income.", ["I'd suggest ___ out the last question.", "leaving", ["leaving", "to leave", "left"]]],
+  ["보고", "... out of ten respondents said ...", "응답자 열 명 중 …명이 ~라고 답했어요", "Seven out of ten respondents said they check reviews first.", ["Seven ___ of ten respondents said they check reviews first.", "out", ["out", "from", "over"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Feedback on the Skincare Survey Draft",
+  "text": "Hi Yuna,\n\nThanks for the survey draft. The introduction is friendly and clear. I have three suggestions before we send it to our followers.\n\nFirst, 18 questions are too many. Most people answer on their phones, so I'd suggest leaving out anything we won't actually use. Ten questions should be enough.\n\nSecond, question 4 is a leading question. \"How much do you love our new cream?\" assumes that people like it. Let's ask, \"How would you rate our new cream?\" instead.\n\nThird, please make most of the questions multiple-choice and keep only one open-ended question at the end.\n\nWe'll offer a 10 percent discount code to everyone who completes it. Could you send me the revised version by Wednesday?\n\nThanks,\nMinsu",
+  "gloss": {
+   "leading question": "답을 유도하는 질문",
+   "assumes": "(사실이라고) 가정하다",
+   "rate": "평가하다, 점수를 매기다",
+   "open-ended": "주관식의, 자유롭게 답하는",
+   "completes": "끝까지 마치다"
+  },
+  "qs": [
+   ["4번 질문의 문제는?", "고객이 크림을 좋아한다고 전제한다", ["고객이 크림을 좋아한다고 전제한다", "객관식 보기가 너무 많다", "개인 정보를 묻는다"]],
+   ["설문을 끝까지 마친 사람이 받는 것은?", "10% 할인 코드", ["10% 할인 코드", "신제품 크림 샘플", "무료 배송 쿠폰"]]
+  ]
+ },
+ "write": {
+  "task": "팔로워에게 짧은 설문 참여를 부탁하는 인스타그램 게시물을 써 보세요. 걸리는 시간과 참여 혜택을 꼭 넣어 주세요.",
+  "en": "Write an Instagram post asking followers to take a short survey, including how long it takes and what they get.",
+  "hints": ["survey", "multiple-choice", "It takes less than ..."],
+  "model": "We want to hear from you! What should our next sunscreen feel like? Take our short survey and help us decide. It takes less than two minutes, and all the questions are multiple-choice. Everyone who completes it will get a 10 percent discount code. Tap the link in our bio to join before Sunday."
+ }
+}

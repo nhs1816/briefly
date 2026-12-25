@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-27",
+ "theme": "신입 사원 온보딩",
+ "en": "Onboarding",
+ "words": [
+  ["onboarding", "n", "신입 적응 교육, 온보딩", "Our onboarding process takes two weeks.", "우리 회사 온보딩 과정은 2주 걸려요."],
+  ["orientation", "n", "오리엔테이션, 첫 안내 교육", "Orientation starts at nine in the main conference room.", "오리엔테이션은 9시에 대회의실에서 시작해요."],
+  ["mentor", "n", "멘토, 업무를 돕는 선배", "Each new hire is paired with a mentor.", "신입 사원마다 멘토가 한 명씩 정해져요."],
+  ["probation", "n", "수습 기간", "She will be on probation for three months.", "그분은 석 달 동안 수습 기간이에요."],
+  ["get the hang of", "phr", "요령을 익히다, 감을 잡다", "You'll get the hang of the system in a few days.", "며칠이면 시스템에 감을 잡으실 거예요."]
+ ],
+ "exprs": [
+  ["인사", "Welcome aboard!", "입사를 환영해요!", "Welcome aboard! We're so glad to have you on the team.", ["Welcome ___! We're so glad to have you on the team.", "aboard", ["aboard", "abroad", "board"]]],
+  ["안내", "Don't hesitate to ...", "주저하지 말고 …하세요", "Don't hesitate to ask me if anything is unclear.", ["Don't ___ to ask me if anything is unclear.", "hesitate", ["hesitate", "doubt", "mind"]]],
+  ["대화", "It takes a while to get used to ...", "…에 익숙해지려면 시간이 좀 걸려요", "It takes a while to get used to the new system.", ["It takes a while to get ___ to the new system.", "used", ["used", "using", "use"]]]
+ ],
+ "listen": {
+  "title": "첫 출근 날의 대화",
+  "lines": [
+   ["A", "Good morning, Daniel. Welcome aboard! I'm Sora, your mentor."],
+   ["B", "Nice to meet you, Sora. I'm excited, but a little nervous."],
+   ["A", "That's normal. This morning you have orientation, and then we'll have lunch with the team."],
+   ["B", "Sounds great. Will I get my laptop today?"],
+   ["A", "Yes, the IT team will bring it to your desk at two."],
+   ["B", "Good. I've never used your sales system before, though."],
+   ["A", "Don't worry. You'll get the hang of it quickly."]
+  ],
+  "qs": [
+   ["Daniel이 점심 전에 할 일은?", "오리엔테이션 참석", ["오리엔테이션 참석", "노트북 받기", "판매 시스템 교육"]],
+   ["노트북은 어떻게 받나요?", "IT팀이 2시에 자리로 가져다준다", ["IT팀이 2시에 자리로 가져다준다", "Sora가 점심 때 전해 준다", "Daniel이 IT팀에 가서 받는다"]]
+  ],
+  "dict": "You'll get the hang of it quickly."
+ },
+ "read": {
+  "kind": "Email",
+  "title": "Your First Week at Brightleaf",
+  "text": "Hi Daniel,\n\nWelcome aboard! We are happy to have you on the sales team. Here is what to expect during your first week.\n\nOn Monday, please come to the front desk by 9 a.m. and bring a photo ID. HR will give you an employee card and help you complete the paperwork. Orientation will run until noon.\n\nFrom Tuesday to Thursday, you will shadow your mentor, Sora Kim. You will join her client calls and learn how we handle orders. On Friday afternoon, we will have a short one-on-one meeting to talk about how your week went.\n\nIt takes a while to get used to a new workplace, so please don't feel pressured to learn everything at once. If you have any questions before Monday, don't hesitate to email me.\n\nBest regards,\nMinsu",
+  "gloss": {
+   "photo ID": "사진이 있는 신분증",
+   "paperwork": "서류 작업",
+   "shadow": "따라다니며 일을 배우다",
+   "one-on-one": "일대일의",
+   "pressured": "부담을 느끼는"
+  },
+  "qs": [
+   ["월요일에 가져와야 하는 것은?", "사진이 있는 신분증", ["사진이 있는 신분증", "사원증", "개인 노트북"]],
+   ["화요일부터 목요일까지 Daniel이 하는 일은?", "멘토를 따라다니며 업무를 배운다", ["멘토를 따라다니며 업무를 배운다", "혼자 고객 주문을 처리한다", "인사팀에서 서류를 정리한다"]]
+  ]
+ },
+ "write": {
+  "task": "다음 주 월요일에 새 팀원 Emma가 첫 출근을 해요. 환영 인사와 함께 첫날 일정을 알려 주고, 궁금한 점은 편하게 물어보라는 이메일을 써 보세요.",
+  "en": "Write a welcome email to Emma, a new team member who starts next Monday, with her first-day schedule and an offer to answer questions.",
+  "hints": ["Welcome aboard!", "orientation", "mentor", "Don't hesitate to"],
+  "model": "Hi Emma,\n\nWelcome aboard! We're excited to have you on our team. On Monday, please come to the front desk by nine. Orientation will take most of the morning, and then you'll have lunch with the team. In the afternoon, your mentor, Jisoo, will help you set up your computer. If you have any questions before then, don't hesitate to contact me.\n\nBest regards,\nMinsu"
+ }
+}
