@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-28",
+ "track": "export",
+ "theme": "통관 보류 대응",
+ "en": "Customs Holds",
+ "words": [
+  [
+   "customs hold",
+   "n",
+   "통관 보류",
+   "The shipment is under a customs hold in Rotterdam.",
+   "화물이 로테르담에서 통관 보류 상태예요."
+  ],
+  [
+   "release",
+   "v",
+   "(보류된 화물을) 반출 허가하다, 풀어 주다",
+   "Customs will release the goods once the papers are checked.",
+   "서류 확인이 끝나면 세관이 화물을 풀어 줄 거예요."
+  ],
+  [
+   "storage fee",
+   "n",
+   "보관료",
+   "Storage fees are charged for each extra day at the port.",
+   "항구에 하루 더 있을 때마다 보관료가 붙어요."
+  ]
+ ],
+ "exprs": [
+  [
+   "상황 설명",
+   "be held at customs",
+   "세관에 묶여 있다",
+   "Our order is being held at customs because a document is missing.",
+   [
+    "The shipment is being held ___ customs.",
+    "at",
+    [
+     "at",
+     "to",
+     "of"
+    ]
+   ]
+  ],
+  [
+   "약속",
+   "as soon as we receive ...",
+   "…를 받는 대로",
+   "We will send you an update as soon as we receive a reply.",
+   [
+    "We will update you as ___ as we receive a reply.",
+    "soon",
+    [
+     "soon",
+     "sooner",
+     "soonest"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Customs Hold on Your December Order",
+  "text": "Dear Mr. Novak,\n\nThank you for letting us know that the December order is being held at customs. We understand that the officer has asked for the full ingredient list of the two ampoules.\n\nPlease find the ingredient lists attached. We have also included the safety data for both products in case customs asks for it.\n\nCould you forward these files to your customs broker today? A quick reply should help keep storage fees low. If customs needs a signed original, we will send it by courier as soon as we receive your message.\n\nWe are sorry for the trouble and will stay in close contact until the goods are released.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "officer": "(세관) 담당관",
+   "ampoules": "앰플",
+   "in case": "…할 경우에 대비해",
+   "customs broker": "관세사, 통관 대행인",
+   "signed original": "서명된 원본"
+  },
+  "qs": [
+   [
+    "세관이 요청한 자료는?",
+    "앰플 2종의 전성분표",
+    [
+     "앰플 2종의 전성분표",
+     "12월 주문의 인보이스",
+     "제품 샘플"
+    ]
+   ],
+   [
+    "Novak 씨가 오늘 해 주어야 할 일은?",
+    "파일을 관세사에게 전달한다",
+    [
+     "파일을 관세사에게 전달한다",
+     "보관료를 송금한다",
+     "서명한 원본을 특송으로 보낸다"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "바이어가 화물이 세관에 묶여 있다고 연락했어요. 요청받은 서류를 첨부했다고 알리고, 관세사에게 전달해 달라고 부탁하는 답장을 써 보세요.",
+  "en": "Reply to a buyer whose shipment is held at customs: say you attached the requested document and ask them to forward it to their broker.",
+  "hints": [
+   "be held at customs",
+   "as soon as we receive",
+   "storage fee"
+  ],
+  "model": "Dear Ms. Silva,\n\nWe are sorry to hear that the shipment is being held at customs. I have attached the ingredient list that the officer requested. Could you forward it to your customs broker today so that we can avoid extra storage fees? If anything else is needed, we will send it as soon as we receive your message.\n\nBest regards,\nMinsu Lee"
+ }
+}

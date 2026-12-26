@@ -1,0 +1,181 @@
+{
+ "date": "2026-12-28",
+ "theme": "새해 인사 메일 보내기",
+ "en": "New Year Greetings",
+ "words": [
+  [
+   "prosperous",
+   "adj",
+   "번창하는, 번영하는",
+   "We wish you a happy and prosperous new year.",
+   "행복하고 번창하는 새해 되시길 바라요."
+  ],
+  [
+   "upcoming",
+   "adj",
+   "다가오는, 곧 있을",
+   "We have several projects planned for the upcoming year.",
+   "다가오는 해에 여러 프로젝트를 계획하고 있어요."
+  ],
+  [
+   "collaboration",
+   "n",
+   "협업, 협력",
+   "Our collaboration with your team went very smoothly.",
+   "귀사 팀과의 협업은 아주 순조로웠어요."
+  ],
+  [
+   "fruitful",
+   "adj",
+   "결실이 있는, 성과가 좋은",
+   "It has been a fruitful year for both companies.",
+   "두 회사 모두에게 결실이 있는 한 해였어요."
+  ],
+  [
+   "strengthen",
+   "v",
+   "강화하다, 더 튼튼하게 하다",
+   "We hope to strengthen our relationship next year.",
+   "내년에는 관계를 더 단단히 다지고 싶어요."
+  ]
+ ],
+ "exprs": [
+  [
+   "인사",
+   "Best wishes for the new year.",
+   "새해 복 많이 받으세요.",
+   "Best wishes for the new year to you and your family.",
+   [
+    "Best ___ for the new year!",
+    "wishes",
+    [
+     "wishes",
+     "wish",
+     "wishing"
+    ]
+   ]
+  ],
+  [
+   "이메일",
+   "Thank you for your continued support.",
+   "변함없는 지원에 감사드려요.",
+   "Thank you for your continued support throughout the year.",
+   [
+    "Thank you for your ___ support this year.",
+    "continued",
+    [
+     "continued",
+     "continue",
+     "continuously"
+    ]
+   ]
+  ],
+  [
+   "인사",
+   "Here's to ...",
+   "…을 위하여, …을 기원하며",
+   "Here's to another great year together!",
+   [
+    "___ to another great year together!",
+    "Here's",
+    [
+     "Here's",
+     "There's",
+     "It's"
+    ]
+   ]
+  ]
+ ],
+ "listen": {
+  "title": "거래처에 보낼 새해 인사",
+  "lines": [
+   [
+    "A",
+    "Have you sent the New Year greetings to our clients yet?"
+   ],
+   [
+    "B",
+    "Not yet. I'm still working on the message. Should I send one email to everyone?"
+   ],
+   [
+    "A",
+    "I'd write a short personal note to our key clients. It makes a big difference."
+   ],
+   [
+    "B",
+    "Good idea. I could mention the projects we worked on together."
+   ],
+   [
+    "A",
+    "Exactly. Just keep it short and warm."
+   ],
+   [
+    "B",
+    "Okay. I'll send them out on Wednesday, before everyone leaves for the holiday."
+   ]
+  ],
+  "qs": [
+   [
+    "A가 주요 고객에게 권한 방법은?",
+    "짧은 개인 메시지를 쓴다",
+    [
+     "짧은 개인 메시지를 쓴다",
+     "모두에게 같은 메일을 보낸다",
+     "선물과 카드를 보낸다"
+    ]
+   ],
+   [
+    "B는 인사를 언제 보내나요?",
+    "수요일",
+    [
+     "수요일",
+     "금요일",
+     "연휴가 끝난 뒤"
+    ]
+   ]
+  ],
+  "dict": "Just keep it short and warm."
+ },
+ "read": {
+  "kind": "Email",
+  "title": "Happy New Year from All of Us",
+  "text": "Dear Ms. Carter,\n\nAs the year comes to a close, I would like to thank you for your continued support. It has been a fruitful year for both of our teams, and launching the new product line together was a real highlight for us.\n\nWe are already looking forward to the upcoming year. In January, we will share our new project plan with you, and we would love to hear your ideas before we finalize it. We hope this will strengthen our collaboration even further.\n\nPlease note that our office will be closed on January 1 and will reopen on January 4.\n\nBest wishes to you and your team for a happy, healthy, and prosperous new year.\n\nWarm regards,\nMinsu",
+  "gloss": {
+   "comes to a close": "끝나 가다, 마무리되다",
+   "highlight": "가장 좋았던 순간",
+   "finalize": "확정하다",
+   "even further": "한층 더",
+   "reopen": "다시 문을 열다"
+  },
+  "qs": [
+   [
+    "Minsu가 올해 가장 좋았던 일로 꼽은 것은?",
+    "함께 새 제품 라인을 출시한 것",
+    [
+     "함께 새 제품 라인을 출시한 것",
+     "새 사무실로 이사한 것",
+     "새 팀원을 채용한 것"
+    ]
+   ],
+   [
+    "1월에 Minsu의 팀이 하려는 일은?",
+    "새 프로젝트 계획을 공유한다",
+    [
+     "새 프로젝트 계획을 공유한다",
+     "가격표를 새로 보낸다",
+     "Carter 씨의 사무실을 방문한다"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "한 해 동안 함께 일한 해외 거래처 담당자에게 새해 인사 메일을 보내려고 해요. 올해에 대한 감사, 함께한 일 한 가지, 새해 인사를 담아 짧게 써 보세요.",
+  "en": "Write a short New Year email to an overseas business partner, thanking them for this year and mentioning one thing you did together.",
+  "hints": [
+   "Thank you for your continued support",
+   "fruitful",
+   "Best wishes for the new year"
+  ],
+  "model": "Dear Mr. Evans,\n\nThank you for your continued support this year. It was a pleasure working with you on the spring campaign, and it has been a fruitful year for our team.\n\nWe look forward to an even stronger collaboration in the upcoming year. Best wishes for the new year to you and your family.\n\nWarm regards,\nMinsu"
+ }
+}

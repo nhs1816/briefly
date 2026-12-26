@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-28",
+ "track": "mkt",
+ "theme": "제휴 링크 프로그램 안내",
+ "en": "Affiliate Program",
+ "words": [
+  [
+   "affiliate",
+   "n",
+   "제휴 파트너",
+   "Our affiliates share a personal link with their followers.",
+   "제휴 파트너는 팔로워에게 개인 링크를 공유해요."
+  ],
+  [
+   "discount code",
+   "n",
+   "할인 코드",
+   "Each creator gets a unique discount code.",
+   "크리에이터마다 고유한 할인 코드를 받아요."
+  ],
+  [
+   "earnings",
+   "n",
+   "수익, 번 돈",
+   "You can check your earnings on the dashboard.",
+   "수익은 대시보드에서 확인할 수 있어요."
+  ]
+ ],
+ "exprs": [
+  [
+   "제안",
+   "earn ... on every sale",
+   "판매가 일어날 때마다 …를 벌다",
+   "You'll earn 10% on every sale made through your link.",
+   [
+    "You'll earn 10% ___ every sale.",
+    "on",
+    [
+     "on",
+     "at",
+     "to"
+    ]
+   ]
+  ],
+  [
+   "설명",
+   "The more ..., the more ...",
+   "…할수록 더 …하다",
+   "The more you share, the more you earn.",
+   [
+    "The more you share, the ___ you earn.",
+    "more",
+    [
+     "more",
+     "most",
+     "much"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Guide",
+  "title": "How Our Affiliate Program Works",
+  "text": "Welcome to our affiliate program! Here is how it works.\n\nFirst, you will receive a personal link and a discount code. Your followers get 15% off with the code, and you earn 10% on every sale made through your link.\n\nSecond, you can share the link in your posts, stories, or bio. Please label every post clearly as an ad or a paid partnership. Your followers should know that you may earn money from the link.\n\nThird, you can check your clicks and earnings on the dashboard at any time. We pay on the 15th of each month for the previous month's sales.\n\nPlease do not post your code on coupon sites. It is only for your own followers.",
+  "gloss": {
+   "bio": "프로필 소개란",
+   "label": "표시하다",
+   "paid partnership": "유료 협업(광고)",
+   "previous": "이전의",
+   "coupon sites": "쿠폰 공유 사이트"
+  },
+  "qs": [
+   [
+    "제휴 파트너는 판매당 얼마를 받나요?",
+    "판매 금액의 10%",
+    [
+     "판매 금액의 10%",
+     "판매 금액의 15%",
+     "매달 정해진 금액"
+    ]
+   ],
+   [
+    "제휴 파트너가 하면 안 되는 일은?",
+    "쿠폰 사이트에 코드를 올리는 것",
+    [
+     "쿠폰 사이트에 코드를 올리는 것",
+     "스토리에 링크를 공유하는 것",
+     "게시물에 광고라고 표시하는 것"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "예전에 협업한 크리에이터에게 제휴 프로그램 참여를 제안하는 DM을 써 보세요. 팔로워 할인과 크리에이터 수익을 함께 알려 주세요.",
+  "en": "Write a DM inviting a past creator partner to join your affiliate program, mentioning the follower discount and what they can earn.",
+  "hints": [
+   "affiliate",
+   "discount code",
+   "earn ... on every sale"
+  ],
+  "model": "Hi Chloe! We loved working with you on our cushion launch. We're starting an affiliate program next month and would love to have you join. Your followers would get 15% off with your own discount code, and you'd earn 10% on every sale made through your link. Would you like me to send you the details?"
+ }
+}

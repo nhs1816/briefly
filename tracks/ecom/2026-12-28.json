@@ -1,0 +1,103 @@
+{
+ "date": "2026-12-28",
+ "track": "ecom",
+ "theme": "위험물(Hazmat) 심사 대응",
+ "en": "Hazmat Review",
+ "words": [
+  [
+   "hazmat",
+   "n",
+   "위험물",
+   "Our new toner is under hazmat review.",
+   "저희 새 토너가 위험물 심사 중이에요."
+  ],
+  [
+   "flammable",
+   "adj",
+   "불에 잘 타는, 인화성의",
+   "Products with a lot of alcohol may be flammable.",
+   "알코올이 많이 든 제품은 인화성이 있을 수 있어요."
+  ],
+  [
+   "safety data sheet",
+   "n",
+   "물질안전보건자료(SDS)",
+   "Please upload the safety data sheet for this product.",
+   "이 제품의 물질안전보건자료를 올려 주세요."
+  ]
+ ],
+ "exprs": [
+  [
+   "보고",
+   "be flagged as ...",
+   "…로 분류(표시)되다",
+   "The toner was flagged as a possible dangerous good.",
+   [
+    "The toner was flagged ___ a possible dangerous good.",
+    "as",
+    [
+     "as",
+     "to",
+     "by"
+    ]
+   ]
+  ],
+  [
+   "대안",
+   "in the meantime",
+   "그동안, 그사이에",
+   "In the meantime, we will keep the ads paused.",
+   [
+    "The review is not finished. In the ___, let's pause the ads.",
+    "meantime",
+    [
+     "meantime",
+     "timeline",
+     "sometime"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Toner Under Hazmat Review",
+  "text": "Hi all,\n\nOur new toner was flagged as a possible dangerous good yesterday, so we cannot send it to FBA until the review is finished. The main reason seems to be the alcohol in the formula, which may make the product flammable.\n\nHere is the plan:\n\n1. The lab will send us the latest safety data sheet by Tuesday.\n2. Jina will check that the product name on the sheet matches our listing, and then upload it to Seller Central.\n3. In the meantime, we will ship orders from our own warehouse and keep the ads paused.\n\nThe review can take several business days, so please do not promise customers a delivery date yet.\n\nThanks,\nMinsu",
+  "gloss": {
+   "dangerous good": "위험물",
+   "formula": "제형, 배합",
+   "matches": "일치하다",
+   "warehouse": "창고",
+   "business days": "영업일"
+  },
+  "qs": [
+   [
+    "토너가 심사 대상이 된 주된 이유로 보이는 것은?",
+    "제형에 든 알코올",
+    [
+     "제형에 든 알코올",
+     "잘못된 상품 이미지",
+     "파손된 용기"
+    ]
+   ],
+   [
+    "심사가 끝날 때까지 주문은 어떻게 처리하나요?",
+    "자체 창고에서 발송한다",
+    [
+     "자체 창고에서 발송한다",
+     "모두 취소한다",
+     "FBA에서 발송한다"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "신제품이 위험물로 분류되어 FBA에 보낼 수 없어요. 셀러 지원팀에 물질안전보건자료를 올렸다고 알리고, 추가로 필요한 서류가 있는지 묻는 메시지를 써 보세요.",
+  "en": "Write to Seller Support saying you uploaded the safety data sheet for a flagged product and ask if any other document is needed.",
+  "hints": [
+   "be flagged as",
+   "safety data sheet",
+   "in the meantime"
+  ],
+  "model": "Hello,\n\nOur facial toner was flagged as a possible dangerous good last week. We have uploaded the latest safety data sheet for your review. Could you let us know if you need any other documents and how long the review may take? In the meantime, we will hold our FBA shipment.\n\nThank you,\nMinsu"
+ }
+}

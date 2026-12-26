@@ -47,5 +47,6 @@
  {"date": "2026-12-24", "theme": "다른 의견 말하기", "en": "Disagreeing Politely", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-25", "theme": "연휴 이야기 나누기", "en": "Holiday Chat", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-26", "theme": "업무 인수인계", "en": "Handovers", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
- {"date": "2026-12-27", "theme": "신입 사원 온보딩", "en": "Onboarding", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
+ {"date": "2026-12-27", "theme": "신입 사원 온보딩", "en": "Onboarding", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
+ {"date": "2026-12-28", "theme": "새해 인사 메일 보내기", "en": "New Year Greetings", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
 ]
