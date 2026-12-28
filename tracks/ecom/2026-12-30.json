@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-30",
+ "track": "ecom",
+ "theme": "정기구독 할인 설정",
+ "en": "Subscribe & Save",
+ "words": [
+  ["subscription", "n", "(정기) 구독", "Customers can cancel their subscription at any time.", "고객은 언제든지 구독을 취소할 수 있어요."],
+  ["recurring", "adj", "반복되는, 정기적인", "Subscriptions bring in recurring sales every month.", "구독은 매달 반복되는 매출을 가져와요."],
+  ["retention", "n", "(고객) 유지", "Better retention means we can spend less on ads.", "고객이 더 잘 유지되면 광고비를 줄일 수 있어요."]
+ ],
+ "exprs": [
+  ["제안", "It makes sense to ...", "…하는 것이 합리적이에요", "It makes sense to start with products people use every day.", ["It makes ___ to start with our best sellers.", "sense", ["sense", "reason", "logic"]]],
+  ["설명", "on a regular basis", "정기적으로", "Many customers buy our cleanser on a regular basis.", ["Many customers buy our cleanser on a regular ___.", "basis", ["basis", "habit", "time"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Subscribe & Save Plan for January",
+  "text": "Hi team,\n\nStarting in January, I suggest we offer Subscribe & Save on three products: the daily cleanser, the toner, and the cotton pads. Customers already buy these on a regular basis, so it makes sense to start there.\n\nWe would fund a 10% discount for subscribers. That lowers our profit on each unit, but recurring orders should make demand easier to predict. They should also improve customer retention.\n\nOne risk is running out of stock. If we miss a scheduled delivery, subscribers may cancel. For that reason, we should keep at least eight weeks of inventory for each item.\n\nI'll review the number of new subscribers after 60 days, and then we can decide whether to add the ampoule.\n\nMinsu",
+  "gloss": {
+   "fund": "(비용을) 부담하다",
+   "demand": "수요",
+   "predict": "예측하다",
+   "scheduled": "예정된",
+   "inventory": "재고",
+   "ampoule": "앰플"
+  },
+  "qs": [
+   ["재고를 8주분 이상 두자고 한 이유는?", "배송을 못 하면 구독을 취소할 수 있어서", ["배송을 못 하면 구독을 취소할 수 있어서", "많이 입고하면 수수료가 싸져서", "1월에 가격을 올릴 예정이라서"]],
+   ["60일 뒤에 결정할 일은?", "앰플도 추가할지", ["앰플도 추가할지", "할인율을 없앨지", "화장솜 판매를 멈출지"]]
+  ]
+ },
+ "write": {
+  "task": "토너에 정기구독 할인을 적용하자고 팀에 제안하는 짧은 메시지를 써 보세요. 이유 한 가지와 할인율을 함께 적어요.",
+  "en": "Write a short message to your team proposing a subscription discount on the toner, with one reason and the discount rate.",
+  "hints": ["It makes sense to", "on a regular basis", "retention"],
+  "model": "Hi team,\n\nI'd like to propose a 10% subscription discount on our toner. Many customers already buy it on a regular basis, so it makes sense to offer them an easier way to reorder. This should improve retention and give us steady recurring sales. If everyone agrees, I'll set it up next Monday.\n\nMinsu"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-30",
+ "track": "mkt",
+ "theme": "월간 콘텐츠 캘린더 짜기",
+ "en": "Content Calendar",
+ "words": [
+  ["content calendar", "n", "콘텐츠 일정표", "I've shared the content calendar for January.", "1월 콘텐츠 일정표를 공유했어요."],
+  ["cadence", "n", "(게시) 주기, 빈도", "A cadence of four posts a week is realistic for us.", "일주일에 네 번 올리는 주기가 우리에게 현실적이에요."],
+  ["evergreen", "adj", "유행을 타지 않는", "Evergreen posts, such as skincare basics, work all year round.", "스킨케어 기초 같은 유행 안 타는 게시물은 1년 내내 통해요."]
+ ],
+ "exprs": [
+  ["계획", "leave room for ...", "…할 여지를 남겨 두다", "Let's leave room for trending topics.", ["Don't fill every slot. Let's leave ___ for trending topics.", "room", ["room", "seat", "area"]]],
+  ["요청", "at least ... in advance", "최소 … 전에 미리", "Please send me your drafts at least one week in advance.", ["Please send me your drafts at least one week in ___.", "advance", ["advance", "early", "front"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "January Content Calendar",
+  "text": "Hi all,\n\nThe content calendar for January is ready for your review. Here are the main points.\n\nWe will keep a cadence of four posts a week: two short videos, one carousel, and one customer review. The first two weeks will focus on dry winter skin, and the last two weeks will build up to our new serum.\n\nAbout half of the posts are evergreen, so we can move them around if something urgent comes up. I have also left Fridays open to leave room for trending topics.\n\nPlease submit your drafts at least five working days in advance. Last month, several captions arrived on the day of posting, and we had no time to check the ingredient claims.\n\nThanks,\nMinsu",
+  "gloss": {
+   "carousel": "여러 장을 넘겨 보는 게시물",
+   "build up to": "…를 향해 분위기를 쌓아 가다",
+   "comes up": "(일이) 생기다",
+   "captions": "게시물 글, 캡션",
+   "ingredient claims": "성분 관련 광고 문구"
+  },
+  "qs": [
+   ["금요일을 비워 둔 이유는?", "유행하는 주제를 다루려고", ["유행하는 주제를 다루려고", "팀 회의를 하려고", "고객 후기를 올리려고"]],
+   ["지난달에 있었던 문제는?", "캡션이 게시 당일에 들어왔다", ["캡션이 게시 당일에 들어왔다", "영상 조회수가 떨어졌다", "세럼 출시가 미뤄졌다"]]
+  ]
+ },
+ "write": {
+  "task": "다음 달 콘텐츠 일정표를 팀에 공유하는 짧은 메시지를 써 보세요. 게시 주기와 초안 마감 기준을 함께 알려요.",
+  "en": "Write a short message sharing next month's content calendar, including how often you will post and when drafts are due.",
+  "hints": ["content calendar", "at least ... in advance", "leave room for"],
+  "model": "Hi team,\n\nI've just shared the content calendar for February. We'll post three times a week, with a mix of short videos and evergreen skincare tips. I kept one slot open each week to leave room for trending topics. Please send me your drafts at least five days in advance so we have time to review them.\n\nThanks,\nMinsu"
+ }
+}

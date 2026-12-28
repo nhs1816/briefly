@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-30",
+ "theme": "동료와 점심 약속 잡기",
+ "en": "Lunch Plans",
+ "words": [
+  ["grab a bite", "phr", "간단히 먹다", "Do you want to grab a bite before the meeting?", "회의 전에 간단히 뭐 좀 먹을래요?"],
+  ["craving", "n", "(특정 음식이) 몹시 당김", "I have a craving for something spicy today.", "오늘은 매운 게 정말 당겨요."],
+  ["portion", "n", "(음식의) 1인분, 양", "The portions there are big enough to share.", "거기는 양이 많아서 나눠 먹어도 돼요."],
+  ["split the bill", "phr", "각자 나눠 내다", "Let's split the bill this time.", "이번에는 나눠서 내요."],
+  ["regular", "n", "단골손님", "Our team members are regulars at that noodle place.", "우리 팀원들은 그 국숫집 단골이에요."]
+ ],
+ "exprs": [
+  ["제안", "I could go for ...", "…를 먹고 싶어요, …가 당겨요", "I could go for some hot soup today.", ["It's freezing outside. I could ___ for some hot soup.", "go", ["go", "eat", "want"]]],
+  ["거절", "Can I take a rain check?", "다음으로 미뤄도 될까요?", "I have a deadline today. Can I take a rain check?", ["I'm busy today. Can I take a ___ check?", "rain", ["rain", "snow", "lunch"]]],
+  ["계산", "It's on me.", "제가 살게요", "You helped me a lot this week, so lunch is on me.", ["Put your wallet away. Lunch is ___ me today.", "on", ["on", "by", "at"]]]
+ ],
+ "listen": {
+  "title": "점심 메뉴 정하기",
+  "lines": [
+   ["A", "Hey, Grace. Do you want to grab a bite around noon?"],
+   ["B", "Sure. What are you in the mood for?"],
+   ["A", "It's cold today, so I could go for some noodle soup."],
+   ["B", "Sounds great. How about the new place across the street?"],
+   ["A", "I heard there's always a long line. Should we leave a little early?"],
+   ["B", "Good idea. Let's meet in the lobby at eleven forty."],
+   ["A", "Perfect. And lunch is on me today. You really saved me with that report."]
+  ],
+  "qs": [
+   ["두 사람이 일찍 나가기로 한 이유는?", "식당 줄이 길다고 해서", ["식당 줄이 길다고 해서", "식당이 회사에서 멀어서", "오후 회의가 일찍 시작해서"]],
+   ["점심값은 누가 내나요?", "먼저 점심을 제안한 사람", ["먼저 점심을 제안한 사람", "Grace", "두 사람이 나눠서"]]
+  ],
+  "dict": "Should we leave a little early?"
+ },
+ "read": {
+  "kind": "Email",
+  "title": "Team Lunch This Thursday",
+  "text": "Hi everyone,\n\nIt has been a while since we all ate together, so I'd like to organize a team lunch this Thursday at 12:15.\n\nI'm thinking of the Korean restaurant on the corner of Mill Street. Some of us are regulars there, and the portions are generous. They also have several vegetarian dishes. If you have any food allergies, please let me know in advance so that I can tell the restaurant.\n\nThe place fills up quickly at lunchtime, so I need to book a table by tomorrow. Please reply by 5 p.m. today if you can make it.\n\nThere is no need to split the bill. The company will cover the meal from our team budget.\n\nIf you can't join us this time, don't worry. We are planning another lunch next month.\n\nBest,\nMinsu",
+  "gloss": {
+   "organize": "준비하다, 주선하다",
+   "generous": "(양이) 넉넉한",
+   "vegetarian": "채식의",
+   "in advance": "미리",
+   "fills up": "자리가 다 차다",
+   "make it": "참석하다, 시간 맞춰 가다"
+  },
+  "qs": [
+   ["오늘 오후 5시까지 해야 할 일은?", "참석할 수 있으면 답장하기", ["참석할 수 있으면 답장하기", "식당에 직접 예약하기", "먹을 메뉴 고르기"]],
+   ["식사 비용은 어떻게 하나요?", "회사가 팀 예산으로 낸다", ["회사가 팀 예산으로 낸다", "각자 나눠서 낸다", "Minsu가 개인적으로 낸다"]]
+  ]
+ },
+ "write": {
+  "task": "동료가 오늘 점심을 같이 먹자고 했는데 마감이 있어서 어려워요. 고맙다고 하고, 다음으로 미루면서 다른 날을 제안하는 짧은 메시지를 써 보세요.",
+  "en": "Write a short message turning down a lunch invitation politely and suggesting another day.",
+  "hints": ["take a rain check", "grab a bite", "on me"],
+  "model": "Hi Grace,\n\nThanks for asking me to lunch. I'd love to join you, but I have a report due at two today. Can I take a rain check? I'm free on Thursday or Friday, so maybe we could grab a bite then. I could go for some noodles at that new place. Lunch is on me!\n\nMinsu"
+ }
+}

@@ -49,5 +49,6 @@
  {"date": "2026-12-26", "theme": "업무 인수인계", "en": "Handovers", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-27", "theme": "신입 사원 온보딩", "en": "Onboarding", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-28", "theme": "새해 인사 메일 보내기", "en": "New Year Greetings", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
- {"date": "2026-12-29", "theme": "아파서 쉰다고 알리기", "en": "Calling in Sick", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
+ {"date": "2026-12-29", "theme": "아파서 쉰다고 알리기", "en": "Calling in Sick", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
+ {"date": "2026-12-30", "theme": "동료와 점심 약속 잡기", "en": "Lunch Plans", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
 ]
