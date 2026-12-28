@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-29",
+ "track": "export",
+ "theme": "대리점 직원 제품 교육 제안",
+ "en": "Distributor Training",
+ "words": [
+  ["webinar", "n", "웨비나, 온라인 세미나", "We will host a webinar for your sales team in January.", "1월에 귀사 영업팀을 위한 웨비나를 열 예정이에요."],
+  ["key ingredient", "n", "핵심 성분", "The key ingredient in this serum is peptide.", "이 세럼의 핵심 성분은 펩타이드예요."],
+  ["selling point", "n", "판매 포인트, 장점", "Its main selling point is the lightweight texture.", "가장 큰 판매 포인트는 가벼운 제형이에요."]
+ ],
+ "exprs": [
+  ["제안", "We would like to offer ...", "…를 제공해 드리고 싶습니다", "We would like to offer your staff a free online training session.", ["We would like to ___ your staff a free training session.", "offer", ["offer", "suggest", "explain"]]],
+  ["일정", "at a time that suits you", "편하신 시간에", "We can hold the session at a time that suits you.", ["We can hold the session at a time that ___ you.", "suits", ["suits", "agrees", "matches"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Free Product Training for Your Team",
+  "text": "Dear Ms. Novak,\n\nThank you for placing your first order of our peptide serum line. To help your team sell with confidence, we would like to offer a free one-hour webinar in January.\n\nThe session will cover the key ingredients, the correct order of use, and the main selling points for each product. We will also leave twenty minutes for questions. After the webinar, your staff will receive the slides and a one-page product guide in English.\n\nWe can hold the session at a time that suits you, but please keep the eight-hour time difference in mind. Could you let us know your preferred date and the number of participants by January 8?\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "with confidence": "자신 있게",
+   "order of use": "사용 순서",
+   "time difference": "시차",
+   "preferred": "선호하는, 원하는",
+   "participants": "참가자"
+  },
+  "qs": [
+   ["웨비나가 끝난 뒤 직원들이 받는 것은?", "발표 자료와 한 장짜리 제품 안내서", ["발표 자료와 한 장짜리 제품 안내서", "무료 세럼 샘플", "교육 수료증"]],
+   ["Novak 씨가 1월 8일까지 알려 줄 것은?", "원하는 날짜와 참가 인원", ["원하는 날짜와 참가 인원", "추가 주문 수량", "제품별 판매 가격"]]
+  ]
+ },
+ "write": {
+  "task": "해외 대리점 직원들이 신제품 크림을 잘 설명할 수 있도록 온라인 교육을 제안하는 이메일을 써 보세요. 교육 내용과 길이를 알리고, 원하는 날짜를 물어보세요.",
+  "en": "Write an email offering a distributor's staff online training on a new cream, including the content and length, and ask for a preferred date.",
+  "hints": ["We would like to offer", "webinar", "at a time that suits you"],
+  "model": "Dear Mr. Silva,\n\nWe would like to offer your sales staff a free 40-minute webinar on our new barrier cream. We will introduce the key ingredients, show how to use the product, and share its main selling points. We can hold the session at a time that suits you. Could you let us know your preferred date in January?\n\nBest regards,\nMinsu Lee"
+ }
+}

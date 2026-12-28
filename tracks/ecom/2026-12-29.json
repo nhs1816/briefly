@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-29",
+ "track": "ecom",
+ "theme": "유럽 마켓 진출 준비",
+ "en": "Expanding to Europe",
+ "words": [
+  ["marketplace", "n", "(국가별) 온라인 장터, 마켓", "Germany is the first marketplace we want to enter.", "독일은 우리가 가장 먼저 들어가고 싶은 마켓이에요."],
+  ["localize", "v", "현지에 맞게 바꾸다", "We need to localize our listings, not just translate them.", "리스팅을 번역만 할 게 아니라 현지에 맞게 바꿔야 해요."],
+  ["VAT", "n", "부가가치세", "Prices shown to customers must include VAT.", "고객에게 보이는 가격에는 부가가치세가 포함돼야 해요."]
+ ],
+ "exprs": [
+  ["계획", "roll out ... in stages", "…를 단계적으로 내놓다", "We plan to roll out our products in stages, starting with Germany.", ["We plan to ___ out our products in stages.", "roll", ["roll", "run", "fall"]]],
+  ["확인", "Before we go live, ...", "판매를 시작하기 전에 …", "Before we go live, we need to check the label requirements.", ["Before we go ___, we need to check the labels.", "live", ["live", "life", "alive"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Plan for Our European Launch",
+  "text": "Hi team,\n\nWe are planning to start selling on Amazon in Europe next spring. To keep the risk low, we will roll out our products in stages. Germany will come first with five best-selling items, and France will follow about three months later.\n\nBefore we go live, three things must be ready. First, we need a VAT number, which may take up to eight weeks. Second, each cosmetic product must be registered and have a responsible person based in the EU. Third, a native speaker should localize our listings, because direct translations often sound unnatural.\n\nJiwon will lead the paperwork, and Alex will manage the listings. Please send me your cost estimates by January 15.\n\nThanks,\nMinsu",
+  "gloss": {
+   "risk": "위험 (부담)",
+   "registered": "등록된",
+   "responsible person": "(EU 화장품 규정상) 책임자",
+   "native speaker": "원어민",
+   "cost estimates": "비용 견적"
+  },
+  "qs": [
+   ["독일에서 먼저 판매할 상품은?", "잘 팔리는 상품 5개", ["잘 팔리는 상품 5개", "신제품 3개", "전체 상품"]],
+   ["리스팅을 원어민에게 맡기는 이유는?", "직역하면 어색하게 들릴 때가 많아서", ["직역하면 어색하게 들릴 때가 많아서", "번역 비용이 더 저렴해서", "아마존이 원어민만 허용해서"]]
+  ]
+ },
+ "write": {
+  "task": "유럽 아마존 진출을 앞두고 팀에 메모를 보내요. 어느 나라부터 시작하는지, 판매 시작 전에 꼭 준비할 것 두 가지를 적어 보세요.",
+  "en": "Write a short memo to your team saying which European country you will start with and two things to prepare before launch.",
+  "hints": ["roll out ... in stages", "Before we go live", "localize", "VAT"],
+  "model": "Hi team,\n\nWe will roll out our skincare line in Europe in stages, starting with Germany in April. Before we go live, we need to do two things. First, please apply for a VAT number this week, as it may take two months. Second, let's find a native speaker to localize our listings. I'll share the full schedule on Friday.\n\nThanks,\nMinsu"
+ }
+}

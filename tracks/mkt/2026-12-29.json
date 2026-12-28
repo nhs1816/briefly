@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-29",
+ "track": "mkt",
+ "theme": "보도자료 배포하기",
+ "en": "Press Releases",
+ "words": [
+  ["press release", "n", "보도자료", "We'll send out the press release on Tuesday morning.", "보도자료는 화요일 아침에 보낼 거예요."],
+  ["embargo", "n", "보도 유예 (정해진 시점 전 공개 금지)", "The news is under embargo until January 12.", "이 소식은 1월 12일까지 보도 유예 상태예요."],
+  ["media outlet", "n", "언론 매체", "Three media outlets have asked for an interview.", "언론 매체 세 곳에서 인터뷰를 요청했어요."]
+ ],
+ "exprs": [
+  ["이메일", "I thought this might be of interest to ...", "…께서 관심 있으실 것 같아서요", "I thought this might be of interest to your readers.", ["I thought this might be of ___ to your readers.", "interest", ["interest", "interested", "interesting"]]],
+  ["제공", "Please let me know if you need ...", "…가 필요하시면 알려 주세요", "Please let me know if you need any high-resolution images.", ["Please let me ___ if you need any images.", "know", ["know", "knowing", "known"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Under Embargo: New Refillable Cream Launch",
+  "text": "Hi Rachel,\n\nI enjoyed your recent article on sustainable beauty, so I thought this might be of interest to your readers.\n\nOn January 12, our skincare brand will launch its first refillable face cream. The refill pack uses 70 percent less plastic than the original jar and costs 20 percent less.\n\nI've attached the press release and a few product photos. Please note that the news is under embargo until 9 a.m. on January 12, so we kindly ask you not to publish anything before then.\n\nWe would be happy to send you a sample or arrange an interview with our product developer. Please let me know if you need anything else.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "sustainable": "지속 가능한, 친환경적인",
+   "refillable": "리필할 수 있는",
+   "jar": "(화장품) 용기, 단지",
+   "publish": "게재하다, 발행하다",
+   "arrange": "주선하다, 마련하다"
+  },
+  "qs": [
+   ["Rachel이 기사를 낼 수 있는 때는?", "1월 12일 오전 9시부터", ["1월 12일 오전 9시부터", "메일을 받은 즉시", "샘플을 받은 다음 날"]],
+   ["리필 팩에 대한 설명으로 맞는 것은?", "원래 제품보다 20% 저렴하다", ["원래 제품보다 20% 저렴하다", "원래 제품보다 용량이 70% 많다", "원래 제품과 가격이 같다"]]
+  ]
+ },
+ "write": {
+  "task": "뷰티 전문 기자에게 신제품 선크림 보도자료를 보내는 짧은 이메일을 써 보세요. 제품의 특징 하나와 보도 가능 날짜를 알리고, 샘플을 보내 줄 수 있다고 적어요.",
+  "en": "Write a short email sending a beauty journalist a press release about a new sunscreen, with one feature, the embargo date, and a sample offer.",
+  "hints": ["of interest to your readers", "press release", "under embargo until"],
+  "model": "Hi Emma,\n\nI thought our new sunscreen might be of interest to your readers. It feels as light as a serum and leaves no white cast. I've attached the press release and product photos. Please note that the news is under embargo until February 3. I'd be happy to send you a sample, so please let me know if you need one.\n\nBest regards,\nMinsu Lee"
+ }
+}
