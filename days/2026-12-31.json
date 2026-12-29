@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-31",
+ "theme": "회의실 예약하기",
+ "en": "Booking Rooms",
+ "words": [
+  ["reserve", "v", "예약하다", "I reserved the small meeting room for ten o'clock.", "10시에 소회의실을 예약했어요."],
+  ["occupied", "adj", "사용 중인", "Room A is occupied until noon.", "A 회의실은 정오까지 사용 중이에요."],
+  ["capacity", "n", "수용 인원", "This room has a capacity of twelve people.", "이 회의실의 수용 인원은 12명이에요."],
+  ["double-booked", "adj", "이중으로 예약된", "The conference room was double-booked this morning.", "오늘 아침에 대회의실이 이중으로 예약돼 있었어요."],
+  ["vacate", "v", "(자리를) 비우다", "Please vacate the room five minutes early.", "회의실을 5분 일찍 비워 주세요."]
+ ],
+ "exprs": [
+  ["예약", "I'd like to book ... for ...", "…를 …동안 예약하고 싶어요", "I'd like to book the large meeting room for two hours.", ["I'd like to book the large room ___ two hours.", "for", ["for", "since", "while"]]],
+  ["부탁", "Would you mind switching ...?", "…를 바꿔 주실 수 있을까요?", "Would you mind switching rooms with us this afternoon?", ["Would you mind ___ rooms with us?", "switching", ["switching", "switch", "to switch"]]],
+  ["문제", "There seems to be a mix-up with ...", "…에 착오가 있는 것 같아요", "There seems to be a mix-up with the room booking.", ["There seems to be a ___ with the room booking.", "mix-up", ["mix-up", "pick-up", "warm-up"]]]
+ ],
+ "listen": {
+  "title": "겹친 회의실 예약",
+  "lines": [
+   ["A", "Excuse me, I think we have this room at two."],
+   ["B", "Really? I booked it for the design team last week."],
+   ["A", "There seems to be a mix-up with the booking. How many people do you have?"],
+   ["B", "Only four. And you?"],
+   ["A", "We have ten, and a client is joining us. Would you mind switching rooms with us?"],
+   ["B", "Not at all. Which room did you have in mind?"],
+   ["A", "Room C is free until four, and it has a big screen."],
+   ["B", "That works for us. Just give me a minute to pack up."]
+  ],
+  "qs": [
+   ["A가 회의실을 바꿔 달라고 한 이유는?", "인원이 더 많고 고객도 참석해서", ["인원이 더 많고 고객도 참석해서", "C 회의실의 화면이 고장 나서", "회의 시간이 4시로 바뀌어서"]],
+   ["디자인팀은 어디로 옮기나요?", "C 회의실", ["C 회의실", "고객사 사무실", "1층 로비"]]
+  ],
+  "dict": "Would you mind switching rooms with us?"
+ },
+ "read": {
+  "kind": "Notice",
+  "title": "New Rules for Booking Meeting Rooms",
+  "text": "Dear all,\n\nWe have received several complaints about meeting rooms that are booked but left empty. To make better use of our space, we are introducing new rules starting Monday, January 11.\n\nFirst, please check in on the screen by the door when your meeting begins. If nobody checks in within ten minutes, the booking will be canceled automatically and the room will become available to others.\n\nSecond, please choose a room that fits your group. The conference room on the fifth floor is reserved for meetings of eight or more people.\n\nFinally, recurring bookings can be made for up to three months at a time. If you no longer need a room, please cancel it as early as possible.\n\nIf you have any questions, please contact the General Affairs team.\n\nThank you for your cooperation.",
+  "gloss": {
+   "complaints": "불만, 민원",
+   "make better use of": "…를 더 잘 활용하다",
+   "check in": "(도착을) 등록하다, 체크인하다",
+   "automatically": "자동으로",
+   "recurring": "반복되는, 정기적인",
+   "General Affairs": "총무"
+  },
+  "qs": [
+   ["회의 시작 후 10분 안에 체크인하지 않으면?", "예약이 자동으로 취소된다", ["예약이 자동으로 취소된다", "총무팀이 전화로 확인한다", "한 달 동안 예약할 수 없다"]],
+   ["5층 대회의실을 쓸 수 있는 회의는?", "8명 이상이 모이는 회의", ["8명 이상이 모이는 회의", "매주 반복되는 회의", "고객이 참석하는 회의"]]
+  ]
+ },
+ "write": {
+  "task": "내일 오후에 고객이 참석하는 회의가 있는데, 큰 회의실을 다른 팀이 이미 예약했어요. 그 팀의 Sara에게 회의실을 바꿔 줄 수 있는지 정중하게 묻는 이메일을 써 보세요.",
+  "en": "Write a polite email asking Sara, whose team has booked the large meeting room, to switch rooms with you for a client meeting tomorrow afternoon.",
+  "hints": ["Would you mind switching ...?", "reserve", "capacity"],
+  "model": "Hi Sara,\n\nI saw that your team has reserved the large meeting room for tomorrow at 2 p.m. We have a client visiting at the same time, and there will be ten of us in total. Would you mind switching rooms with us? I've booked Room C, which has a capacity of six and a large screen. If that doesn't work for you, please let me know and I'll look for another option.\n\nThanks,\nMinsu"
+ }
+}

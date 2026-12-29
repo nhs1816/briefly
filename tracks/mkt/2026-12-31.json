@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-31",
+ "track": "mkt",
+ "theme": "SNS 프로필 새 단장",
+ "en": "Profile Refresh",
+ "words": [
+  ["bio", "n", "(SNS) 프로필 소개글", "Our bio should say what we sell in one line.", "소개글은 우리가 무엇을 파는지 한 줄로 말해 줘야 해요."],
+  ["pinned post", "n", "상단 고정 게시물", "Let's use the best-seller video as our pinned post.", "베스트셀러 영상을 상단 고정 게시물로 써요."],
+  ["outdated", "adj", "오래된, 최신이 아닌", "The link in our profile is outdated.", "저희 프로필에 있는 링크가 오래됐어요."]
+ ],
+ "exprs": [
+  ["제안", "at first glance", "한눈에, 처음 봤을 때", "At first glance, it's hard to tell what we sell.", ["___ first glance, it's hard to tell what we sell.", "At", ["At", "In", "By"]]],
+  ["요청", "replace ... with ...", "…를 …로 바꾸다", "Could you replace the old logo with the new one?", ["Could you replace the old logo ___ the new one?", "with", ["with", "to", "into"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Refreshing Our Instagram Profile",
+  "text": "Hi team,\n\nLast month, 18,000 people visited our Instagram profile, but only 2% of them followed us. I think the profile itself is part of the problem.\n\nAt first glance, new visitors can't tell that we are a Korean skincare brand. The bio only shows our slogan, and the link leads to an outdated event page.\n\nHere is what I suggest:\n\n1. Rewrite the bio so that it says who we are and who our products are for.\n2. Replace the old link with one that goes to our best sellers.\n3. Choose three pinned posts: a brand introduction, a how-to video, and a customer review.\n\nLet's make these changes by January 8 and compare the follow rate after four weeks.\n\nMinsu",
+  "gloss": {
+   "slogan": "슬로건, 광고 문구",
+   "leads to": "…로 연결되다",
+   "how-to video": "사용법 영상",
+   "follow rate": "(방문자 중) 팔로우한 비율"
+  },
+  "qs": [
+   ["지금 프로필의 문제로 말한 것은?", "어떤 브랜드인지 알기 어렵다", ["어떤 브랜드인지 알기 어렵다", "게시물을 너무 자주 올린다", "방문자 수가 크게 줄었다"]],
+   ["고정 게시물로 제안하지 않은 것은?", "할인 행사 안내", ["할인 행사 안내", "고객 후기", "사용법 영상"]]
+  ]
+ },
+ "write": {
+  "task": "디자이너에게 SNS 프로필 수정을 부탁하는 메시지를 써 보세요. 프로필 사진과 링크를 바꾸고, 언제까지 필요한지 알려 주세요.",
+  "en": "Write a message asking a designer to update your social media profile, including a new profile photo, a new link, and a deadline.",
+  "hints": ["replace ... with ...", "outdated", "at first glance"],
+  "model": "Hi Leo,\n\nWe're refreshing our Instagram profile next week, and I need your help. Could you replace the current profile photo with the new logo? It should be easy to recognize at first glance, even on a small screen. The link is also outdated, so please change it to our best-seller page. Could you send me a draft by Wednesday?\n\nThanks,\nMinsu"
+ }
+}

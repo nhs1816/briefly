@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-31",
+ "track": "ecom",
+ "theme": "타임딜 신청하기",
+ "en": "Lightning Deals",
+ "words": [
+  ["lightning deal", "n", "타임딜, 짧은 시간 한정 할인", "Our lightning deal will run for six hours.", "저희 타임딜은 6시간 동안 진행돼요."],
+  ["time slot", "n", "시간대", "We can't choose the exact time slot for the deal.", "딜이 열리는 정확한 시간대는 고를 수 없어요."],
+  ["upfront", "adj", "선불의, 미리 내는", "Is there an upfront fee for this deal?", "이 딜은 미리 내는 수수료가 있나요?"]
+ ],
+ "exprs": [
+  ["보고", "It's not worth ...ing unless ...", "…하지 않으면 …할 가치가 없어요", "It's not worth running the deal unless we sell at least 300 units.", ["It's not worth ___ the deal unless we sell 300 units.", "running", ["running", "run", "to run"]]],
+  ["계획", "set aside ... for ...", "…를 위해 …를 따로 빼 두다", "Let's set aside 500 units for the deal.", ["Let's set ___ 500 units for the deal.", "aside", ["aside", "beside", "above"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Lightning Deal Plan – Collagen Eye Patches",
+  "text": "Hi all,\n\nOur collagen eye patches have been recommended for a lightning deal in the third week of January. Here is the plan.\n\nWe will offer 20% off the regular price and set aside 600 units. The deal lasts only a few hours, and the platform decides the time slot, so we may end up with an early morning start.\n\nThere is also an upfront fee, which we pay even if sales are slow. Based on our current margin, we need to sell about 250 units to cover it.\n\nPlease do not run a coupon on the same product that week. The two discounts could overlap, and we would lose money on every order.\n\nI will submit the deal on Monday unless anyone has concerns.\n\nMinsu",
+  "gloss": {
+   "regular price": "정상가",
+   "end up with": "결국 …하게 되다",
+   "margin": "마진, 이익 폭",
+   "overlap": "겹치다",
+   "submit": "제출하다, 신청하다"
+  },
+  "qs": [
+   ["수수료를 만회하려면 몇 개를 팔아야 하나요?", "약 250개", ["약 250개", "약 300개", "약 600개"]],
+   ["그 주에 쿠폰을 쓰지 말라는 이유는?", "할인이 겹쳐 손해를 볼 수 있어서", ["할인이 겹쳐 손해를 볼 수 있어서", "쿠폰 예산을 이미 다 써서", "딜 신청이 거절될 수 있어서"]]
+  ]
+ },
+ "write": {
+  "task": "1월에 진행할 타임딜을 팀장님께 제안하는 짧은 메시지를 써 보세요. 할인율, 빼 둘 수량, 최소 판매 목표를 넣어 보세요.",
+  "en": "Write a short message to your manager proposing a lightning deal in January, including the discount, the units to set aside, and the minimum sales target.",
+  "hints": ["lightning deal", "set aside", "It's not worth ...ing unless ..."],
+  "model": "Hi Jenny,\n\nI'd like to run a lightning deal on our toner pads in mid-January. We would offer 20% off and set aside 400 units. There is an upfront fee, so it's not worth running the deal unless we sell at least 200 units. Based on last month's sales, I think we can reach that number. Could you let me know by Friday if you're okay with this plan?\n\nThanks,\nMinsu"
+ }
+}

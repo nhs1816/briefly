@@ -1,0 +1,37 @@
+{
+ "date": "2026-12-31",
+ "track": "export",
+ "theme": "신규 거래처 등록 절차",
+ "en": "Vendor Registration",
+ "words": [
+  ["vendor", "n", "공급업체, 납품업체", "We need to register as a vendor before we receive the first order.", "첫 발주를 받기 전에 공급업체로 등록해야 해요."],
+  ["questionnaire", "n", "질문지, 설문 양식", "Please complete the supplier questionnaire by Friday.", "금요일까지 공급업체 질문지를 작성해 주세요."],
+  ["bank details", "n", "은행 계좌 정보", "Please confirm our bank details by phone before you send any payment.", "송금하시기 전에 저희 계좌 정보를 전화로 확인해 주세요."]
+ ],
+ "exprs": [
+  ["이메일", "Please find enclosed ...", "…를 동봉해 드려요", "Please find enclosed our completed vendor form.", ["Please find ___ our completed vendor form.", "enclosed", ["enclosed", "enclose", "enclosing"]]],
+  ["확인", "Is there anything else you need from us?", "저희 쪽에서 더 필요하신 것이 있나요?", "The forms are ready. Is there anything else you need from us?", ["Is there anything ___ you need from us?", "else", ["else", "other", "another"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Vendor Registration – Documents Needed",
+  "text": "Dear Minsu,\n\nWe are excited to add your skincare range to our stores this spring. Before we can issue the first purchase order, your company must be registered in our vendor system.\n\nPlease send us the following by January 15:\n\n- the completed supplier questionnaire\n- a copy of your business license in English\n- your bank details on company letterhead, signed by a manager\n\nFor security reasons, our finance team will call you to verify the bank details. We never accept changes to payment information by email alone.\n\nRegistration usually takes about ten business days once we have all the documents.\n\nKind regards,\nHelen Marsh\nPurchasing Team",
+  "gloss": {
+   "purchase order": "발주서",
+   "business license": "사업자등록증",
+   "letterhead": "회사 이름·주소가 인쇄된 공식 용지",
+   "verify": "(사실인지) 확인하다",
+   "alone": "…만으로"
+  },
+  "qs": [
+   ["재무팀이 전화하는 이유는?", "계좌 정보를 확인하려고", ["계좌 정보를 확인하려고", "첫 발주 수량을 정하려고", "질문지 작성을 도와주려고"]],
+   ["서류가 모두 접수된 뒤 등록에 걸리는 기간은?", "영업일 기준 약 10일", ["영업일 기준 약 10일", "영업일 기준 약 15일", "약 한 달"]]
+  ]
+ },
+ "write": {
+  "task": "바이어가 요청한 공급업체 등록 서류를 보내는 이메일을 써 보세요. 보내는 서류를 알리고, 계좌 정보는 전화로 확인해 달라고 하고, 더 필요한 것이 있는지 물어보세요.",
+  "en": "Write an email sending your vendor registration documents, asking the buyer to confirm your bank details by phone, and checking whether they need anything else.",
+  "hints": ["Please find enclosed", "bank details", "Is there anything else you need from us?"],
+  "model": "Dear Ms. Marsh,\n\nThank you for your email. Please find enclosed the completed supplier questionnaire, our business license in English, and our bank details on company letterhead. Please have your finance team call me to confirm the bank details before the first payment. Is there anything else you need from us? We look forward to receiving your first order.\n\nBest regards,\nMinsu Lee"
+ }
+}
