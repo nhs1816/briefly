@@ -1,0 +1,37 @@
+{
+ "date": "2027-01-01",
+ "track": "ecom",
+ "theme": "옵션 상품 하나로 묶기",
+ "en": "Product Variations",
+ "words": [
+  ["variation", "n", "(색상·용량 등) 옵션 상품", "Each size should be listed as a variation of the same product.", "용량별로 같은 상품의 옵션으로 등록해야 해요."],
+  ["merge", "v", "합치다, 병합하다", "We'd like to merge these two listings into one.", "이 리스팅 두 개를 하나로 합치고 싶어요."],
+  ["duplicate", "adj", "중복된", "We found a duplicate listing for our toner pads.", "저희 토너 패드의 중복 리스팅을 발견했어요."]
+ ],
+ "exprs": [
+  ["설명", "The only difference is ...", "유일한 차이는 …예요", "The only difference is the size, so they belong on the same page.", ["The only ___ is the size.", "difference", ["difference", "different", "differ"]]],
+  ["요청", "Could you combine ... into ...?", "…를 …로 묶어 주실 수 있나요?", "Could you combine the three listings into a single page?", ["Could you combine the three listings ___ a single page?", "into", ["into", "from", "about"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Combining Our Sheet Mask Listings",
+  "text": "Hi team,\n\nWe currently sell our sheet masks in packs of 5, 10, and 20, and each pack has its own page. This confuses shoppers, and they often leave without seeing the best-value option.\n\nThe formula is the same in all three. The only difference is the pack size, so we plan to combine them into one page with a size menu.\n\nPlease do not add the vitamin mask to this group. It is a different product, and grouping unrelated items is against Amazon's policy.\n\nJiho will submit the file on Monday. Please check the page the next day and report any errors.\n\nThanks,\nSora",
+  "gloss": {
+   "confuses": "헷갈리게 하다",
+   "best-value": "가성비가 가장 좋은",
+   "formula": "제형, 성분 배합",
+   "unrelated": "관련 없는",
+   "submit": "제출하다"
+  },
+  "qs": [
+   ["세 상품을 한 페이지로 묶을 수 있는 이유는?", "수량만 다르고 제형은 같아서", ["수량만 다르고 제형은 같아서", "가격이 모두 같아서", "비타민 마스크가 품절이라서"]],
+   ["비타민 마스크를 함께 묶으면 안 되는 이유는?", "다른 상품이라 정책에 어긋나서", ["다른 상품이라 정책에 어긋나서", "아직 재고가 도착하지 않아서", "리뷰가 너무 적어서"]]
+  ]
+ },
+ "write": {
+  "task": "같은 크림의 50ml와 100ml가 따로 등록되어 있어요. 셀러 서포트에 두 리스팅을 한 페이지로 묶어 달라고 요청해 보세요.",
+  "en": "Ask Seller Support to combine the separate 50 ml and 100 ml listings of the same cream into one page.",
+  "hints": ["variation", "The only difference is", "Could you combine ... into ...?"],
+  "model": "Hello,\n\nOur moisturizing cream is currently listed on two separate pages, one for 50 ml and one for 100 ml. The only difference is the size. The brand, formula, and packaging design are the same. Could you combine the two listings into a single page with size variations? Both ASINs are included below. Thank you for your help.\n\nBest regards,\nMinsu"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "date": "2027-01-01",
+ "track": "mkt",
+ "theme": "인플루언서 시딩 키트 발송",
+ "en": "Seeding Kits",
+ "words": [
+  ["seeding", "n", "시딩(제품을 미리 보내 체험하게 하는 것)", "We're planning a seeding campaign for fifty micro-influencers.", "마이크로 인플루언서 50명을 대상으로 시딩 캠페인을 준비 중이에요."],
+  ["unboxing", "n", "언박싱, 개봉", "The colorful box looks great in unboxing videos.", "알록달록한 상자가 언박싱 영상에서 아주 예쁘게 나와요."],
+  ["handwritten", "adj", "손으로 쓴", "Let's add a handwritten card to each box.", "상자마다 손으로 쓴 카드를 넣어요."]
+ ],
+ "exprs": [
+  ["제안", "There's no obligation to ...", "꼭 …하지 않으셔도 돼요", "There's no obligation to post, but we'd love to hear your thoughts.", ["There's no ___ to post about it.", "obligation", ["obligation", "permission", "invitation"]]],
+  ["기획", "add a personal touch", "정성을 더하다", "A short note with their name will add a personal touch.", ["A short note will add a personal ___.", "touch", ["touch", "hand", "feel"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Seeding Kit Plan: Glow Serum",
+  "text": "Hi all,\n\nWe will send seeding kits for the Glow Serum to 40 skincare creators in the second week of January. Each kit includes a full-size serum, a small headband, and a card explaining how to use the product.\n\nTo add a personal touch, we will write each creator's name on the card by hand. Please keep the packaging simple. Last time, several creators complained about too much plastic.\n\nThere is no obligation to post. However, if creators do share the product, they must make it clear that it was a gift.\n\nPlease confirm the address list by Thursday.\n\nYuna",
+  "gloss": {
+   "full-size": "정품 용량의",
+   "headband": "헤어밴드",
+   "by hand": "손으로",
+   "complained": "불만을 말했다",
+   "make it clear": "분명히 밝히다"
+  },
+  "qs": [
+   ["포장을 간단하게 하려는 이유는?", "지난번에 플라스틱이 많다는 불만이 있어서", ["지난번에 플라스틱이 많다는 불만이 있어서", "배송비 예산이 줄어서", "상자 제작이 늦어져서"]],
+   ["크리에이터가 제품을 소개할 때 꼭 해야 할 것은?", "선물로 받았다고 밝히기", ["선물로 받았다고 밝히기", "할인 코드 넣기", "게시 전에 승인받기"]]
+  ]
+ },
+ "write": {
+  "task": "크리에이터에게 신제품 키트를 보내고 싶어요. 무엇을 보내는지 알리고, 게시 의무는 없다고 안내하면서 주소를 부탁하는 메시지를 써 보세요.",
+  "en": "Write a message offering a creator a product kit, explaining that posting is optional, and asking for a shipping address.",
+  "hints": ["There's no obligation to", "kit", "unboxing"],
+  "model": "Hi Chloe,\n\nWe love your honest skincare videos! We'd like to send you a kit with our new serum and a small gift. There's no obligation to post, but if you do share it, please mention that it was gifted. If you're interested, could you send us your shipping address by Friday?\n\nBest,\nMinsu"
+ }
+}

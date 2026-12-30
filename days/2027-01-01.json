@@ -1,0 +1,57 @@
+{
+ "date": "2027-01-01",
+ "theme": "새해 결심과 습관 이야기",
+ "en": "New Habits",
+ "words": [
+  ["resolution", "n", "결심, 다짐", "My New Year's resolution is to leave work on time.", "제 새해 결심은 정시에 퇴근하는 거예요."],
+  ["stick to", "phr", "(계획 등을) 꾸준히 지키다", "It's hard to stick to a plan when work gets busy.", "일이 바빠지면 계획을 꾸준히 지키기 어려워요."],
+  ["procrastinate", "v", "할 일을 미루다", "I tend to procrastinate when a task feels too big.", "일이 너무 크게 느껴지면 미루는 편이에요."],
+  ["consistent", "adj", "꾸준한, 일관된", "Being consistent matters more than being perfect.", "완벽한 것보다 꾸준한 것이 더 중요해요."],
+  ["motivation", "n", "동기, 의욕", "I usually lose motivation after a few weeks.", "저는 보통 몇 주 지나면 의욕이 떨어져요."]
+ ],
+ "exprs": [
+  ["대화", "get into the habit of ...ing", "…하는 습관을 들이다", "I'm trying to get into the habit of planning my day every morning.", ["I'm trying to get into the ___ of planning my day.", "habit", ["habit", "custom", "manner"]]],
+  ["격려", "It really adds up.", "쌓이면 정말 커져요.", "Ten minutes a day doesn't sound like much, but it really adds up.", ["Ten minutes a day really adds ___ over a year.", "up", ["up", "out", "off"]]],
+  ["약속", "I'll hold you to that.", "그 말 꼭 지키셔야 해요.", "You said you'd join me for a walk, so I'll hold you to that.", ["You promised, so I'll ___ you to that.", "hold", ["hold", "catch", "pull"]]]
+ ],
+ "listen": {
+  "title": "새해 결심 나누기",
+  "lines": [
+   ["A", "Happy New Year, Dana! Did you make any resolutions?"],
+   ["B", "Just one. I want to get into the habit of studying English every day."],
+   ["A", "Nice! How are you going to find the time?"],
+   ["B", "I'll do ten minutes on the subway each morning. It's short, but it adds up."],
+   ["A", "That sounds realistic. I want to start walking after lunch, but I always give up."],
+   ["B", "Then let's walk together. It's easier to stick to a plan with a partner."],
+   ["A", "Deal! Let's start on Monday."],
+   ["B", "Great. I'll hold you to that."]
+  ],
+  "qs": [
+   ["Dana는 언제 영어를 공부할 계획인가요?", "아침에 지하철에서", ["아침에 지하철에서", "점심 먹고 나서", "퇴근 후 집에서"]],
+   ["두 사람이 월요일부터 함께 하기로 한 것은?", "점심 식사 후 걷기", ["점심 식사 후 걷기", "영어 수업 듣기", "아침 일찍 출근하기"]]
+  ],
+  "dict": "It's easier to stick to a plan with a partner."
+ },
+ "read": {
+  "kind": "Article",
+  "title": "Start Small, Keep Going",
+  "text": "Every January, many office workers make big plans. They want to read more, exercise more, and clear their inbox every day. By February, most of those plans are forgotten.\n\nThe problem is often not a lack of motivation. The goals are simply too big. A better approach is to choose one habit that takes less than ten minutes. For example, write down your top three tasks before you open your email.\n\nIt also helps to connect the new habit to something you already do. If you make coffee every morning, use that time to review your schedule.\n\nFinally, don't worry if you miss a day. Being consistent does not mean being perfect. Just start again the next day. Small steps may look unimportant, but over a year, they really add up.",
+  "gloss": {
+   "clear": "비우다, 정리하다",
+   "lack": "부족",
+   "approach": "접근법, 방법",
+   "connect": "연결하다",
+   "review": "살펴보다, 검토하다"
+  },
+  "qs": [
+   ["글에서 계획이 실패하는 주된 이유로 꼽은 것은?", "목표가 너무 커서", ["목표가 너무 커서", "의욕이 전혀 없어서", "동료가 도와주지 않아서"]],
+   ["하루를 빠뜨렸을 때 하라고 한 것은?", "다음 날 다시 시작한다", ["다음 날 다시 시작한다", "다음 날 두 배로 한다", "더 쉬운 목표로 바꾼다"]]
+  ]
+ },
+ "write": {
+  "task": "새해에 들이고 싶은 업무 습관이 하나 있어요. 동료에게 그 습관과 이유를 이야기하고, 함께 해 보자고 제안하는 메시지를 써 보세요.",
+  "en": "Write a message to a coworker about one work habit you want to build this year and why, and invite them to join you.",
+  "hints": ["get into the habit of", "stick to", "It really adds up."],
+  "model": "Hi Dana,\n\nHappy New Year! This year, I want to get into the habit of planning my day before I check my email. I often procrastinate on big tasks, and I think a short list would help. It only takes five minutes, but it really adds up. Would you like to try it with me? It's easier to stick to a plan together.\n\nBest,\nMinsu"
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "date": "2027-01-01",
+ "track": "export",
+ "theme": "현지어 라벨 시안 확인",
+ "en": "Label Approval",
+ "words": [
+  ["artwork", "n", "(인쇄용) 디자인 시안", "We will send you the label artwork for the new serum tomorrow.", "새 세럼의 라벨 시안을 내일 보내 드릴게요."],
+  ["translation", "n", "번역", "Could you check the Spanish translation on the back label?", "뒷면 라벨의 스페인어 번역을 확인해 주시겠어요?"],
+  ["net weight", "n", "순중량, 내용량", "The net weight must be shown on the front of the box.", "내용량은 상자 앞면에 표시해야 해요."]
+ ],
+ "exprs": [
+  ["확인", "Please double-check ...", "…를 다시 한번 확인해 주세요", "Please double-check the importer's address before we print.", ["Please ___ the address before we print.", "double-check", ["double-check", "double-book", "double-park"]]],
+  ["이메일", "Once we have your approval, ...", "승인해 주시는 대로 …", "Once we have your approval, we will start printing the labels.", ["Once we have your ___, we will start printing.", "approval", ["approval", "approve", "approving"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Label Artwork for Your Review",
+  "text": "Dear Ms. Alvarez,\n\nPlease find attached the label artwork for the calming cream. We have added the Spanish text you sent us, including the directions for use and the warnings.\n\nBefore we print, please double-check three things: the translation, the net weight, and your company's address as the importer. Local rules may have changed, so please also confirm that nothing is missing.\n\nWe need your comments by next Wednesday. Once we have your approval, printing will take about five days. Please note that changes made after printing starts will result in extra costs.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "calming": "진정(시키는)",
+   "directions for use": "사용 방법",
+   "warnings": "주의 사항",
+   "importer": "수입업체",
+   "result in": "…을 초래하다"
+  },
+  "qs": [
+   ["바이어가 인쇄 전에 확인해야 할 것이 아닌 것은?", "제품 가격", ["제품 가격", "번역", "수입업체 주소"]],
+   ["인쇄가 시작된 뒤에 내용을 바꾸면?", "추가 비용이 생긴다", ["추가 비용이 생긴다", "주문이 취소된다", "번역을 새로 받아야 한다"]]
+  ]
+ },
+ "write": {
+  "task": "바이어에게 프랑스어 라벨 시안을 보내요. 번역과 내용량을 확인해 달라고 하고, 회신 기한과 승인 후 일정을 알려 주세요.",
+  "en": "Send a buyer the French label artwork, ask them to check the translation and net weight, and give a deadline and the next step.",
+  "hints": ["artwork", "Please double-check", "Once we have your approval"],
+  "model": "Dear Mr. Laurent,\n\nPlease find attached the French label artwork for our cleansing foam. Please double-check the translation and the net weight, and send us your comments by Friday. Once we have your approval, we will start printing, which takes about a week.\n\nBest regards,\nMinsu Lee"
+ }
+}
