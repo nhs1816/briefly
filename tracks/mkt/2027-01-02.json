@@ -1,0 +1,103 @@
+{
+ "date": "2027-01-02",
+ "track": "mkt",
+ "theme": "인플루언서 영상 초안 검수",
+ "en": "Draft Review",
+ "words": [
+  [
+   "draft",
+   "n",
+   "초안",
+   "Please send us the draft before you post it.",
+   "올리기 전에 초안을 보내 주세요."
+  ],
+  [
+   "disclosure",
+   "n",
+   "(광고 등의) 표시, 공개",
+   "The ad disclosure should be easy to see.",
+   "광고 표시는 눈에 잘 띄어야 해요."
+  ],
+  [
+   "revision",
+   "n",
+   "수정",
+   "The fee includes one round of revisions.",
+   "비용에는 수정 1회가 포함되어 있어요."
+  ]
+ ],
+ "exprs": [
+  [
+   "피드백",
+   "We love how ...",
+   "…한 점이 정말 좋아요",
+   "We love how natural your video feels.",
+   [
+    "We love ___ natural your video feels.",
+    "how",
+    [
+     "how",
+     "what",
+     "that"
+    ]
+   ]
+  ],
+  [
+   "일정",
+   "in time for ...",
+   "…에 맞춰, …에 늦지 않게",
+   "We need the final video in time for Friday's launch.",
+   [
+    "Please send it in time ___ Friday's launch.",
+    "for",
+    [
+     "for",
+     "at",
+     "until"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Feedback on Your Video Draft",
+  "text": "Hi Chloe,\n\nThank you for sending the draft so quickly. We love how you showed the serum's texture in the first few seconds. It feels honest and natural.\n\nWe have just two small requests. First, please move the ad disclosure to the beginning of the caption, because many viewers never tap \"more.\" Second, please change \"removes wrinkles\" to \"helps skin look smoother.\" We are not allowed to make medical claims about cosmetics.\n\nEverything else looks perfect, so there is no need to film again. Could you send the revised version by Wednesday? That way, we can approve it in time for Friday's post.\n\nBest,\nMinsu",
+  "gloss": {
+   "texture": "제형, 질감",
+   "caption": "게시물 글",
+   "wrinkles": "주름",
+   "medical claims": "의학적 효능 주장",
+   "approve": "승인하다"
+  },
+  "qs": [
+   [
+    "광고 표시는 어디로 옮겨야 하나요?",
+    "게시물 글의 맨 앞",
+    [
+     "게시물 글의 맨 앞",
+     "영상의 마지막",
+     "첫 번째 댓글"
+    ]
+   ],
+   [
+    "\"removes wrinkles\"를 바꿔 달라고 한 이유는?",
+    "화장품에 의학적 효능을 쓸 수 없어서",
+    [
+     "화장품에 의학적 효능을 쓸 수 없어서",
+     "문장이 너무 길어서",
+     "다른 제품의 설명이라서"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "크리에이터가 보낸 쿠션 제품 영상 초안을 봤어요. 좋은 점 하나를 먼저 말하고, 수정할 점 하나와 마감일을 부드럽게 전해 보세요.",
+  "en": "Give a creator feedback on a cushion foundation video: mention one thing you like, one change you need, and the deadline.",
+  "hints": [
+   "We love how",
+   "revision",
+   "in time for"
+  ],
+  "model": "Hi Mia,\n\nThank you for the draft. We love how you compared the two shades in natural light. We have just one small revision: could you show the product name more clearly at the end? If you can send the new version by Tuesday, we can approve it in time for Thursday's launch.\n\nBest,\nMinsu"
+ }
+}

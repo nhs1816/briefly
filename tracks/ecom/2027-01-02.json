@@ -1,0 +1,103 @@
+{
+ "date": "2027-01-02",
+ "track": "ecom",
+ "theme": "백엔드 검색어 정리",
+ "en": "Backend Keywords",
+ "words": [
+  [
+   "search term",
+   "n",
+   "검색어",
+   "Which search term brings in the most shoppers?",
+   "어떤 검색어로 고객이 가장 많이 들어오나요?"
+  ],
+  [
+   "synonym",
+   "n",
+   "동의어, 비슷한 말",
+   "Add synonyms that don't appear in the title.",
+   "제목에 없는 비슷한 말을 넣어 주세요."
+  ],
+  [
+   "relevant",
+   "adj",
+   "관련 있는",
+   "Only use keywords that are relevant to the product.",
+   "제품과 관련 있는 키워드만 쓰세요."
+  ]
+ ],
+ "exprs": [
+  [
+   "가이드",
+   "There's no need to ...",
+   "…할 필요는 없어요",
+   "There's no need to repeat words from the title.",
+   [
+    "There's no need ___ repeat the brand name.",
+    "to",
+    [
+     "to",
+     "for",
+     "of"
+    ]
+   ]
+  ],
+  [
+   "제안",
+   "make the most of ...",
+   "…을 최대한 활용하다",
+   "Let's make the most of the limited space.",
+   [
+    "Let's make the ___ of the limited space.",
+    "most",
+    [
+     "most",
+     "more",
+     "much"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Guide",
+  "title": "How to Fill In Backend Search Terms",
+  "text": "Backend search terms are hidden keywords. Shoppers cannot see them, but they help our products show up in more searches. Because space is limited, please follow these rules to make the most of it.\n\n1. There's no need to repeat words that are already in the title or bullet points.\n2. Add synonyms and common names. For example, if the title says \"moisturizer,\" add \"face cream.\"\n3. Separate words with a single space. Do not use commas.\n4. Never include competitor brand names or claims such as \"best\" or \"cheapest.\"\n\nPlease update the ten toner listings first and record the date of each change in the shared sheet. We will compare the traffic after four weeks and then decide whether to update the serum listings.",
+  "gloss": {
+   "hidden": "숨겨진",
+   "show up": "나타나다, 노출되다",
+   "commas": "쉼표",
+   "claims": "(광고성) 주장, 문구",
+   "traffic": "유입, 방문자 수"
+  },
+  "qs": [
+   [
+    "단어는 어떻게 구분해야 하나요?",
+    "띄어쓰기 한 칸으로",
+    [
+     "띄어쓰기 한 칸으로",
+     "쉼표로",
+     "줄을 바꿔서"
+    ]
+   ],
+   [
+    "가장 먼저 수정할 상품은?",
+    "토너 상품 10개",
+    [
+     "토너 상품 10개",
+     "세럼 상품 전체",
+     "크림 상품 4개"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "선크림 상품의 백엔드 검색어를 새로 정리했어요. 무엇을 빼고 무엇을 넣었는지, 언제 결과를 확인할지 팀에 짧게 공유해 보세요.",
+  "en": "Write a short update telling your team what you removed from and added to the sunscreen's backend search terms, and when you will check the results.",
+  "hints": [
+   "synonym",
+   "relevant",
+   "make the most of"
+  ],
+  "model": "Hi team,\n\nI updated the backend search terms for our sunscreen today. To make the most of the space, I removed words that were already in the title and added synonyms such as \"sunblock\" and \"UV cream.\" I also took out keywords that were not relevant to the product. I'll check the traffic in four weeks and share the results.\n\nThanks,\nMinsu"
+ }
+}

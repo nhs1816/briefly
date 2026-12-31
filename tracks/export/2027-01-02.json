@@ -1,0 +1,103 @@
+{
+ "date": "2027-01-02",
+ "track": "export",
+ "theme": "연체 대금 입금 요청",
+ "en": "Overdue Payments",
+ "words": [
+  [
+   "overdue",
+   "adj",
+   "기한이 지난, 연체된",
+   "The payment for your last order is now two weeks overdue.",
+   "지난 주문 대금이 기한에서 2주 지났어요."
+  ],
+  [
+   "outstanding",
+   "adj",
+   "미지급된, 남아 있는",
+   "There is still an outstanding amount of $4,200.",
+   "아직 미지급 금액 4,200달러가 남아 있어요."
+  ],
+  [
+   "remittance",
+   "n",
+   "송금",
+   "Please send us a copy of the remittance slip.",
+   "송금 확인증 사본을 보내 주세요."
+  ]
+ ],
+ "exprs": [
+  [
+   "이메일",
+   "Our records show that ...",
+   "저희 기록에 따르면 …",
+   "Our records show that invoice 1042 has not been paid yet.",
+   [
+    "Our records ___ that the invoice is still unpaid.",
+    "show",
+    [
+     "show",
+     "look",
+     "watch"
+    ]
+   ]
+  ],
+  [
+   "마무리",
+   "Please disregard this message if ...",
+   "…라면 이 메일은 무시하셔도 됩니다",
+   "Please disregard this message if you have already sent the payment.",
+   [
+    "Please ___ this message if you have already paid.",
+    "disregard",
+    [
+     "disregard",
+     "disagree",
+     "disappear"
+    ]
+   ]
+  ]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Payment Reminder – Invoice 1042",
+  "text": "Dear Mr. Novak,\n\nI hope you are doing well. Our records show that invoice 1042, for your November order of cleansing balms, is still outstanding. The payment of $8,600 was due on December 18 and is now two weeks overdue.\n\nCould you please check with your accounting team and let us know when we can expect the transfer? If the payment has already been made, please send us the remittance slip so that we can trace it with our bank.\n\nYour January order is ready to ship, and we will release it as soon as the payment is confirmed.\n\nPlease disregard this message if you sent the payment today.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "cleansing balms": "클렌징 밤",
+   "due": "지불 기한이 된",
+   "accounting team": "회계팀",
+   "trace": "추적하다",
+   "release": "출고하다, 내보내다"
+  },
+  "qs": [
+   [
+    "이미 송금했다면 무엇을 보내야 하나요?",
+    "송금 확인증",
+    [
+     "송금 확인증",
+     "새 발주서",
+     "11월 청구서 사본"
+    ]
+   ],
+   [
+    "1월 주문은 언제 출고되나요?",
+    "입금이 확인되는 대로",
+    [
+     "입금이 확인되는 대로",
+     "12월 18일",
+     "회계팀 회의가 끝난 뒤"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "바이어의 대금 입금이 열흘 늦어지고 있어요. 관계가 상하지 않게 정중한 말투로 미입금 사실을 알리고, 입금 예정일을 물어보는 메일을 써 보세요.",
+  "en": "Write a polite email telling a buyer that a payment is ten days overdue and asking when you can expect it.",
+  "hints": [
+   "Our records show that",
+   "overdue",
+   "Please disregard this message if"
+  ],
+  "model": "Dear Ms. Rossi,\n\nThank you for your continued business. Our records show that the payment for invoice 2087 is now ten days overdue. Could you let us know when we can expect the transfer? If there is a problem with the invoice, we are happy to help. Please disregard this message if you have already paid.\n\nBest regards,\nMinsu Lee"
+ }
+}

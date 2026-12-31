@@ -1,0 +1,185 @@
+{
+ "date": "2027-01-02",
+ "theme": "약속에 늦는다고 알리기",
+ "en": "Running Late",
+ "words": [
+  [
+   "commute",
+   "n",
+   "통근, 출퇴근길",
+   "My commute took twice as long as usual today.",
+   "오늘은 출근길이 평소보다 두 배나 걸렸어요."
+  ],
+  [
+   "delayed",
+   "adj",
+   "지연된",
+   "My train is delayed by about twenty minutes.",
+   "제가 탈 기차가 20분 정도 지연되고 있어요."
+  ],
+  [
+   "punctual",
+   "adj",
+   "시간을 잘 지키는",
+   "Our new manager is always punctual.",
+   "새 팀장님은 항상 시간을 잘 지키세요."
+  ],
+  [
+   "detour",
+   "n",
+   "우회로, 돌아가는 길",
+   "The bus had to take a detour because of the roadwork.",
+   "도로 공사 때문에 버스가 돌아가야 했어요."
+  ],
+  [
+   "apologize",
+   "v",
+   "사과하다",
+   "I apologize for keeping you waiting.",
+   "기다리시게 해서 죄송해요."
+  ]
+ ],
+ "exprs": [
+  [
+   "연락",
+   "I'm running late.",
+   "좀 늦을 것 같아요.",
+   "I'm running late. I'll be there in fifteen minutes.",
+   [
+    "Sorry, I'm ___ about ten minutes late.",
+    "running",
+    [
+     "running",
+     "moving",
+     "taking"
+    ]
+   ]
+  ],
+  [
+   "이동",
+   "I'm stuck in traffic.",
+   "차가 막혀서 꼼짝 못 하고 있어요.",
+   "I'm stuck in traffic near City Hall.",
+   [
+    "I'm stuck ___ traffic near the office.",
+    "in",
+    [
+     "in",
+     "at",
+     "by"
+    ]
+   ]
+  ],
+  [
+   "회의",
+   "Go ahead and start without me.",
+   "저 없이 먼저 시작하세요.",
+   "I won't make it by nine, so go ahead and start without me.",
+   [
+    "Go ahead and start ___ me. I'll join you soon.",
+    "without",
+    [
+     "without",
+     "except",
+     "unless"
+    ]
+   ]
+  ]
+ ],
+ "listen": {
+  "title": "지하철이 멈춘 아침",
+  "lines": [
+   [
+    "A",
+    "Hi Sora, it's Daniel. I'm running late this morning."
+   ],
+   [
+    "B",
+    "Oh no. Is everything okay?"
+   ],
+   [
+    "A",
+    "Yes, but my subway train is delayed, and we've been sitting here for ten minutes."
+   ],
+   [
+    "B",
+    "Don't worry. The client won't be here until nine thirty."
+   ],
+   [
+    "A",
+    "That's a relief. Could you set up the projector for me?"
+   ],
+   [
+    "B",
+    "Sure. If you're not here by then, I'll start with the introductions."
+   ],
+   [
+    "A",
+    "Thank you so much. I'll text you when I get off the train."
+   ]
+  ],
+  "qs": [
+   [
+    "Daniel이 늦는 이유는?",
+    "지하철이 지연되어서",
+    [
+     "지하철이 지연되어서",
+     "늦잠을 자서",
+     "길을 잘못 들어서"
+    ]
+   ],
+   [
+    "Daniel이 Sora에게 부탁한 일은?",
+    "프로젝터를 설치해 주는 것",
+    [
+     "프로젝터를 설치해 주는 것",
+     "고객에게 전화하는 것",
+     "회의를 오후로 미루는 것"
+    ]
+   ]
+  ],
+  "dict": "Could you set up the projector for me?"
+ },
+ "read": {
+  "kind": "Notice",
+  "title": "Road Closure Near the Office on Monday",
+  "text": "Dear all,\n\nPlease be aware that Harbor Street will be closed on Monday morning from 6 a.m. to noon because of emergency roadwork. Buses that normally stop in front of our building will take a detour and stop at Pine Station instead. From there, it is about a ten-minute walk to the office.\n\nIf you drive, please allow an extra thirty minutes for your commute. The parking garage will stay open, but you can only enter through the back gate.\n\nWe understand that some of you may arrive later than usual. If you are running late, just send your team leader a quick message. The all-staff meeting has been moved from 9 a.m. to 10:30 a.m. so that everyone can attend.\n\nWe apologize for the inconvenience.\n\nFacilities Team",
+  "gloss": {
+   "roadwork": "도로 공사",
+   "allow": "(시간을) 넉넉히 잡다",
+   "parking garage": "주차장 건물",
+   "all-staff meeting": "전 직원 회의",
+   "inconvenience": "불편"
+  },
+  "qs": [
+   [
+    "월요일 오전에 버스는 어디에 서나요?",
+    "Pine Station",
+    [
+     "Pine Station",
+     "회사 건물 앞",
+     "회사 뒷문"
+    ]
+   ],
+   [
+    "늦을 것 같은 직원은 어떻게 해야 하나요?",
+    "팀장에게 짧게 메시지를 보낸다",
+    [
+     "팀장에게 짧게 메시지를 보낸다",
+     "시설팀에 전화한다",
+     "반차를 신청한다"
+    ]
+   ]
+  ]
+ },
+ "write": {
+  "task": "거래처와 오전 10시에 만나기로 했는데 차가 막혀 20분쯤 늦을 것 같아요. 사과하고, 늦는 이유와 도착 예상 시간을 알리는 짧은 메시지를 써 보세요.",
+  "en": "Write a short message to a client saying you will be about twenty minutes late for your 10 a.m. meeting, with an apology and the reason.",
+  "hints": [
+   "I'm running late",
+   "stuck in traffic",
+   "apologize"
+  ],
+  "model": "Hi Ms. Carter,\n\nI'm sorry, but I'm running late for our 10 a.m. meeting. There was an accident on the highway, and I'm stuck in traffic. I should be at your office by 10:20. I apologize for keeping you waiting, and I'll call you if anything changes.\n\nBest regards,\nMinsu"
+ }
+}
