@@ -1,0 +1,37 @@
+{
+ "date": "2027-01-03",
+ "track": "export",
+ "theme": "항공 운송으로 변경 제안",
+ "en": "Switching to Air",
+ "words": [
+  ["air freight", "n", "항공 운송", "Air freight is faster, but it costs much more than sea freight.", "항공 운송은 더 빠르지만 해상 운송보다 훨씬 비싸요."],
+  ["transit time", "n", "운송 소요 기간", "The transit time by sea is about 30 days.", "해상 운송 기간은 약 30일이에요."],
+  ["remainder", "n", "나머지", "We will ship the remainder by sea next week.", "나머지는 다음 주에 배로 보낼게요."]
+ ],
+ "exprs": [
+  ["제안", "make up for lost time", "늦어진 시간을 만회하다", "We can ship by air to make up for lost time.", ["We can ship by air to make ___ for lost time.", "up", ["up", "out", "over"]]],
+  ["조건", "at no extra cost to you", "귀사의 추가 비용 부담 없이", "We will send the first 500 units by air at no extra cost to you.", ["We will upgrade the shipment at no extra ___ to you.", "cost", ["cost", "money", "pay"]]]
+ ],
+ "read": {
+  "kind": "Email",
+  "title": "Proposal: Air Freight for Part of Your Order",
+  "text": "Dear Ms. Novak,\n\nProduction of your order of 6,000 ampoules finished five days later than planned. We understand that your store promotion begins on January 25, so we would like to suggest a way to make up for lost time.\n\nWe can send 1,500 units by air this Thursday. The transit time is about four days, so they should arrive well before your promotion. The remainder will leave Busan by sea on January 11 and arrive in mid-February.\n\nBecause the delay was on our side, we will cover the air freight at no extra cost to you. Please confirm by Tuesday so that we can reserve space on the flight.\n\nBest regards,\nMinsu Lee",
+  "gloss": {
+   "ampoules": "앰플",
+   "promotion": "판촉 행사",
+   "on our side": "저희 쪽에",
+   "cover": "(비용을) 부담하다",
+   "reserve": "예약하다, 확보하다"
+  },
+  "qs": [
+   ["항공으로 먼저 보내는 수량은?", "1,500개", ["1,500개", "4,500개", "6,000개"]],
+   ["항공 운송비는 누가 부담하나요?", "판매자(수출사)", ["판매자(수출사)", "바이어", "양쪽이 절반씩"]]
+  ]
+ },
+ "write": {
+  "task": "생산이 늦어져 바이어의 행사 일정이 걱정돼요. 일부 수량을 항공으로 먼저 보내고 나머지는 배로 보내겠다고 제안하는 이메일을 써 보세요.",
+  "en": "Write an email offering to send part of a delayed order by air and the rest by sea.",
+  "hints": ["make up for lost time", "remainder", "at no extra cost to you"],
+  "model": "Dear Mr. Silva,\n\nWe are sorry that your order is one week behind schedule. To make up for lost time, we would like to send 800 units by air this Friday at no extra cost to you. The transit time is about five days. We will ship the remainder by sea next Monday. Please let us know by Wednesday if this plan works for you.\n\nBest regards,\nMinsu Lee"
+ }
+}

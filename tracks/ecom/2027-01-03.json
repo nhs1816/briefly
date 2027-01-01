@@ -1,0 +1,37 @@
+{
+ "date": "2027-01-03",
+ "track": "ecom",
+ "theme": "배송 중 누액·파손 줄이기",
+ "en": "Packaging Fixes",
+ "words": [
+  ["leak", "v", "새다, 흘러나오다", "Some bottles leaked during delivery.", "배송 중에 병 몇 개가 샜어요."],
+  ["seal", "n", "밀봉 (스티커), 봉인", "Each jar has a seal under the lid.", "용기마다 뚜껑 아래에 밀봉 스티커가 있어요."],
+  ["cushioning", "n", "완충재", "We added more cushioning to the box.", "상자에 완충재를 더 넣었어요."]
+ ],
+ "exprs": [
+  ["보고", "We've had several reports of ...", "…라는 신고가 여러 건 들어왔어요", "We've had several reports of leaking toner bottles this week.", ["We've had several ___ of broken pumps.", "reports", ["reports", "tells", "speaks"]]],
+  ["개선", "prevent ... from ...ing", "…가 …하지 않게 막다", "A tighter cap will prevent the toner from leaking.", ["This seal will prevent the bottle ___ leaking.", "from", ["from", "to", "with"]]]
+ ],
+ "read": {
+  "kind": "Memo",
+  "title": "Leaking Toner Bottles: Cause and Next Steps",
+  "text": "Hi all,\n\nWe've had several reports of leaking toner bottles since mid-December. Out of 1,200 orders, 54 customers asked for a refund because the box arrived wet.\n\nWe tested 20 bottles in the office. The bottles themselves were fine, but the caps became loose when the box was shaken. To prevent them from opening, the factory will add a seal under each cap starting with the next batch.\n\nFor the 3,000 units already in our own warehouse, we will put each bottle in a sealed plastic bag before sending them to Amazon. We will also add cushioning to the larger sets.\n\nI'll check the refund numbers again at the end of January.\n\nMinsu",
+  "gloss": {
+   "refund": "환불",
+   "loose": "헐거운, 풀린",
+   "shaken": "흔들린",
+   "batch": "생산 회차분",
+   "warehouse": "창고"
+  },
+  "qs": [
+   ["토너가 샌 원인은?", "흔들리면 뚜껑이 헐거워져서", ["흔들리면 뚜껑이 헐거워져서", "병에 금이 가 있어서", "상자가 너무 커서"]],
+   ["창고에 있는 3,000개는 어떻게 하나요?", "한 병씩 비닐봉지에 밀봉해서 보낸다", ["한 병씩 비닐봉지에 밀봉해서 보낸다", "모두 폐기한다", "공장으로 돌려보낸다"]]
+  ]
+ },
+ "write": {
+  "task": "세럼 병이 새서 왔다는 고객 신고가 늘었어요. 공장 담당자에게 상황을 알리고 뚜껑 밀봉을 추가해 달라고 요청하는 메시지를 써 보세요.",
+  "en": "Write a message telling the factory about leaking serum bottles and asking them to add a seal.",
+  "hints": ["We've had several reports of", "prevent ... from ...ing", "seal"],
+  "model": "Hi Daniel,\n\nWe've had several reports of leaking serum bottles this month. It seems that the caps become loose during delivery. Could you add a seal under each cap to prevent the serum from leaking? Please let me know the extra cost per unit and whether you can start with the next order. I've attached some customer photos.\n\nThanks,\nMinsu"
+ }
+}

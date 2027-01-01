@@ -1,0 +1,57 @@
+{
+ "date": "2027-01-03",
+ "theme": "발표 후 질문 받기",
+ "en": "Q&A Sessions",
+ "words": [
+  ["anticipate", "v", "예상하다, 미리 대비하다", "Try to anticipate the questions your boss might ask.", "상사가 물어볼 만한 질문을 미리 예상해 보세요."],
+  ["audience", "n", "청중", "Someone in the audience asked about the price.", "청중 한 분이 가격에 대해 물었어요."],
+  ["handout", "n", "(발표 때 나눠 주는) 유인물", "You can find the full numbers in the handout.", "전체 수치는 유인물에서 보실 수 있어요."],
+  ["off-topic", "adj", "주제에서 벗어난", "That question is a little off-topic, so let's talk after the session.", "그 질문은 주제에서 조금 벗어나니 끝나고 이야기해요."],
+  ["respond to", "phr", "~에 답하다", "She responded to every question calmly.", "그분은 모든 질문에 차분하게 답했어요."]
+ ],
+ "exprs": [
+  ["발표", "Does that answer your question?", "답변이 되었을까요?", "The new plan starts in April. Does that answer your question?", ["Does that ___ your question?", "answer", ["answer", "reply", "respond"]]],
+  ["답변", "off the top of my head", "(자료를 안 보고) 지금 당장 떠오르는 대로는", "I don't know the exact number off the top of my head.", ["I can't remember the figure off the ___ of my head.", "top", ["top", "tip", "front"]]],
+  ["마무리", "We have time for one more question.", "질문 하나만 더 받을 수 있어요.", "We have time for one more question before we finish.", ["We have ___ for one more question.", "time", ["time", "hour", "clock"]]]
+ ],
+ "listen": {
+  "title": "발표 끝나고 질문 받기",
+  "lines": [
+   ["A", "That's the end of my presentation. Does anyone have any questions?"],
+   ["B", "Yes. How much will the new system cost each month?"],
+   ["A", "Good question. I don't know the exact number off the top of my head, but it's less than we pay now."],
+   ["B", "I see. Could you send us the details later?"],
+   ["A", "Of course. I'll email everyone the cost table this afternoon. Does that answer your question?"],
+   ["B", "Yes, it does. Thank you."],
+   ["A", "Great. We have time for one more question."]
+  ],
+  "qs": [
+   ["B가 궁금해한 것은?", "새 시스템의 월 비용", ["새 시스템의 월 비용", "새 시스템의 시작 날짜", "발표 자료를 만든 사람"]],
+   ["A가 오늘 오후에 할 일은?", "비용표를 모두에게 메일로 보낸다", ["비용표를 모두에게 메일로 보낸다", "발표를 한 번 더 한다", "시스템 업체에 전화한다"]]
+  ],
+  "dict": "Could you send us the details later?"
+ },
+ "read": {
+  "kind": "Guide",
+  "title": "How to Handle Questions After a Presentation",
+  "text": "Many people prepare their slides carefully but forget about the question time. A few simple habits can make this part much easier.\n\nFirst, anticipate the most likely questions. Write down five of them and practice short answers out loud.\n\nSecond, listen to the whole question before you speak. If the room is large, repeat the question so the entire audience can hear it. This also gives you a few extra seconds to think.\n\nThird, be honest when you don't know the answer. Guessing can damage your credibility. Instead, write the question down and promise to reply by a specific time.\n\nFinally, if a question is off-topic, thank the person and offer to talk after the session. This keeps the discussion useful for everyone.",
+  "gloss": {
+   "habits": "습관",
+   "out loud": "소리 내어",
+   "entire": "전체의",
+   "credibility": "신뢰도",
+   "specific": "구체적인, 특정한",
+   "off-topic": "주제에서 벗어난"
+  },
+  "qs": [
+   ["질문을 다시 말해 주면 좋은 점은?", "생각할 시간을 조금 벌 수 있다", ["생각할 시간을 조금 벌 수 있다", "발표를 더 빨리 끝낼 수 있다", "질문 수를 줄일 수 있다"]],
+   ["답을 모를 때 권하는 방법은?", "질문을 적어 두고 언제까지 답하겠다고 약속한다", ["질문을 적어 두고 언제까지 답하겠다고 약속한다", "아는 만큼 짐작해서 바로 답한다", "다른 질문으로 넘어간다"]]
+  ]
+ },
+ "write": {
+  "task": "어제 발표에서 바로 답하지 못한 질문이 있었어요. 질문한 동료에게 감사 인사와 함께 답을 알려 주는 짧은 이메일을 써 보세요.",
+  "en": "Write a short email to a colleague answering a question you couldn't answer during yesterday's presentation.",
+  "hints": ["off the top of my head", "respond to", "Does that answer your question?"],
+  "model": "Hi Sarah,\n\nThank you for your question at yesterday's presentation. I'm sorry I couldn't give you the number off the top of my head. I checked with the finance team, and the new system will cost about 20 percent less than our current one. I've attached a table with the details. Does that answer your question? If not, feel free to stop by my desk.\n\nBest regards,\nMinsu"
+ }
+}

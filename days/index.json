@@ -53,5 +53,6 @@
  {"date": "2026-12-30", "theme": "동료와 점심 약속 잡기", "en": "Lunch Plans", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2026-12-31", "theme": "회의실 예약하기", "en": "Booking Rooms", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
  {"date": "2027-01-01", "theme": "새해 결심과 습관 이야기", "en": "New Habits", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
- {"date": "2027-01-02", "theme": "약속에 늦는다고 알리기", "en": "Running Late", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
+ {"date": "2027-01-02", "theme": "약속에 늦는다고 알리기", "en": "Running Late", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]},
+ {"date": "2027-01-03", "theme": "발표 후 질문 받기", "en": "Q&A Sessions", "audio": true, "tracks": ["export", "ecom", "mkt"], "taudio": ["export", "ecom", "mkt"]}
 ]

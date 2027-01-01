@@ -1,0 +1,37 @@
+{
+ "date": "2027-01-03",
+ "track": "mkt",
+ "theme": "정보형 캐러셀 게시물 기획",
+ "en": "Carousel Posts",
+ "words": [
+  ["carousel", "n", "여러 장을 넘겨 보는 게시물", "Our carousel on sunscreen got the most saves this month.", "선크림 캐러셀 게시물이 이번 달 저장 수가 가장 많았어요."],
+  ["swipe", "v", "(화면을) 옆으로 넘기다", "Swipe left to see the full routine.", "왼쪽으로 넘겨서 전체 루틴을 확인해 보세요."],
+  ["myth", "n", "잘못 알려진 상식", "Let's correct one common skincare myth in each slide.", "슬라이드마다 흔히 잘못 알려진 피부 관리 상식을 하나씩 바로잡아요."]
+ ],
+ "exprs": [
+  ["기획", "break ... down into ...", "…를 …로 나누어 쉽게 설명하다", "Let's break the routine down into five simple steps.", ["Let's break the routine down ___ five simple steps.", "into", ["into", "onto", "from"]]],
+  ["게시물", "Save this post for later.", "나중에 볼 수 있게 이 게시물을 저장해 두세요.", "Save this post for later and try it tonight.", ["Save this post ___ later.", "for", ["for", "at", "by"]]]
+ ],
+ "read": {
+  "kind": "Guide",
+  "title": "Planning a Carousel People Want to Save",
+  "text": "A good carousel teaches one thing clearly. Please follow these points when you plan our next post, \"Five Myths About Dry Skin.\"\n\nSlide 1: Use a short title that makes people curious. Keep it under eight words.\n\nSlides 2 to 6: Break the topic down into five parts. Show one myth and one fact on each slide. Use large text, because most people read on their phones.\n\nSlide 7: Show our cream only here. If the product appears too early, the post feels like an ad and people stop swiping.\n\nEnd the caption with \"Save this post for later.\" Before you publish, ask the product team to check every fact.",
+  "gloss": {
+   "curious": "궁금해하는",
+   "topic": "주제",
+   "appears": "나오다, 등장하다",
+   "caption": "게시물 본문 글",
+   "publish": "게시하다"
+  },
+  "qs": [
+   ["제품은 어디에서 보여 주나요?", "마지막 7번 슬라이드", ["마지막 7번 슬라이드", "첫 번째 슬라이드", "모든 슬라이드"]],
+   ["게시하기 전에 해야 할 일은?", "제품팀에 내용이 맞는지 확인받는다", ["제품팀에 내용이 맞는지 확인받는다", "광고 예산을 정한다", "인플루언서에게 먼저 보낸다"]]
+  ]
+ },
+ "write": {
+  "task": "디자이너에게 '선크림 바르는 법' 캐러셀 제작을 요청하려고 해요. 슬라이드 구성과 마지막 문구를 알려 주는 메시지를 써 보세요.",
+  "en": "Write a message asking a designer to make a carousel about how to apply sunscreen, including the slide plan and the closing line.",
+  "hints": ["break ... down into", "carousel", "Save this post for later"],
+  "model": "Hi Yuna,\n\nCould you design a carousel on how to apply sunscreen? I'd like to break it down into four simple steps, with one step on each slide. Please use large text and bright photos. The first slide needs a short title, and the last one should say, \"Save this post for later.\" Could you share a first version by Thursday?\n\nThanks,\nMinsu"
+ }
+}
